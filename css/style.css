@@ -32,7 +32,7 @@ body {
 /* 2. Website Header */
 
 header {
-    background-color: #101D30;
+    background-color: #ffffff;
     color: #ffffff;
     padding: 20px 0;
 }
@@ -56,7 +56,7 @@ nav {
 }
 
 nav a {
-    color: #ffffff;
+    color: #101D30;
     text-decoration: none;
     font-size: 14px;
     transition: color 0.3s;
@@ -72,13 +72,18 @@ nav a:hover {
     background:
         linear-gradient(
             90deg,
-            rgba(16, 29, 48, 0.95),
-            rgba(16, 29, 48, 0.65)
-        );
+            rgba(16, 29, 48, 0.90),
+            rgba(16, 29, 48, 0.25)
+        ),
+        url("../images/hero-banner.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 
     color: #ffffff;
-    padding: 120px 0;
-    min-height: 520px;
+    padding: 80px 0;
+    min-height: clamp(450px, 36.33vw, 750px);
     display: flex;
     align-items: center;
 }
@@ -199,5 +204,224 @@ footer p {
 
     .section h2 {
         font-size: 26px;
+    }
+}
+/* 9. Original Company Logo */
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+}
+
+.brand-logo img {
+    width: 340px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+header {
+    border-bottom: 2px solid #E87527;
+}
+
+/* Mobile Logo Adjustment */
+
+@media (max-width: 768px) {
+    .brand-logo img {
+        width: 260px;
+    }
+}/* 10. About Us Section */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.section-label {
+    color: #E87527;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.about-content h2 {
+    font-size: 36px;
+    line-height: 1.25;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.about-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 6px;
+}
+
+.about-button {
+    display: inline-block;
+    background-color: #101D30;
+    color: #ffffff;
+    padding: 14px 22px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 3px;
+    transition: background-color 0.3s;
+}
+
+.about-button:hover {
+    background-color: #E87527;
+}
+
+/* Company Statistics */
+
+.company-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 50px;
+    padding-top: 35px;
+    border-top: 1px solid #D4DCE7;
+    text-align: center;
+}
+
+.stat-item h3 {
+    font-size: 38px;
+    color: #E87527;
+    margin-bottom: 8px;
+}
+
+.stat-item p {
+    font-size: 15px;
+    font-weight: 600;
+    color: #101D30;
+}
+
+/* Mobile About Us Layout */
+
+@media (max-width: 768px) {
+
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .about-content h2 {
+        font-size: 28px;
+    }
+
+    .company-stats {
+        gap: 15px;
+    }
+
+    .stat-item h3 {
+        font-size: 26px;
+    }
+
+    .stat-item p {
+        font-size: 12px;
+    }
+}.about-content .section-label {
+    color: #E87527;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 2px;
+}/* 11. Manufacturing Capabilities */
+
+.capabilities-section {
+    background-color: #F0F2F5;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 45px;
+}
+
+.section-heading .section-label {
+    color: #E87527;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.capabilities-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.capability-card {
+    background-color: #ffffff;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.capability-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.capability-card img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.capability-content {
+    padding: 25px;
+}
+
+.capability-content::before {
+    content: "";
+    display: block;
+    width: 35px;
+    height: 3px;
+    background-color: #E87527;
+    margin-bottom: 18px;
+}
+
+.capability-content h3 {
+    color: #101D30;
+    font-size: 21px;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+.capability-content p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #526174;
+}
+
+/* Responsive Capabilities Layout */
+
+@media (max-width: 900px) {
+
+    .capabilities-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+
+    .capabilities-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .capability-content {
+        padding: 20px;
     }
 }
