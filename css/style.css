@@ -1,0 +1,203 @@
+
+/* =================================
+   CHUNG YUK PRECISION VIETNAM
+   Main Website Styles
+================================= */
+
+/* 1. Global Settings */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #182333;
+    background-color: #ffffff;
+    line-height: 1.7;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* 2. Website Header */
+
+header {
+    background-color: #101D30;
+    color: #ffffff;
+    padding: 20px 0;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+header h2 {
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #E87527;
+}
+
+/* 3. Homepage Hero Section */
+
+.hero {
+    background:
+        linear-gradient(
+            90deg,
+            rgba(16, 29, 48, 0.95),
+            rgba(16, 29, 48, 0.65)
+        );
+
+    color: #ffffff;
+    padding: 120px 0;
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+}
+
+.hero .container {
+    max-width: 1200px;
+}
+
+.hero p:first-child {
+    color: #E87527;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    max-width: 800px;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    font-size: 17px;
+    max-width: 650px;
+    margin-bottom: 30px;
+    color: #E0E6ED;
+}
+
+/* 4. Call To Action Buttons */
+
+.cta-button {
+    display: inline-block;
+    background-color: #E87527;
+    color: #ffffff;
+    padding: 14px 28px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    letter-spacing: 1px;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #C85B16;
+}
+
+/* 5. General Content Sections */
+
+.section {
+    padding: 80px 0;
+}
+
+.section h2 {
+    color: #101D30;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.section p {
+    max-width: 800px;
+    color: #596575;
+    font-size: 16px;
+}
+
+/* 6. Alternate Section Backgrounds */
+
+#capabilities,
+#contact {
+    background-color: #F2F4F7;
+}
+
+/* 7. Footer */
+
+footer {
+    background-color: #101D30;
+    color: #ffffff;
+    text-align: center;
+    padding: 25px 0;
+}
+
+footer p {
+    font-size: 14px;
+    color: #D4DCE7;
+}
+
+/* 8. Mobile Responsive Design */
+
+@media (max-width: 768px) {
+
+    header .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 80px 0;
+        min-height: 450px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .section {
+        padding: 55px 0;
+    }
+
+    .section h2 {
+        font-size: 26px;
+    }
+}
