@@ -1,0 +1,29 @@
+/* Industries extension: existing navy and orange brand palette */
+.industry-menu{position:relative;color:#102136;font-size:14px;font-weight:600}
+.industry-menu summary{cursor:pointer;white-space:nowrap;padding:4px 0}
+.industry-menu-panel{position:absolute;top:100%;left:0;z-index:100;background:white;border-top:3px solid #f47721;box-shadow:0 8px 24px #10213626;width:min(310px,85vw);padding:10px;border-radius:4px}
+.industry-menu-panel a{display:block;padding:9px 12px;white-space:normal;line-height:1.4}
+.industry-menu-panel a:hover{background:#f2f4f7}
+.industry-hero{background:#102136;color:white;padding:70px 0}
+.industry-hero h1{font-size:clamp(32px,4vw,56px);line-height:1.18;max-width:1050px;margin:18px 0}
+.industry-hero h2{color:white;margin-bottom:16px}
+.industry-hero p{color:#dce5ee;max-width:850px;margin:16px 0}
+.industry-hero .section-label{color:#ff903d}
+.industry-hero a:not(.cta-button){color:#fff}
+.industry-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:30px}
+.industry-card{border:1px solid #dce2e8;border-radius:6px;padding:28px;background:white;box-shadow:0 6px 24px #1021360d;scroll-margin-top:240px}
+.industry-card.featured{grid-column:1/-1;border-top:4px solid #f47721}
+.industry-card svg{color:#e87527;margin-bottom:12px}
+.industry-card h3{font-size:23px;line-height:1.3;margin-bottom:12px}
+.industry-card a,.industry-page .section a{display:inline-block;margin-top:18px;color:#a94b12;font-weight:700}
+.industry-specs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin:36px 0 20px}
+.industry-specs strong{display:block;color:#ff903d;font-size:clamp(23px,2.5vw,36px);line-height:1.3}
+.industry-alt{background:#f2f4f7}
+.industry-data{display:grid;grid-template-columns:minmax(130px,1fr) 2fr;margin:24px 0;max-width:1000px}
+.industry-data dt,.industry-data dd{padding:13px;border-bottom:1px solid #dce2e8}
+.industry-data dt{font-weight:700}
+.industry-process{padding-left:24px;margin:20px 0 40px}
+.industry-process li{padding:8px 0}
+.industry-page .section h2:not(:first-child){margin-top:32px}
+@media(max-width:900px){.industry-grid,.industry-specs{grid-template-columns:repeat(2,minmax(0,1fr))}.industry-menu-panel{position:static;max-height:45vh;overflow:auto}.industry-hero{padding:48px 0}}
+@media(max-width:560px){.industry-grid{grid-template-columns:1fr}.industry-card{padding:22px}.industry-data{grid-template-columns:1fr}.industry-data dt{border:0;padding-bottom:0}.industry-data dd{padding-top:4px}.industry-menu-panel{text-align:left}}
