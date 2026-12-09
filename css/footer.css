@@ -31,3 +31,16 @@
 .corporate-footer .footer-contacts a{color:#fff}
 .corporate-footer .footer-rfq-note{font-size:12px;margin-top:8px}
 .corporate-footer .footer-grid>div{min-width:0}
+
+/* Compact RFQ form shared by all pages */
+.corporate-footer .footer-grid{grid-template-columns:minmax(0,1.15fr) minmax(0,.8fr) minmax(0,1fr) minmax(0,1.65fr);gap:24px}
+.footer-rfq-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.footer-rfq-form input:not([type=hidden]):not([type=checkbox]),.footer-rfq-form textarea{box-sizing:border-box;width:100%;min-width:0;background:transparent;border:1px solid #8290a0;border-radius:4px;padding:11px 10px;color:#fff;font:inherit;font-size:13px}
+.footer-rfq-form input::placeholder,.footer-rfq-form textarea::placeholder{color:#d4dce7;opacity:1}
+.footer-rfq-form textarea{grid-column:1/-1;resize:vertical;min-height:100px}
+.footer-rfq-form input:focus,.footer-rfq-form textarea:focus,.footer-rfq-form button:focus-visible{outline:2px solid #ffab70;outline-offset:2px}
+.footer-rfq-form button{width:100%;margin-top:12px;padding:12px;background:#f47721;color:#112135;border:0;border-radius:4px;font:inherit;font-weight:700;cursor:pointer}
+.footer-rfq-form button:hover{background:#ffab70}
+.corporate-footer .footer-rfq-note a{color:#ffab70;text-decoration:underline}
+@media(max-width:1000px){.corporate-footer .footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.corporate-footer .footer-grid,.footer-rfq-fields{grid-template-columns:1fr}}
