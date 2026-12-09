@@ -60,3 +60,10 @@
 .corporate-footer .footer-bottom .container{width:92%;max-width:1680px;margin:0 auto}
 @media(max-width:1100px){.corporate-footer .container.footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}}
 @media(max-width:560px){.corporate-footer .container.footer-grid{grid-template-columns:minmax(0,1fr);padding:32px 0 24px;gap:28px}.corporate-footer .footer-logo{max-width:300px}}
+
+/* Align visible logo lettering with adjacent headings; preserve transparent artwork. */
+.corporate-footer .footer-logo{margin-top:-18px;margin-bottom:4px}
+.corporate-footer .footer-grid>div>h2:first-child{margin-top:0}
+.corporate-footer .footer-social-name{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.corporate-footer .footer-socials a{width:32px;height:32px;box-sizing:border-box;justify-content:center;padding:0}
+@media(max-width:560px){.corporate-footer .footer-logo{margin-top:0}}
