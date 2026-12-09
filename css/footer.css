@@ -21,3 +21,13 @@
 .corporate-footer .footer-bottom p{margin:0;font-size:12px}
 @media(max-width:1000px){.corporate-footer .footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}}
 @media(max-width:560px){.corporate-footer .footer-grid{grid-template-columns:1fr;padding:32px 0 24px}.corporate-footer .footer-bottom .container{align-items:flex-start;flex-direction:column}}
+
+/* Contact and social links */
+.corporate-footer .footer-social-heading{margin-top:22px;margin-bottom:12px}
+.corporate-footer .footer-socials{display:flex;flex-wrap:wrap;gap:7px}
+.corporate-footer .footer-socials li{margin:0}
+.corporate-footer .footer-socials a{display:inline-flex;align-items:center;gap:5px;padding:5px 8px;border:1px solid #536478;border-radius:4px;font-size:12px;line-height:1.5}
+.corporate-footer .footer-socials a span[aria-hidden]{font-weight:700;color:#ffab70}
+.corporate-footer .footer-contacts a{color:#fff}
+.corporate-footer .footer-rfq-note{font-size:12px;margin-top:8px}
+.corporate-footer .footer-grid>div{min-width:0}
