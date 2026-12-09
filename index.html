@@ -21,51 +21,28 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
       rel="stylesheet">
 <link rel="stylesheet" href="css/footer.css">
+<link rel="stylesheet" href="css/header.css">
 </head>
 
 <body>
 
     <!-- Website Header -->
 <header class="site-header">
-
-    <!-- Top Information Bar -->
-    <div class="top-bar">
-        <div class="container top-bar-inner">
-            <span>Ho Chi Minh City, Vietnam</span>
-            <span>ISO 9001:2015 Certified</span>
-        </div>
-    </div>
-
-    <!-- Main Navigation -->
-    <div class="main-header">
-        <div class="container header-inner">
-
-            <a href="index.html" class="brand-logo">
-                <img src="images/logo.png"
-                     alt="Chung Yuk Precision Vietnam">
-            </a>
-
-            <nav class="main-nav" aria-label="Main navigation">
-    <a href="index.html">Home</a>
-    <a href="#about">About Us</a>
-    <a href="capabilities/index.html">Capabilities</a>
-    <a href="products/index.html">Products</a>
-    <a href="materials/index.html">Materials</a>
-    <details class="industry-menu"><summary>Industries</summary><div class="industry-menu-panel"><a href="industries/index.html">All industries</a><a href="industries/electric-motors-ev.html">Electric Motors &amp; EV Motor Shafts</a><a href="industries/index.html#automotive">Automotive Components</a><a href="industries/index.html#sensors-instrumentation">Sensors &amp; Instrumentation</a><a href="industries/index.html#robotics-automation">Robotics &amp; Factory Automation</a><a href="industries/index.html#pumps-valves">Pumps, Valves &amp; Fluid Control</a><a href="industries/index.html#power-tools-appliances">Power Tools &amp; Small Appliances</a><a href="industries/index.html#electronics-connectors">Electronics &amp; Connectors</a><a href="industries/index.html#hydraulics-pneumatics">Hydraulics &amp; Pneumatics</a></div></details>
-    <a href="#technology">Technology</a>
-    <a href="#facility">Facilities</a>
-    <a href="#quality">Quality</a>
-    <a href="#contact">Contact</a>
-</nav>
-
-            <a href="#contact" class="header-quote">
-                Request a Quote
-            </a>
-
-        </div>
-    </div>
-
+  <div class="header-container">
+    <a href="index.html" class="brand-group" aria-label="Chungyuk Precision Vietnam Home">
+      <img src="images/chungyuk-logo-360x120.png" alt="Chungyuk Precision Vietnam" width="180" height="60" class="brand-logo" />
+    </a>
+    <button class="header-menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+    <nav id="primary-nav" class="main-nav" aria-label="Main Navigation">
+      <a href="index.html#about">About Us</a>
+      <a href="products/index.html">Products</a>
+      <a href="capabilities/index.html">Capabilities</a>
+      <a href="index.html#facility">Factory</a>
+      <a href="#footer-rfq" class="btn-quote">Request a Quote</a>
+    </nav>
+  </div>
 </header>
+<script>const headerToggle=document.querySelector('.header-menu-toggle');const primaryNav=document.getElementById('primary-nav');headerToggle.addEventListener('click',()=>{const open=primaryNav.classList.toggle('is-open');headerToggle.setAttribute('aria-expanded',String(open))});primaryNav.addEventListener('click',e=>{if(e.target.closest('a')){primaryNav.classList.remove('is-open');headerToggle.setAttribute('aria-expanded','false')}});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&primaryNav.classList.contains('is-open')){primaryNav.classList.remove('is-open');headerToggle.setAttribute('aria-expanded','false');headerToggle.focus()}});</script>
 
     
 <!-- Homepage Banner -->
@@ -706,7 +683,7 @@
 <div><h2>Manufacturing</h2><ul><li><a href="capabilities/index.html">Capabilities</a></li><li><a href="products/index.html">Products &amp; Components</a></li><li><a href="materials/index.html">Materials</a></li><li><a href="industries/index.html">Industries</a></li><li><a href="index.html#technology">Manufacturing Technology</a></li><li><a href="index.html#quality">Quality Assurance</a></li></ul></div>
 <div><h2>Company</h2><ul><li><a href="index.html#about">About Us</a></li><li><a href="index.html#facility">Manufacturing Facilities</a></li><li><a href="index.html#contact">Contact Us</a></li><li><a href="index.html#quality">ISO 9001:2015 Certification</a></li></ul><h2 class="footer-social-heading">Contact details</h2><ul class="footer-contacts"><li>Email: <a href="mailto:lihan@chungyuk.com">lihan@chungyuk.com</a></li><li>Phone: <a href="tel:+84826585894">+84 826 585 894</a></li><li>Zalo: <a href="https://zalo.me/84826585894">+84 826 585 894</a><br><a href="https://zalo.me/84899752880">+84 899 752 880</a></li><li>WhatsApp: <a href="https://wa.me/84899752880">+84 899 752 880</a></li><li>Mon–Sat, 08:00–17:30 (ICT, UTC+7)</li></ul><!-- [PLACEHOLDER: Approved company profile download] --></div>
 <div><h2>Request a Quote</h2>
-<form class="footer-rfq-form" action="https://api.web3forms.com/submit" method="POST">
+<form id="footer-rfq" class="footer-rfq-form" action="https://api.web3forms.com/submit" method="POST">
 <input type="hidden" name="access_key" value="b5eb39d4-7e79-4ae2-9c43-1261898be029">
 <input type="hidden" name="subject" value="New website RFQ - Chung Yuk Precision Vietnam">
 <input type="checkbox" name="botcheck" hidden style="display:none" tabindex="-1" autocomplete="off">
