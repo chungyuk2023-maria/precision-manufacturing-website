@@ -41,3 +41,5 @@
 .catalog-page .catalog-related a{text-decoration:none}
 .catalog-page .catalog-related a:hover{text-decoration:underline}
 @media(max-width:560px){.catalog-page .catalog-checks,.catalog-page .catalog-split .industry-grid{grid-template-columns:1fr}}
+
+@media(min-width:1001px){.capabilities-catalog .industry-grid.industry-photo-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
