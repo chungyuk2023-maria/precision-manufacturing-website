@@ -1,0 +1,31 @@
+/* Shared catalog layout, opt-in only */
+.catalog-page .container{max-width:1160px;width:calc(100% - 48px);margin-inline:auto}
+.catalog-page .section{padding:56px 0}
+.catalog-page .industry-hero{padding:52px 0;background:linear-gradient(90deg,#102136 25%,#102136e8 65%,#102136b8),url('../images/cnc-machining-interior.jpg') center right/cover}
+.catalog-page .industry-hero h1{font-size:clamp(30px,4vw,46px);max-width:850px}
+.catalog-page .industry-grid.industry-photo-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.catalog-page .industry-photo-grid .industry-card{display:flex;flex-direction:column;align-items:stretch;grid-column:auto;border-radius:10px;box-shadow:none}
+.catalog-page .industry-photo-grid .industry-photo{height:150px;aspect-ratio:auto}
+.catalog-page .industry-photo-grid .industry-photo img{height:150px;width:100%;object-fit:contain}
+.catalog-page .industry-photo-grid .industry-card-copy{padding:16px}
+.catalog-page .industry-card h3{font-size:18px}
+.catalog-page .industry-card p{font-size:14px;line-height:1.6}
+.catalog-page .industry-card a{font-size:14px}
+.catalog-page h2{font-size:clamp(24px,3vw,34px)}
+.catalog-split{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,3fr);gap:36px;align-items:start}
+.catalog-panel{border:1px solid #dce2e8;border-radius:10px;padding:22px;margin-bottom:18px}
+.catalog-panel.dark{background:#102136;color:white}
+.catalog-page .catalog-panel h2{font-size:20px;color:inherit}
+.catalog-page .catalog-panel.dark a{color:#fff}
+.catalog-panel ul{padding-left:18px;line-height:1.8}
+.catalog-related a{display:block!important;margin:0!important;padding:10px 0;border-bottom:1px solid #dce2e8}
+.catalog-tags{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 24px}
+.catalog-tags span{border:1px solid #dce2e8;border-radius:24px;padding:6px 12px;font-size:13px}
+.catalog-checks{padding-left:20px;line-height:1.9}
+.catalog-page .catalog-cta{background:#102136;color:white;border-radius:12px;padding:30px}
+.catalog-page .catalog-cta h2{color:white}
+.catalog-page .catalog-cta a{color:#ffad75}
+.catalog-page .industry-specs{font-size:14px}
+@media(max-width:1000px){.catalog-page .industry-grid.industry-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.catalog-split{grid-template-columns:1fr}.catalog-page .section{padding:36px 0}}
+@media(max-width:520px){.catalog-page .industry-grid.industry-photo-grid{grid-template-columns:1fr}.catalog-page .container{width:calc(100% - 32px)}}
