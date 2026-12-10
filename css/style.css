@@ -73,9 +73,9 @@ nav a:hover {
         linear-gradient(
             90deg,
             rgba(16, 29, 48, 0.90),
-            rgba(16, 29, 48, 0.25)
+            rgba(16, 29, 48, 0.12)
         ),
-        url("../images/hero-banner.jpg");
+        url("../images/cnc-machines.jpg");
 
     background-size: cover;
     background-position: center;
