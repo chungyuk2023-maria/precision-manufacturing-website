@@ -1,0 +1,517 @@
+
+/* =========================================
+   CHUNGYUK PRECISION VIETNAM
+   Manufacturing Technology Page
+========================================= */
+
+.technology-page {
+    --tech-navy: #132235;
+    --tech-orange: #ed7d25;
+    --tech-text: #526071;
+    --tech-light: #f4f6f8;
+
+    color: var(--tech-navy);
+    font-family: 'Inter', Arial, sans-serif;
+}
+
+.technology-page *,
+.technology-page *::before,
+.technology-page *::after {
+    box-sizing: border-box;
+}
+
+.technology-page .container {
+    width: 86%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.technology-page section[id] {
+    scroll-margin-top: 100px;
+}
+
+
+/* =========================================
+   01. TECHNOLOGY HERO
+========================================= */
+
+.technology-hero {
+    min-height: 560px;
+    display: flex;
+    align-items: center;
+    padding: 85px 0;
+
+    background:
+    linear-gradient(
+        90deg,
+        rgba(15, 30, 48, 0.95) 0%,
+        rgba(15, 30, 48, 0.85) 30%,
+        rgba(15, 30, 48, 0.45) 60%,
+        rgba(15, 30, 48, 0.12) 100%
+    ),
+    url("../images/hero-technology-machining.webp")
+    center 60% / cover no-repeat;
+
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+}
+
+.technology-label {
+    color: var(--tech-orange);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    line-height: 1.6;
+    margin: 0 0 20px;
+    text-transform: uppercase;
+}
+
+.technology-hero h1 {
+    max-width: 850px;
+    font-size: clamp(36px, 4vw, 60px);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -1.5px;
+    color: #ffffff;
+    margin: 0 0 25px;
+}
+
+.technology-hero-description {
+    max-width: 650px;
+    font-size: 16px;
+    line-height: 1.9;
+    color: #edf1f5;
+    margin: 0 0 35px;
+}
+
+
+/* =========================================
+   02. CORPORATE BUTTONS
+========================================= */
+
+.technology-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 16px 25px;
+    border: 1px solid var(--tech-orange);
+    border-radius: 4px;
+
+    background: var(--tech-orange);
+    color: #ffffff;
+
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.5;
+    text-decoration: none;
+
+    transition:
+        background 0.25s ease,
+        border-color 0.25s ease,
+        transform 0.25s ease;
+}
+
+.technology-button:hover {
+    background: #d96915;
+    border-color: #d96915;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.technology-button-outline {
+    background: transparent;
+    border-color: #ffffff;
+    color: #ffffff;
+}
+
+.technology-button-outline:hover {
+    background: #ffffff;
+    border-color: #ffffff;
+    color: var(--tech-navy);
+}
+
+.technology-button:focus-visible {
+    outline: 3px solid #ed7d25;
+    outline-offset: 4px;
+}
+
+
+/* =========================================
+   03. TECHNOLOGY HIGHLIGHTS
+========================================= */
+
+.technology-highlights {
+    background: var(--tech-navy);
+    padding: 32px 0;
+}
+
+.technology-highlights-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.technology-highlights-grid > div {
+    text-align: center;
+    padding: 18px 12px;
+    border-right: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.technology-highlights-grid > div:last-child {
+    border-right: none;
+}
+
+.technology-highlights h2 {
+    font-size: clamp(20px, 2.2vw, 34px);
+    font-weight: 800;
+    color: var(--tech-orange);
+    margin: 0 0 12px;
+}
+
+.technology-highlights p {
+    color: #ffffff;
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+
+/* =========================================
+   04. STANDARD CONTENT SECTIONS
+========================================= */
+
+.technology-section {
+    padding: 75px 0;
+    background: #ffffff;
+}
+
+.technology-light {
+    background: var(--tech-light);
+}
+
+.technology-split {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 60px;
+    align-items: center;
+}
+
+.technology-content h2,
+.technology-section-heading h2 {
+    color: var(--tech-navy);
+    font-size: clamp(26px, 2.5vw, 38px);
+    font-weight: 750;
+    line-height: 1.25;
+    letter-spacing: -0.7px;
+    margin: 0 0 22px;
+}
+
+.technology-content p:not(.technology-label),
+.technology-section-heading p:not(.technology-label) {
+    color: var(--tech-text);
+    font-size: 15px;
+    line-height: 1.9;
+    margin: 0 0 18px;
+}
+
+.technology-content .technology-button {
+    margin-top: 12px;
+}
+
+
+/* =========================================
+   05. TECHNOLOGY CHECKLIST
+========================================= */
+
+.technology-checklist {
+    list-style: none;
+    padding: 0;
+    margin: 24px 0;
+}
+
+.technology-checklist li {
+    position: relative;
+    padding-left: 27px;
+    margin-bottom: 13px;
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--tech-navy);
+}
+
+.technology-checklist li::before {
+    content: "\2713";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: var(--tech-orange);
+    font-size: 17px;
+    font-weight: 700;
+}
+
+
+/* =========================================
+   06. TECHNOLOGY PHOTOGRAPHS
+========================================= */
+
+.technology-image {
+    overflow: hidden;
+    border-radius: 6px;
+    background: #e8edf2;
+    box-shadow: 0 12px 30px rgba(19, 34, 53, 0.08);
+}
+
+.technology-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+}
+
+
+/* =========================================
+   07. SECTION HEADINGS
+========================================= */
+
+.technology-section-heading {
+    max-width: 900px;
+    margin: 0 auto 42px;
+    text-align: center;
+}
+
+.technology-section-heading .technology-label {
+    margin-bottom: 15px;
+}
+
+
+/* =========================================
+   08. TECHNOLOGY CARDS
+========================================= */
+
+.technology-card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+}
+
+.technology-card {
+    background: #ffffff;
+    border: 1px solid #e0e5eb;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(19, 34, 53, 0.05);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.technology-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 30px rgba(19, 34, 53, 0.12);
+}
+
+.technology-card img {
+    display: block;
+    width: 100%;
+    height: 240px;
+    object-fit: contain;
+    background: #f1f3f5;
+}
+
+.technology-card-content {
+    padding: 25px;
+    border-top: 3px solid var(--tech-orange);
+}
+
+.technology-card h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--tech-navy);
+    margin: 0 0 12px;
+}
+
+.technology-card p {
+    color: var(--tech-text);
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* =========================================
+   09. CONTACT AND REQUEST A QUOTE
+========================================= */
+
+.technology-contact {
+    background: var(--tech-navy);
+    padding: 65px 0;
+    text-align: center;
+    color: #ffffff;
+}
+
+.technology-contact h2 {
+    color: #ffffff;
+    font-size: clamp(28px, 3vw, 44px);
+    line-height: 1.25;
+    font-weight: 800;
+    margin: 0 0 22px;
+}
+
+.technology-contact p:not(.technology-label) {
+    max-width: 750px;
+    margin: 0 auto 30px;
+    color: #e0e7ef;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.technology-contact-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+
+/* =========================================
+   10. TABLET RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1024px) {
+
+    .technology-hero {
+        min-height: 480px;
+        padding: 70px 0;
+    }
+
+    .technology-section {
+        padding: 60px 0;
+    }
+
+    .technology-split {
+        gap: 35px;
+    }
+
+    .technology-card-grid {
+        gap: 18px;
+    }
+
+    .technology-card img {
+        height: 200px;
+    }
+
+    .technology-card-content {
+        padding: 20px;
+    }
+}
+
+
+/* =========================================
+   11. MOBILE RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 767px) {
+
+    .technology-page .container {
+        width: 90%;
+    }
+
+    .technology-hero {
+        min-height: 440px;
+        padding: 65px 0;
+        background-position: center;
+    }
+
+    .technology-hero h1 {
+        font-size: 36px;
+        letter-spacing: -0.7px;
+    }
+
+    .technology-hero-description {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .technology-highlights {
+        padding: 20px 0;
+    }
+
+    .technology-highlights-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .technology-highlights-grid > div:nth-child(2) {
+        border-right: none;
+    }
+
+    .technology-highlights-grid > div:nth-child(-n+2) {
+        border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .technology-highlights h2 {
+        font-size: 24px;
+    }
+
+    .technology-highlights p {
+        font-size: 12px;
+    }
+
+    .technology-section {
+        padding: 45px 0;
+    }
+
+    .technology-split {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .technology-content {
+        order: 1;
+    }
+
+    .technology-image {
+        order: 2;
+    }
+
+    .technology-card-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .technology-card img {
+        height: 240px;
+    }
+
+    .technology-section-heading {
+        margin-bottom: 28px;
+    }
+
+    .technology-contact {
+        padding: 50px 0;
+    }
+
+    .technology-contact-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .technology-contact-buttons .technology-button {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .technology-button,
+    .technology-card {
+        transition: none;
+    }
+
+    .technology-button:hover,
+    .technology-card:hover {
+        transform: none;
+    }
+}

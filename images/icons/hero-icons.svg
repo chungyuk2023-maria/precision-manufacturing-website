@@ -1,0 +1,101 @@
+
+<svg xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Swiss-Type CNC Machine -->
+  <symbol id="cnc-machine" viewBox="0 0 48 48">
+    <rect x="4" y="6" width="40" height="34" rx="3"/>
+    <rect x="9" y="11" width="23" height="24" rx="2"/>
+    <circle cx="20.5" cy="23" r="7"/>
+    <path d="M20.5 16v14M13.5 23h14"/>
+    <path d="M37 13h3M37 19h3M37 25h3"/>
+    <path d="M9 40v4M39 40v4"/>
+  </symbol>
+
+  <!-- Multi-Axis Machining -->
+  <symbol id="multi-axis" viewBox="0 0 48 48">
+    <path d="M24 24V4M24 24L5 40M24 24l19 16"/>
+    <path d="M18 10l6-6 6 6"/>
+    <path d="M5 30v10h10M33 40h10V30"/>
+    <circle cx="24" cy="24" r="4"/>
+  </symbol>
+
+  <!-- Automation -->
+  <symbol id="automation" viewBox="0 0 48 48">
+    <rect x="5" y="4" width="13" height="12" rx="2"/>
+    <rect x="5" y="32" width="13" height="12" rx="2"/>
+    <rect x="30" y="32" width="13" height="12" rx="2"/>
+    <path d="M11.5 16v16M12 24h24.5v8"/>
+    <path d="M32 27l4.5 5 4.5-5"/>
+  </symbol>
+
+  <!-- Laser Marking -->
+  <symbol id="laser-marking" viewBox="0 0 48 48">
+    <path d="M5 16V5h11M32 5h11v11"/>
+    <path d="M43 32v11H32M16 43H5V32"/>
+    <path d="M9 24h30"/>
+    <path d="M14 12v6M20 12v6M28 12v6M34 12v6"/>
+    <path d="M14 30v6M20 30v6M28 30v6M34 30v6"/>
+  </symbol>
+
+  <!-- Factory -->
+  <symbol id="factory" viewBox="0 0 48 48">
+    <path d="M4 43V20l13-9v12l13-9v12l14-9v26Z"/>
+    <path d="M35 22V4h7v14"/>
+    <path d="M10 43V32h9v11M25 33h5M35 33h4"/>
+  </symbol>
+
+  <!-- Quality Certification -->
+  <symbol id="quality-shield" viewBox="0 0 48 48">
+    <path d="M24 4l18 7v13c0 11-18 20-18 20S6 35 6 24V11Z"/>
+    <path d="M15 24l6 6 12-13"/>
+  </symbol>
+
+  <!-- Precision Measurement -->
+  <symbol id="precision" viewBox="0 0 48 48">
+    <rect x="4" y="16" width="40" height="16" rx="2"/>
+    <path d="M11 16v8M18 16v5M25 16v8M32 16v5M39 16v8"/>
+  </symbol>
+
+  <!-- Quality Control -->
+  <symbol id="quality-control" viewBox="0 0 48 48">
+    <rect x="9" y="8" width="30" height="36" rx="3"/>
+    <rect x="17" y="4" width="14" height="9" rx="2"/>
+    <path d="M15 23l3 3 6-7M28 23h5"/>
+    <path d="M15 34l3 3 6-7M28 34h5"/>
+  </symbol>
+
+  <!-- Product Traceability -->
+  <symbol id="traceability" viewBox="0 0 48 48">
+    <path d="M4 14V5h10M34 5h10v9"/>
+    <path d="M44 34v9H34M14 43H4v-9"/>
+    <path d="M10 13v22M15 13v22M21 13v22M28 13v22M33 13v22M38 13v22"/>
+  </symbol>
+
+  <!-- Manufacturing Facility Area -->
+  <symbol id="facility-area" viewBox="0 0 48 48">
+    <rect x="5" y="5" width="38" height="38" rx="2"/>
+    <path d="M13 35L35 13M25 13h10v10M13 25v10h10"/>
+  </symbol>
+
+  <!-- Secondary Operations -->
+  <symbol id="secondary-machining" viewBox="0 0 48 48">
+    <circle cx="24" cy="24" r="15"/>
+    <circle cx="24" cy="24" r="6"/>
+    <path d="M24 3v6M24 39v6M3 24h6M39 24h6"/>
+    <path d="M9 9l5 5M34 34l5 5M9 39l5-5M34 14l5-5"/>
+  </symbol>
+
+  <!-- Global Supply -->
+  <symbol id="global-supply" viewBox="0 0 48 48">
+    <circle cx="24" cy="24" r="20"/>
+    <ellipse cx="24" cy="24" rx="10" ry="20"/>
+    <path d="M4 24h40M8 13h32M8 35h32"/>
+  </symbol>
+<!-- Year Established -->
+<symbol id="calendar" viewBox="0 0 48 48">
+    <rect x="6" y="10" width="36" height="32" rx="3"/>
+    <path d="M15 5v10M33 5v10M6 20h36"/>
+    <path d="M14 27h4M22 27h4M30 27h4"/>
+    <path d="M14 34h4M22 34h4M30 34h4"/>
+</symbol>
+</svg>

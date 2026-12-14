@@ -1,0 +1,484 @@
+/* ========================================
+   CHUNGYUK PRECISION VIETNAM
+   Factory & Manufacturing Facility
+======================================== */
+
+.factory-page {
+    --factory-navy: #132136;
+    --factory-orange: #e87825;
+    --factory-light: #f5f7f9;
+    --factory-text: #526071;
+    color: var(--factory-navy);
+}
+
+.factory-page *,
+.factory-page *::before,
+.factory-page *::after {
+    box-sizing: border-box;
+}
+
+.factory-page .container {
+    width: 90%;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+.factory-page section[id] {
+    scroll-margin-top: 100px;
+}
+
+/* ========================================
+   HERO SECTION
+======================================== */
+
+.factory-hero {
+    position: relative;
+    min-height: 620px;
+    display: flex;
+    align-items: center;
+    padding: 100px 0;
+    color: #ffffff;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(13, 25, 42, 0.94) 0%,
+            rgba(13, 25, 42, 0.75) 45%,
+            rgba(13, 25, 42, 0.20) 100%
+        ),
+        url("../images/cnc-production.jpg")
+        center center / cover no-repeat;
+}
+
+.factory-hero h1 {
+    font-size: clamp(36px, 4.2vw, 64px);
+    line-height: 1.15;
+    font-weight: 750;
+    color: #ffffff;
+    margin: 20px 0 26px;
+    max-width: 850px;
+}
+
+.factory-hero p:not(.factory-label) {
+    max-width: 680px;
+    font-size: 18px;
+    line-height: 1.85;
+    color: #e3e8ee;
+    margin-bottom: 34px;
+}
+
+/* ========================================
+   SECTION LABELS & TYPOGRAPHY
+======================================== */
+
+.factory-label {
+    color: var(--factory-orange);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin: 0 0 20px;
+}
+
+.factory-page h2 {
+    color: var(--factory-navy);
+    font-size: clamp(28px, 3vw, 42px);
+    line-height: 1.25;
+    font-weight: 750;
+    margin: 0 0 25px;
+}
+
+.factory-page h3 {
+    color: var(--factory-navy);
+    font-size: 23px;
+    line-height: 1.4;
+    margin: 0 0 16px;
+}
+
+.factory-section p:not(.factory-label) {
+    color: var(--factory-text);
+    font-size: 16px;
+    line-height: 1.85;
+    margin-bottom: 22px;
+}
+
+.factory-intro {
+    max-width: 850px;
+}
+
+/* ========================================
+   BUTTONS
+======================================== */
+
+.factory-page .factory-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 17px 27px;
+    margin-top: 12px;
+    background: var(--factory-orange);
+    border: 1px solid var(--factory-orange);
+    border-radius: 4px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    line-height: 1.5;
+    transition:
+        background 0.25s ease,
+        border-color 0.25s ease,
+        transform 0.25s ease;
+}
+
+.factory-page .factory-button:hover {
+    background: #c95b13;
+    border-color: #c95b13;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.factory-page .factory-button:focus-visible {
+    outline: 3px solid #e87825;
+    outline-offset: 4px;
+}
+
+/* ========================================
+   FACTORY STATISTICS
+======================================== */
+
+.factory-statistics {
+    background: var(--factory-navy);
+    padding: 42px 0;
+    border-bottom: 4px solid var(--factory-orange);
+}
+
+.factory-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.factory-stats-grid > div {
+    text-align: center;
+    padding: 18px 12px;
+    border-right: 1px solid rgba(255,255,255,0.18);
+}
+
+.factory-stats-grid > div:last-child {
+    border-right: none;
+}
+
+.factory-stats-grid strong {
+    display: block;
+    color: var(--factory-orange);
+    font-size: clamp(25px, 2.5vw, 40px);
+    font-weight: 750;
+    margin-bottom: 12px;
+}
+
+.factory-stats-grid span {
+    display: block;
+    color: #ffffff;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* ========================================
+   GENERAL SECTION LAYOUT
+======================================== */
+
+.factory-section {
+    padding: 90px 0;
+    background: #ffffff;
+}
+
+.factory-light {
+    background: var(--factory-light);
+}
+
+.factory-split {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 55px;
+    align-items: center;
+}
+
+.factory-split > img {
+    display: block;
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 7px;
+    box-shadow: 0 8px 25px rgba(19,33,54,0.08);
+}
+
+/* ========================================
+   FACTORY PHOTO CARDS
+======================================== */
+
+.factory-photo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 26px;
+    margin: 35px 0;
+}
+
+.factory-card {
+    background: #ffffff;
+    border: 1px solid #e4e8ed;
+    border-radius: 7px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(19,33,54,0.05);
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.factory-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--factory-orange);
+    box-shadow: 0 12px 28px rgba(19,33,54,0.12);
+}
+
+.factory-card img {
+    display: block;
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+}
+
+.factory-card h3 {
+    position: relative;
+    font-size: 21px;
+    margin: 25px 24px 20px;
+    padding-bottom: 14px;
+}
+
+.factory-card h3::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 35px;
+    height: 2px;
+    background: var(--factory-orange);
+}
+
+.factory-card p {
+    margin: 0 24px 26px;
+}
+
+/* ========================================
+   IMAGE COPY DETERRENCE
+======================================== */
+
+.factory-page img {
+    -webkit-user-drag: none;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+/* ========================================
+   CONTACT & QUOTATION
+======================================== */
+
+.factory-contact {
+    background: var(--factory-navy);
+    color: #ffffff;
+    text-align: center;
+    padding: 85px 0;
+}
+
+.factory-contact h2 {
+    color: #ffffff;
+    margin-bottom: 24px;
+}
+
+.factory-contact p:not(.factory-label) {
+    max-width: 800px;
+    margin: 0 auto 26px;
+    color: #e2e8f0;
+    font-size: 17px;
+    line-height: 1.85;
+}
+
+.factory-contact .factory-button {
+    margin: 12px 8px 0;
+}
+
+.factory-page .factory-button-outline {
+    background: transparent;
+    border: 1px solid #ffffff;
+    color: #ffffff;
+}
+
+.factory-page .factory-button-outline:hover {
+    background: #ffffff;
+    border-color: #ffffff;
+    color: var(--factory-navy);
+}
+
+/* ========================================
+   TABLET RESPONSIVE
+======================================== */
+
+@media (max-width: 1024px) {
+
+    .factory-hero {
+        min-height: 520px;
+    }
+
+    .factory-section {
+        padding: 65px 0;
+    }
+
+    .factory-split {
+        gap: 30px;
+    }
+
+    .factory-split > img {
+        height: 350px;
+    }
+
+    .factory-photo-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .factory-stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .factory-stats-grid > div {
+        border-right: none;
+    }
+}
+
+/* ========================================
+   MOBILE RESPONSIVE
+======================================== */
+
+@media (max-width: 767px) {
+
+    .factory-page .container {
+        width: 92%;
+    }
+
+    .factory-hero {
+        min-height: 500px;
+        padding: 70px 0;
+        background-position: center;
+    }
+
+    .factory-hero h1 {
+        font-size: 36px;
+    }
+
+    .factory-hero p:not(.factory-label) {
+        font-size: 16px;
+    }
+
+    .factory-section {
+        padding: 50px 0;
+    }
+
+    .factory-split,
+    .factory-photo-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .factory-split > img {
+        height: auto;
+        max-height: 420px;
+    }
+
+    .factory-card img {
+        height: 250px;
+    }
+
+    .factory-statistics {
+        padding: 25px 0;
+    }
+
+    .factory-stats-grid {
+        gap: 12px;
+    }
+
+    .factory-stats-grid strong {
+        font-size: 26px;
+    }
+
+    .factory-stats-grid span {
+        font-size: 13px;
+    }
+
+    .factory-contact {
+        padding: 55px 0;
+    }
+
+    .factory-contact .factory-button {
+        display: flex;
+        width: 100%;
+        max-width: 320px;
+        margin: 14px auto 0;
+    }
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    .factory-page *,
+    .factory-page *::before,
+    .factory-page *::after {
+        transition: none !important;
+    }
+}/* Final Factory Contact Section Fix */
+
+.factory-page .factory-contact {
+    background: #132136;
+    color: #ffffff;
+    padding: 85px 0;
+    text-align: center;
+}
+
+.factory-page .factory-contact h2 {
+    color: #ffffff;
+}
+
+.factory-page .factory-contact p:not(.factory-label) {
+    color: #e2e8f0;
+}
+
+.factory-page .factory-contact .factory-label {
+    color: #e87825;
+}
+
+.factory-page .factory-contact .factory-button {
+    background: #e87825;
+    border-color: #e87825;
+    color: #ffffff;
+}
+
+.factory-page .factory-contact .factory-button-outline {
+    background: transparent;
+    border: 1px solid #ffffff;
+    color: #ffffff;
+}
+
+.factory-page .factory-contact .factory-button:hover {
+    background: #c95b13;
+    border-color: #c95b13;
+}
+
+.factory-page .factory-contact .factory-button-outline:hover {
+    background: #ffffff;
+    border-color: #ffffff;
+    color: #132136;
+}
+
+@media (max-width: 767px) {
+    .factory-page .factory-contact {
+        padding: 55px 0;
+    }
+}

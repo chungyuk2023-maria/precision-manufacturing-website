@@ -1,0 +1,665 @@
+
+/* ========================================
+   CHUNGYUK PRECISION VIETNAM
+   Corporate About Us Page
+======================================== */
+
+.company-about-page {
+    --company-navy: #102238;
+    --company-orange: #ef7824;
+    --company-text: #526071;
+    --company-light: #f4f6f9;
+    --company-border: #e2e7ed;
+
+    color: var(--company-navy);
+    line-height: 1.8;
+}
+
+.company-about-page * {
+    box-sizing: border-box;
+}
+
+.company-about-page .container {
+    width: 90%;
+    max-width: 1320px;
+    margin: 0 auto;
+}
+
+.company-about-page section[id] {
+    scroll-margin-top: 100px;
+}
+
+
+/* ========================================
+   01. ABOUT HERO
+======================================== */
+
+.company-hero {
+    min-height: 460px;
+    display: flex;
+    align-items: center;
+    padding: 90px 0;
+    color: #ffffff;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(10, 24, 42, 0.92),
+            rgba(10, 24, 42, 0.55)
+        ),
+        url("../images/hero-cnc-production.jpg")
+        center center / cover no-repeat;
+}
+
+.company-hero h1 {
+    font-size: clamp(36px, 4.5vw, 64px);
+    line-height: 1.15;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 20px 0 24px;
+}
+
+.company-hero p {
+    max-width: 650px;
+    font-size: 18px;
+    color: #e1e7ef;
+    margin-bottom: 30px;
+}
+
+.company-eyebrow {
+    display: inline-block;
+    color: var(--company-orange);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+
+/* ========================================
+   02. BUTTONS
+======================================== */
+
+.company-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 25px;
+    background: var(--company-orange);
+    color: #ffffff;
+    border: 1px solid var(--company-orange);
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    transition: background 0.25s ease,
+                transform 0.25s ease;
+}
+
+.company-button:hover {
+    background: #d96316;
+    border-color: #d96316;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.company-button-outline {
+    background: transparent;
+    border-color: #ffffff;
+}
+
+.company-button:focus-visible {
+    outline: 3px solid #ef7824;
+    outline-offset: 4px;
+}
+
+
+/* ========================================
+   03. GENERAL SECTION LAYOUT
+======================================== */
+
+.company-section {
+    padding: 85px 0;
+}
+
+.company-light {
+    background: var(--company-light);
+}
+
+.company-split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.company-copy h2,
+.company-heading h2 {
+    color: var(--company-navy);
+    font-size: clamp(28px, 3vw, 40px);
+    line-height: 1.25;
+    font-weight: 700;
+    margin: 0 0 25px;
+}
+
+.company-copy p {
+    color: var(--company-text);
+    font-size: 16px;
+    line-height: 1.85;
+    margin-bottom: 18px;
+}
+
+.company-copy .company-button {
+    margin-top: 12px;
+}
+
+.company-image {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 12px 35px rgba(16, 34, 56, 0.10);
+}
+
+.company-image img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: center;
+}
+
+.company-heading {
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto 45px;
+}
+
+.company-heading p {
+    color: var(--company-text);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   04. COMPANY STATISTICS
+======================================== */
+
+.company-statistics {
+    background: var(--company-navy);
+    padding: 45px 0 30px;
+    border-bottom: 3px solid var(--company-orange);
+}
+
+.company-stat-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+}
+
+.company-stat {
+    text-align: center;
+    padding: 20px 12px;
+    border-right: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.company-stat:last-child {
+    border-right: none;
+}
+
+.company-stat strong {
+    display: block;
+    color: var(--company-orange);
+    font-size: clamp(26px, 2.5vw, 38px);
+    line-height: 1.3;
+    margin-bottom: 12px;
+    font-weight: 700;
+}
+
+.company-stat span {
+    display: block;
+    color: #ffffff;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.company-stat-note {
+    color: #bdc8d6;
+    font-size: 12px;
+    text-align: center;
+    margin: 20px auto 0;
+    padding: 0 20px;
+}
+
+
+/* ========================================
+   05. MANUFACTURING EXPERTISE
+======================================== */
+
+.company-card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.company-card {
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid var(--company-border);
+    border-radius: 8px;
+    box-shadow: 0 6px 20px rgba(16, 34, 56, 0.05);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.company-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(16, 34, 56, 0.10);
+}
+
+.company-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.company-card-body {
+    padding: 28px;
+}
+
+.company-card-body::before {
+    content: "";
+    display: block;
+    width: 35px;
+    height: 3px;
+    background: var(--company-orange);
+    margin-bottom: 16px;
+}
+
+.company-card h3 {
+    font-size: 21px;
+    line-height: 1.4;
+    color: var(--company-navy);
+    margin: 0 0 12px;
+}
+
+.company-card p {
+    font-size: 15px;
+    color: var(--company-text);
+    margin: 0;
+}
+
+
+/* ========================================
+   06. WHY CHOOSE CHUNGYUK
+======================================== */
+
+.company-strength-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.company-strength {
+    background: #ffffff;
+    border: 1px solid var(--company-border);
+    border-radius: 7px;
+    padding: 30px;
+    transition: border-color 0.25s ease,
+                transform 0.25s ease;
+}
+
+.company-strength:hover {
+    border-color: var(--company-orange);
+    transform: translateY(-3px);
+}
+
+.company-strength > span {
+    display: block;
+    color: var(--company-orange);
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.company-strength h3 {
+    color: var(--company-navy);
+    font-size: 20px;
+    line-height: 1.4;
+    margin: 0 0 12px;
+}
+
+.company-strength p {
+    color: var(--company-text);
+    font-size: 15px;
+    margin: 0;
+}
+
+
+/* ========================================
+   07. QUALITY COMMITMENT
+======================================== */
+
+.company-checklist {
+    list-style: none;
+    padding: 0;
+    margin: 22px 0;
+}
+
+.company-checklist li {
+    position: relative;
+    padding-left: 28px;
+    margin-bottom: 12px;
+    font-size: 15px;
+    color: var(--company-navy);
+}
+
+.company-checklist li::before {
+    content: "\2713";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: var(--company-orange);
+    font-size: 18px;
+    font-weight: 700;
+}
+
+
+/* ========================================
+   08. GLOBAL BUSINESS SCOPE
+======================================== */
+
+.company-global {
+    background: #f4f6f9;
+}
+
+.company-world-map {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto 35px;
+    position: relative;
+}
+
+.company-world-map:empty {
+    display: none;
+}
+
+.company-world-map img,
+.company-world-map svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.company-global-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.company-global-grid article {
+    background: #ffffff;
+    border: 1px solid var(--company-border);
+    border-top: 3px solid var(--company-orange);
+    border-radius: 6px;
+    padding: 25px 18px;
+    text-align: center;
+}
+
+.company-global-grid h3 {
+    color: var(--company-navy);
+    font-size: 19px;
+    line-height: 1.4;
+    margin: 0 0 8px;
+}
+
+.company-global-grid p {
+    color: var(--company-text);
+    font-size: 14px;
+    margin: 0;
+}
+
+.company-global-description {
+    max-width: 900px;
+    text-align: center;
+    margin: 35px auto 0;
+    color: var(--company-text);
+    font-size: 16px;
+}
+
+
+/* ========================================
+   09. MISSION, VISION & VALUES
+======================================== */
+
+.company-values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.company-value {
+    background: #ffffff;
+    border: 1px solid var(--company-border);
+    border-radius: 7px;
+    padding: 32px;
+}
+
+.company-value h3 {
+    color: var(--company-navy);
+    font-size: 23px;
+    margin: 0 0 20px;
+}
+
+.company-value h3::after {
+    content: "";
+    display: block;
+    width: 35px;
+    height: 3px;
+    background: var(--company-orange);
+    margin-top: 12px;
+}
+
+.company-value p {
+    color: var(--company-text);
+    font-size: 15px;
+}
+
+.company-value .company-checklist {
+    margin-bottom: 0;
+}
+
+
+/* ========================================
+   10. CONTACT AND QUOTATION
+======================================== */
+
+.company-contact {
+    background: var(--company-navy);
+    padding: 75px 0;
+    text-align: center;
+    color: #ffffff;
+}
+
+.company-contact h2 {
+    color: #ffffff;
+    font-size: clamp(28px, 3vw, 40px);
+    line-height: 1.3;
+    margin: 0 0 20px;
+}
+
+.company-contact p {
+    color: #d1dae5;
+    max-width: 700px;
+    margin: 0 auto 30px;
+    font-size: 16px;
+}
+
+.company-contact .company-button {
+    margin: 6px;
+}
+
+
+/* ========================================
+   11. TABLET RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 1024px) {
+
+    .company-section {
+        padding: 65px 0;
+    }
+
+    .company-split {
+        gap: 35px;
+    }
+
+    .company-stat-grid {
+        grid-template-columns: repeat(3, 1fr);
+        row-gap: 20px;
+    }
+
+    .company-stat:nth-child(3n) {
+        border-right: none;
+    }
+
+    .company-strength-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .company-global-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .company-card-body,
+    .company-value {
+        padding: 22px;
+    }
+}
+
+
+/* ========================================
+   12. MOBILE RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 768px) {
+
+    .company-about-page .container {
+        width: 90%;
+    }
+
+    .company-hero {
+        min-height: 400px;
+        padding: 65px 0;
+        text-align: center;
+        background-position: center;
+    }
+
+    .company-hero h1 {
+        font-size: 34px;
+    }
+
+    .company-hero p {
+        font-size: 16px;
+    }
+
+    .company-section {
+        padding: 50px 0;
+    }
+
+    .company-split,
+    .company-card-grid,
+    .company-strength-grid,
+    .company-values-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .company-heading {
+        margin-bottom: 30px;
+    }
+
+    .company-copy h2,
+    .company-heading h2 {
+        font-size: 28px;
+    }
+
+    .company-stat-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .company-stat {
+        border-right: none;
+        padding: 15px 8px;
+    }
+
+    .company-stat:nth-child(odd) {
+        border-right: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .company-stat strong {
+        font-size: 29px;
+    }
+
+    .company-stat span {
+        font-size: 12px;
+    }
+
+    .company-global-grid {
+        gap: 12px;
+    }
+
+    .company-global-grid article {
+        padding: 20px 10px;
+    }
+
+    .company-global-grid h3 {
+        font-size: 17px;
+    }
+
+    .company-contact {
+        padding: 50px 0;
+    }
+
+    .company-contact .company-button {
+        display: flex;
+        width: 100%;
+        max-width: 320px;
+        margin: 12px auto;
+    }
+}
+
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .company-about-page *,
+    .company-about-page *::before,
+    .company-about-page *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+/* About Us - Factory Entrance Layout */
+
+@media (min-width: 992px) {
+    #company-overview .company-split {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 36px;
+        align-items: center;
+    }
+}
+
+#company-overview img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: auto;
+    min-height: 0;
+    border-radius: 8px;
+    object-fit: cover;
+}

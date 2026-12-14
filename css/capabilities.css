@@ -1,0 +1,735 @@
+/* ========================================
+   CHUNG YUK PRECISION VIETNAM
+   Manufacturing Capabilities Page
+======================================== */
+
+.capabilities-catalog {
+    --cap-navy: #132237;
+    --cap-orange: #ed7922;
+    --cap-text: #526173;
+    --cap-light: #f4f6f8;
+    --cap-border: #e2e7ed;
+}
+
+/* Main container */
+
+.capabilities-catalog .container {
+    width: 92%;
+    max-width: 1440px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Hero section */
+
+.capabilities-catalog .industry-hero {
+    padding: 75px 0;
+}
+
+.capabilities-catalog .industry-hero h1 {
+    font-size: clamp(32px, 3.2vw, 52px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.capabilities-catalog .industry-hero p {
+    max-width: 850px;
+    line-height: 1.8;
+}
+
+/* Manufacturing capacity statistics */
+
+.capabilities-catalog .capabilities-capacity {
+    background: var(--cap-navy);
+    padding: 40px 0;
+    color: #ffffff;
+}
+
+.capabilities-catalog .capabilities-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0;
+    text-align: center;
+}
+
+.capabilities-stats > * {
+    padding: 20px 15px;
+    border-right: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.capabilities-stats > *:last-child {
+    border-right: none;
+}
+
+.capabilities-stats strong,
+.capabilities-stats h3,
+.capabilities-stats b {
+    display: block;
+    color: #ff8939;
+    font-size: clamp(24px, 2.3vw, 40px);
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 12px;
+}
+
+.capabilities-stats span,
+.capabilities-stats p {
+    display: block;
+    color: #ffffff;
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* General section spacing */
+
+.capabilities-catalog .section {
+    padding: 75px 0;
+}
+
+.capabilities-catalog h2 {
+    color: var(--cap-navy);
+    font-size: clamp(26px, 2.5vw, 40px);
+    line-height: 1.25;
+    margin-bottom: 24px;
+}
+
+.capabilities-catalog .section-label {
+    color: var(--cap-orange);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Balanced text and image layout */
+
+.capabilities-catalog .capabilities-split {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: 40px;
+}
+
+.capabilities-split img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.capabilities-split p {
+    color: var(--cap-text);
+    line-height: 1.85;
+    margin-bottom: 18px;
+}
+
+.capabilities-split li {
+    line-height: 1.8;
+    margin-bottom: 8px;
+}
+
+/* Manufacturing and equipment cards */
+
+.capabilities-catalog .industry-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 26px;
+}
+
+.capabilities-catalog .industry-card {
+    background: #ffffff;
+    border: 1px solid var(--cap-border);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(19, 34, 55, 0.05);
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.capabilities-catalog .industry-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(19, 34, 55, 0.10);
+}
+
+.capabilities-catalog .industry-photo {
+    width: 100%;
+    height: 260px;
+    overflow: hidden;
+    background: #f4f6f8;
+}
+
+.capabilities-catalog .industry-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.capabilities-catalog .industry-card h3 {
+    color: var(--cap-navy);
+    font-size: 22px;
+    line-height: 1.4;
+}
+
+.capabilities-catalog .industry-card p {
+    color: var(--cap-text);
+    line-height: 1.75;
+}
+
+/* Machine profiles */
+
+.capabilities-catalog .machine-profiles {
+    background: var(--cap-light);
+}
+
+.machine-profiles .industry-photo img,
+.auxiliary-equipment .industry-photo img {
+    object-fit: contain;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+/* Technical specifications */
+
+.capabilities-catalog table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    font-size: 15px;
+}
+
+.capabilities-catalog th,
+.capabilities-catalog td {
+    padding: 14px 18px;
+    border: 1px solid var(--cap-border);
+    text-align: left;
+}
+
+.capabilities-catalog th {
+    background: var(--cap-navy);
+    color: #ffffff;
+}
+
+.capabilities-catalog tbody tr:nth-child(even) {
+    background: var(--cap-light);
+}
+
+/* Manufacturing operations */
+
+.capabilities-catalog .machining-operations {
+    background: var(--cap-light);
+}
+
+.capabilities-catalog .quality-assurance {
+    background: var(--cap-light);
+}
+
+/* Quotation section */
+
+.capabilities-catalog .capabilities-contact {
+    background: var(--cap-navy);
+    color: #ffffff;
+    padding: 80px 0;
+    text-align: center;
+    border-bottom: 3px solid var(--cap-orange);
+}
+
+.capabilities-contact h2 {
+    color: #ffffff;
+}
+
+.capabilities-contact p {
+    color: #dce4ee;
+    max-width: 800px;
+    margin: 0 auto 28px;
+    line-height: 1.8;
+}
+
+.capabilities-contact .cta-button {
+    display: inline-block;
+    margin: 8px;
+}
+
+.capabilities-contact .capabilities-outline {
+    display: inline-block;
+    color: #ffffff;
+    border: 1px solid #ffffff;
+    padding: 15px 25px;
+    border-radius: 4px;
+    text-decoration: none;
+    margin: 8px;
+}
+
+/* Tablet responsive layout */
+
+@media (max-width: 991px) {
+
+    .capabilities-catalog .capabilities-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .capabilities-stats > * {
+        border-right: none;
+    }
+
+    .capabilities-catalog .industry-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .capabilities-catalog .capabilities-split {
+        gap: 25px;
+    }
+}
+
+/* Mobile responsive layout */
+
+@media (max-width: 767px) {
+
+    .capabilities-catalog .container {
+        width: 90%;
+    }
+
+    .capabilities-catalog .section {
+        padding: 45px 0;
+    }
+
+    .capabilities-catalog .industry-hero {
+        padding: 50px 0;
+    }
+
+    .capabilities-catalog .capabilities-split,
+    .capabilities-catalog .industry-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .capabilities-catalog .industry-photo {
+        height: 230px;
+    }
+
+    .capabilities-stats > * {
+        padding: 12px 5px;
+    }
+
+    .capabilities-stats span,
+    .capabilities-stats p {
+        font-size: 13px;
+    }
+
+    .capabilities-catalog table {
+        display: block;
+        overflow-x: auto;
+    }
+
+    .capabilities-catalog .capabilities-contact {
+        padding: 50px 0;
+    }
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .capabilities-catalog .industry-card {
+        transition: none;
+    }
+
+    .capabilities-catalog .industry-card:hover {
+        transform: none;
+    }
+}/* Machine Technical Specifications */
+
+.machine-spec-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 14px;
+}
+
+.machine-spec-table th {
+    background: #132237;
+    color: #ffffff;
+    padding: 13px 16px;
+    text-align: left;
+}
+
+.machine-spec-table td {
+    padding: 12px 16px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.machine-spec-table tbody tr:nth-child(even) {
+    background: #f4f6f8;
+}
+
+.machine-spec-table td:last-child {
+    font-weight: 600;
+    color: #132237;
+}
+
+.machine-spec-table tbody tr:hover {
+    background: #fff3e8;
+}
+
+.machine-spec-note {
+    font-size: 12px;
+    color: #64748b;
+    line-height: 1.6;
+}/* ========================================
+   Advanced Tooling & Automation Systems
+======================================== */
+
+#auxiliary-equipment {
+    background: #f7f8fa;
+}
+
+.equipment-intro {
+    max-width: 850px;
+    margin: 16px 0 32px;
+    line-height: 1.8;
+}
+
+.equipment-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.equipment-card {
+    position: relative;
+    min-width: 0;
+    aspect-ratio: 3 / 2;
+    overflow: hidden;
+    border-radius: 8px;
+    background: #ffffff;
+    box-shadow: 0 5px 20px rgba(15, 30, 50, 0.08);
+    isolation: isolate;
+    cursor: default;
+}
+
+.equipment-card img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.55s ease;
+    pointer-events: none;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+/* Default gradient overlay */
+
+.equipment-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 24px;
+    background: linear-gradient(
+        to top,
+        rgba(17, 32, 52, 0.95) 0%,
+        rgba(17, 32, 52, 0.35) 30%,
+        transparent 65%
+    );
+    transition: background 0.4s ease;
+}
+
+.equipment-overlay h3 {
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0;
+    line-height: 1.3;
+}
+
+/* Orange accent line */
+
+.equipment-overlay h3::after {
+    content: "";
+    display: block;
+    width: 28px;
+    height: 2px;
+    margin-top: 12px;
+    background: #ef8027;
+    transition: width 0.35s ease;
+}
+
+/* Hidden description */
+
+.equipment-overlay p {
+    color: #ffffff;
+    font-size: 14px;
+    line-height: 1.65;
+    margin: 0;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition:
+        opacity 0.35s ease,
+        max-height 0.45s ease,
+        margin 0.35s ease;
+}
+
+/* Hover and keyboard focus effects */
+
+.equipment-card:hover img,
+.equipment-card:focus img {
+    transform: scale(1.05);
+}
+
+.equipment-card:hover .equipment-overlay,
+.equipment-card:focus .equipment-overlay {
+    background: rgba(17, 32, 52, 0.88);
+    justify-content: center;
+}
+
+.equipment-card:hover .equipment-overlay p,
+.equipment-card:focus .equipment-overlay p {
+    max-height: 220px;
+    opacity: 1;
+    margin-top: 16px;
+}
+
+.equipment-card:hover h3::after,
+.equipment-card:focus h3::after {
+    width: 48px;
+}
+
+.equipment-card:focus-visible {
+    outline: 3px solid #ef8027;
+    outline-offset: 4px;
+}
+
+/* Equipment image credit */
+
+.equipment-credit {
+    font-size: 12px;
+    color: #64748b;
+    text-align: right;
+    margin-top: 14px;
+}
+
+/* Laser marking section */
+
+.equipment-laser {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 36px;
+    margin-top: 48px;
+    padding: 32px;
+    background: #ffffff;
+    border-radius: 8px;
+}
+
+.equipment-laser img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+.equipment-laser h3 {
+    color: #122034;
+    font-size: 24px;
+    margin-bottom: 16px;
+}
+
+.equipment-laser p {
+    line-height: 1.8;
+}
+
+#machining-operations {
+    scroll-margin-top: 110px;
+}
+
+/* Tablet layout */
+
+@media (max-width: 991px) {
+    .equipment-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+    .equipment-gallery {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .equipment-laser {
+        grid-template-columns: 1fr;
+        padding: 20px;
+        gap: 24px;
+    }
+
+    .equipment-overlay {
+        padding: 20px;
+    }
+
+    .equipment-overlay h3 {
+        font-size: 19px;
+    }
+}
+
+/* Touchscreen accessibility */
+
+@media (hover: none), (pointer: coarse) {
+    .equipment-card {
+        aspect-ratio: auto;
+    }
+
+    .equipment-card img {
+        aspect-ratio: 3 / 2;
+    }
+
+    .equipment-overlay {
+        position: relative;
+        background: #122034;
+    }
+
+    .equipment-overlay p {
+        max-height: none;
+        opacity: 1;
+        margin-top: 12px;
+    }
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    .equipment-card *,
+    .equipment-card *::after {
+        transition: none !important;
+        transform: none !important;
+    }
+}/* Equipment Gallery - Final Refinements */
+
+.equipment-card:hover .equipment-overlay,
+.equipment-card:focus .equipment-overlay {
+    background: rgba(17, 32, 52, 0.78);
+}
+
+.capabilities-catalog .equipment-credit {
+    font-size: 12px;
+    color: #64748b;
+    text-align: right;
+    margin-top: 12px;
+}/* Laser Marking - 50:50 Layout */
+
+.capabilities-catalog .equipment-laser {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: 40px;
+    margin-top: 60px;
+    padding: 32px;
+    background: #ffffff;
+    border-radius: 10px;
+}
+
+.equipment-laser .laser-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.equipment-laser .laser-content h3 {
+    font-size: 28px;
+    line-height: 1.3;
+    color: #112034;
+    margin-bottom: 20px;
+}
+
+.equipment-laser .laser-content p {
+    line-height: 1.8;
+}
+
+.laser-features {
+    list-style: none;
+    padding: 0;
+    margin-top: 24px;
+}
+
+.laser-features li {
+    position: relative;
+    padding-left: 26px;
+    margin-bottom: 12px;
+    color: #112034;
+}
+
+.laser-features li::before {
+    content: "\2713";
+    position: absolute;
+    left: 0;
+    color: #ed7825;
+    font-weight: 700;
+}
+
+@media (max-width: 767px) {
+    .capabilities-catalog .equipment-laser {
+        grid-template-columns: 1fr;
+        gap: 24px;
+        padding: 20px;
+        margin-top: 32px;
+    }
+
+    .equipment-laser .laser-content h3 {
+        font-size: 24px;
+    }
+}/* Capabilities Page - Final Visual Refinements */
+
+/* Laser marking image proportions */
+
+.capabilities-catalog .equipment-laser .laser-image img {
+    width: 100%;
+    height: auto;
+    max-height: 480px;
+    object-fit: contain;
+    object-position: center;
+}
+
+/* Laser marking paragraph spacing */
+
+.equipment-laser .laser-content p {
+    margin-bottom: 16px;
+}
+
+/* Correct CTA button text colors */
+
+.capabilities-catalog a.cta-button,
+.capabilities-catalog a.cta-button:visited {
+    color: #ffffff;
+}
+
+.capabilities-catalog a.cta-button:hover {
+    color: #ffffff;
+    background-color: #c85b13;
+}
+
+/* Mobile image adjustment */
+
+@media (max-width: 767px) {
+    .capabilities-catalog .equipment-laser .laser-image img {
+        max-height: 360px;
+    }
+}/* Final Contact Section Button Styling */
+
+.capabilities-contact .capabilities-outline {
+    background: transparent !important;
+    color: #ffffff !important;
+    border: 1px solid #ffffff;
+    transition: all 0.3s ease;
+}
+
+.capabilities-contact .capabilities-outline:hover {
+    background: #ffffff !important;
+    color: #122034 !important;
+    border-color: #ffffff;
+}

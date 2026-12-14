@@ -68,14 +68,15 @@ nav a:hover {
 
 /* 3. Homepage Hero Section */
 
+
 .hero {
     background:
         linear-gradient(
             90deg,
-            rgba(16, 29, 48, 0.90),
-            rgba(16, 29, 48, 0.25)
+            rgba(16, 29, 48, 0.65),
+            rgba(16, 29, 48, 0.15)
         ),
-        url("../images/hero-banner.jpg");
+        url("../images/hero-cnc-production.jpg");
 
     background-size: cover;
     background-position: center;
@@ -1274,14 +1275,119 @@ p {
 
 /* 3. Homepage Hero Banner */
 
+
 .hero {
-    min-height: 680px;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background: #101d30;
+
+    color: #ffffff;
+    padding: 80px 0;
+    min-height: clamp(500px, 42vw, 850px);
     display: flex;
     align-items: center;
-    padding: 100px 0;
-    background-position: center;
+}
+
+/* ===================================
+   HOMEPAGE HERO CAROUSEL
+=================================== */
+
+.hero-slides {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.hero-slide {
+    position: absolute;
+    inset: 0;
     background-size: cover;
-    box-sizing: border-box;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 0;
+    transition: opacity 1.2s ease-in-out;
+}
+
+.hero-slide.active {
+    opacity: 1;
+}
+
+/* Slide 01 - Factory Entrance */
+
+.hero-slide-1 {
+    background-image:
+        url("../images/hero-factory-entrance-v2.webp");
+
+    background-position: center 55%;
+}
+
+/* Slide 02 - CNC Production Video */
+
+.hero-slide-2 {
+    background-image:
+        url("../images/hero-cnc-production.jpg");
+}
+
+.hero-slide-2 video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+/* Slide 03 - CNC Production Photo */
+
+.hero-slide-3 {
+    background-image:
+        url("../images/hero-cnc-production.jpg");
+}
+
+/* Cinematic Dark Overlay */
+
+
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(16, 29, 48, 0.08) 0%,
+        rgba(16, 29, 48, 0.15) 35%,
+        rgba(16, 29, 48, 0.65) 65%,
+        rgba(16, 29, 48, 0.85) 100%
+    );
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* Keep Existing Hero Text Visible */
+
+.hero > .container {
+    position: relative;
+    z-index: 2;
+}
+
+/* Mobile Responsive Settings */
+
+@media (max-width: 768px) {
+    .hero-slide {
+        background-position: center;
+    }
+
+    .hero-overlay {
+        background: rgba(16, 29, 48, 0.65);
+    }
+}
+
+/* Reduced Motion Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    .hero-slide {
+        transition: none;
+    }
 }
 
 .hero .container {
@@ -1963,4 +2069,605 @@ main section[id] {
     html {
         scroll-behavior: auto;
     }
+}
+/* Clickable Hero Background */
+
+.hero {
+    cursor: pointer;
+}
+
+.hero > .container {
+    cursor: default;
+}
+
+.hero a,
+.hero button {
+    cursor: pointer;
+}
+
+/* ===================================
+   HERO RIGHT-SIDE CONTENT LAYOUT
+=================================== */
+
+
+@media (min-width: 769px) {
+
+    .hero > .container {
+        width: 100%;
+        max-width: none;
+        margin: 0 auto;
+        padding-left: 63%;
+        padding-right: 4%;
+        box-sizing: border-box;
+        text-align: left;
+    }
+
+    .hero h1 {
+        font-size: clamp(28px, 2.3vw, 48px);
+        line-height: 1.2;
+        width: 100%;
+        max-width: none;
+    }
+
+    .hero p {
+        width: 100%;
+        max-width: none;
+    }
+}
+
+/* Mobile Hero Layout */
+
+@media (max-width: 768px) {
+
+    .hero > .container {
+        width: 100%;
+        padding-left: 24px;
+        padding-right: 24px;
+        box-sizing: border-box;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: clamp(28px, 6vw, 38px);
+    }
+
+    .hero-overlay {
+        background: rgba(16, 29, 48, 0.65);
+    }
+}
+
+/* ===================================
+   HERO CAROUSEL NAVIGATION CONTROLS
+=================================== */
+
+/* Previous and Next Arrows */
+
+.hero-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 5;
+
+    width: 44px;
+    height: 44px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(16, 29, 48, 0.45);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 50%;
+
+    color: #ffffff;
+    font-size: 20px;
+    cursor: pointer;
+
+    transition: background 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.hero-prev {
+    left: 18px;
+}
+
+.hero-next {
+    right: 18px;
+}
+
+.hero-arrow:hover {
+    background: #ed7625;
+    border-color: #ed7625;
+}
+
+/* Bottom Carousel Controls */
+
+.hero-controls {
+    position: absolute;
+    bottom: 22px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 5;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 6px 14px;
+
+    background: rgba(16, 29, 48, 0.65);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 30px;
+}
+
+/* Slide Indicator Dots */
+
+.hero-dot {
+    position: relative;
+    width: 24px;
+    height: 32px;
+    padding: 0;
+
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.hero-dot::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 9px;
+    height: 9px;
+    background: rgba(255, 255, 255, 0.65);
+    border-radius: 20px;
+
+    transition: all 0.3s ease;
+}
+
+.hero-dot.active::before {
+    width: 24px;
+    background: #ed7625;
+}
+
+.hero-dot:hover::before {
+    background: #ffffff;
+}
+
+/* Pause and Play Button */
+
+.hero-pause {
+    background: transparent;
+    border: none;
+    color: #ffffff;
+
+    width: 32px;
+    height: 32px;
+
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.hero-pause:hover {
+    color: #ed7625;
+}
+
+/* Keyboard Accessibility */
+
+.hero-arrow:focus-visible,
+.hero-dot:focus-visible,
+.hero-pause:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 3px;
+}
+
+/* Mobile Carousel Controls */
+
+@media (max-width: 768px) {
+
+    .hero-arrow {
+        display: none;
+    }
+
+    .hero-controls {
+        bottom: 14px;
+    }
+
+    .hero {
+        padding-bottom: 100px;
+    }
+}
+
+/* =========================================
+   QUALITY CONTROL - UPGRADED PHOTO LAYOUT
+========================================= */
+
+.qc-feature {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    align-items: center;
+    gap: 48px;
+    margin: 40px 0;
+}
+
+.qc-feature-media {
+    overflow: hidden;
+    border-radius: 8px;
+    background: #102238;
+}
+
+.qc-feature-media img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.qc-photo-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    margin: 40px 0;
+}
+
+.qc-photo-grid .quality-card {
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid #e3e7ec;
+    border-radius: 8px;
+    box-shadow: 0 4px 16px rgba(16, 34, 56, 0.06);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.qc-photo-grid .quality-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 24px rgba(16, 34, 56, 0.12);
+}
+
+.qc-photo-grid .quality-card img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.qc-photo-grid .quality-card-content {
+    padding: 22px;
+}
+
+.qc-photo-grid h3 {
+    font-size: 19px;
+    color: #102238;
+}
+
+.qc-photo-grid p {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.qc-certification {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    padding: 32px;
+    margin-top: 45px;
+    background: #132238;
+    color: #ffffff;
+    border-radius: 8px;
+    border-left: 5px solid #ed7625;
+}
+
+.qc-certification img {
+    display: block;
+    width: 120px;
+    height: auto;
+    border-radius: 3px;
+}
+
+.qc-certification h3 {
+    color: #ed7625;
+    font-size: 28px;
+    margin: 10px 0;
+}
+
+.qc-certification p {
+    color: #ffffff;
+}
+
+.qc-certificate-link {
+    display: inline-block;
+    color: #ff914d;
+    font-weight: 600;
+    text-decoration: none;
+    margin-top: 12px;
+}
+
+.qc-certificate-link:hover {
+    text-decoration: underline;
+}
+
+/* Tablet Layout */
+
+@media (max-width: 1024px) {
+
+    .qc-feature {
+        gap: 28px;
+    }
+
+    .qc-photo-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+/* Mobile Layout */
+
+@media (max-width: 768px) {
+
+    .qc-feature {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .qc-photo-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .qc-photo-grid .quality-card img {
+        height: 240px;
+    }
+
+    .qc-certification {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px;
+    }
+
+}
+
+/* Reduced Motion Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .qc-photo-grid .quality-card {
+        transition: none;
+    }
+
+    .qc-photo-grid .quality-card:hover {
+        transform: none;
+    }
+
+}
+
+/* QC Main Feature Photograph */
+
+.quality-feature-image {
+    width: 100%;
+    align-self: center;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.quality-feature-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: 65% center;
+    border-radius: 8px;
+}
+
+/* Mobile QC Feature Photograph */
+
+@media (max-width: 768px) {
+    .quality-feature-image img {
+        aspect-ratio: 16 / 9;
+        object-position: center;
+    }
+}
+/* Main Quality Inspection Photograph */
+
+.quality-feature-image {
+    width: 100%;
+    align-self: center;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.quality-feature-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    aspect-ratio: auto;
+    object-fit: contain;
+    border-radius: 8px;
+}/* =====================================
+   Packaging & Shipment Preparation
+===================================== */
+
+.packaging-section {
+    padding: 90px 0;
+    background: #f5f7fa;
+    border-top: 1px solid #e5e9ef;
+}
+
+.packaging-heading {
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto 45px;
+}
+
+.packaging-label {
+    display: block;
+    color: #e87924;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+}
+
+.packaging-heading h2 {
+    color: #132238;
+    font-size: clamp(28px, 3vw, 38px);
+    line-height: 1.25;
+    margin: 0 0 18px;
+}
+
+.packaging-heading p {
+    color: #536174;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.packaging-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+}
+
+.packaging-card {
+    background: #ffffff;
+    border: 1px solid #e5e9ef;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(19, 34, 56, 0.06);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.packaging-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(19, 34, 56, 0.12);
+}
+
+.packaging-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: center;
+}
+
+.packaging-card-content {
+    padding: 28px;
+}
+
+.packaging-card-content::before {
+    content: "";
+    display: block;
+    width: 40px;
+    height: 3px;
+    background: #e87924;
+    margin-bottom: 18px;
+}
+
+.packaging-card-content h3 {
+    color: #132238;
+    font-size: 22px;
+    margin: 0 0 12px;
+}
+
+.packaging-card-content p {
+    color: #536174;
+    font-size: 16px;
+    line-height: 1.75;
+    margin: 0;
+}
+
+/* Tablet Layout */
+
+@media (max-width: 1024px) {
+    .packaging-grid {
+        gap: 20px;
+    }
+
+    .packaging-card-content {
+        padding: 22px;
+    }
+}
+
+/* Mobile Layout */
+
+@media (max-width: 768px) {
+    .packaging-section {
+        padding: 55px 0;
+    }
+
+    .packaging-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .packaging-heading {
+        margin-bottom: 30px;
+    }
+
+    .packaging-heading p {
+        font-size: 16px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .packaging-card {
+        transition: none;
+    }
+
+    .packaging-card:hover {
+        transform: none;
+    }
+}/* About Us - Contact and Quotation Section */
+
+.company-about-page .company-contact {
+    background: #132238;
+    color: #ffffff;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.company-about-page .company-contact h2 {
+    color: #ffffff;
+}
+
+.company-about-page .company-contact p {
+    color: #d5dee9;
+}
+
+.company-about-page .company-contact .company-eyebrow {
+    color: #ff832b;
+}
+
+.company-about-page .company-contact .company-button-outline {
+    color: #ffffff;
+    border: 1px solid #ffffff;
+    background: transparent;
+}
+
+.company-about-page .company-contact .company-button-outline:hover {
+    background: #ffffff;
+    color: #132238;
+}/* About Us - Final Contact Background Fix */
+
+.company-about-page section#contact.company-contact {
+    background: #132238 !important;
+    color: #ffffff !important;
+}
+
+.company-about-page #contact h2 {
+    color: #ffffff !important;
+}
+
+.company-about-page #contact p {
+    color: #d5dee9 !important;
+}
+
+.company-about-page #contact .company-button-outline {
+    color: #ffffff !important;
+    border-color: #ffffff !important;
 }

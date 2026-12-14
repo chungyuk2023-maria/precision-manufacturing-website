@@ -1,0 +1,1107 @@
+/* ========================================
+   CHUNGYUK - QUALITY ASSURANCE PAGE
+======================================== */
+
+.quality-page {
+    --quality-navy: #132136;
+    --quality-orange: #e87825;
+    --quality-text: #526071;
+    --quality-light: #f4f6f8;
+    --quality-white: #ffffff;
+
+    color: var(--quality-navy);
+    background: #ffffff;
+}
+
+.quality-page *,
+.quality-page *::before,
+.quality-page *::after {
+    box-sizing: border-box;
+}
+
+.quality-page .container {
+    width: 90%;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+.quality-page section[id] {
+    scroll-margin-top: 110px;
+}
+
+/* ========================================
+   TYPOGRAPHY
+======================================== */
+
+.quality-page .quality-label {
+    color: var(--quality-orange);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin: 0 0 22px;
+}
+
+.quality-page h2 {
+    color: var(--quality-navy);
+    font-size: clamp(28px, 3vw, 42px);
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0 0 26px;
+}
+
+.quality-page h3 {
+    color: var(--quality-navy);
+    font-size: 22px;
+    line-height: 1.4;
+    margin: 0 0 16px;
+}
+
+.quality-page p {
+    color: var(--quality-text);
+    font-size: 16px;
+    line-height: 1.85;
+    margin: 0 0 20px;
+}
+
+.quality-page .quality-intro {
+    max-width: 850px;
+    margin-bottom: 36px;
+}
+
+/* ========================================
+   QUALITY HERO
+======================================== */
+
+.quality-page .quality-hero {
+    min-height: 610px;
+    display: flex;
+    align-items: center;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(19, 33, 54, 0.96) 0%,
+            rgba(19, 33, 54, 0.82) 40%,
+            rgba(19, 33, 54, 0.25) 100%
+        ),
+        url("../images/hero-quality-laser.webp")
+        center center / cover no-repeat;
+
+    padding: 100px 0;
+}
+
+.quality-page .quality-hero h1 {
+    color: #ffffff;
+    font-size: clamp(36px, 4.5vw, 66px);
+    font-weight: 800;
+    line-height: 1.15;
+    max-width: 900px;
+    margin: 0 0 28px;
+}
+
+.quality-page .quality-hero-description {
+    color: #ffffff;
+    max-width: 700px;
+    font-size: 17px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+/* ========================================
+   BUTTONS
+======================================== */
+
+.quality-page .quality-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--quality-orange);
+    color: #ffffff;
+    border: 1px solid var(--quality-orange);
+    border-radius: 4px;
+    padding: 17px 28px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    line-height: 1.5;
+    text-decoration: none;
+    text-align: center;
+    transition:
+        background 0.25s ease,
+        color 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.quality-page .quality-button:hover {
+    background: #c95b13;
+    border-color: #c95b13;
+    color: #ffffff;
+}
+
+.quality-page .quality-button:focus-visible {
+    outline: 3px solid #e87825;
+    outline-offset: 4px;
+}
+
+/* ========================================
+   QUALITY HIGHLIGHTS
+======================================== */
+
+.quality-page .quality-highlights {
+    background: var(--quality-navy);
+    padding: 42px 0;
+}
+
+.quality-page .quality-highlights-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.quality-page .quality-highlights-grid > div {
+    text-align: center;
+    padding: 24px 15px;
+    border-right: 1px solid rgba(255,255,255,0.15);
+}
+
+.quality-page .quality-highlights-grid > div:last-child {
+    border-right: none;
+}
+
+.quality-page .quality-highlights strong {
+    display: block;
+    color: var(--quality-orange);
+    font-size: clamp(23px, 2.5vw, 36px);
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+.quality-page .quality-highlights span {
+    display: block;
+    color: #ffffff;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* ========================================
+   GENERAL SECTIONS
+======================================== */
+
+.quality-page .quality-section {
+    padding: 85px 0;
+    background: #ffffff;
+}
+
+.quality-page .quality-section.quality-alternate {
+    background: var(--quality-light);
+}
+
+.quality-page .quality-split {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: 55px;
+}
+
+.quality-page .quality-split img {
+    display: block;
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 6px;
+    box-shadow: 0 10px 30px rgba(19,33,54,0.08);
+    -webkit-user-drag: none;
+}
+
+/* ========================================
+   QUALITY CHECKLIST
+======================================== */
+
+.quality-page .quality-checklist {
+    list-style: none;
+    padding: 0;
+    margin: 25px 0 30px;
+}
+
+.quality-page .quality-checklist li {
+    position: relative;
+    padding-left: 28px;
+    margin-bottom: 14px;
+    color: var(--quality-navy);
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.quality-page .quality-checklist li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: var(--quality-orange);
+    font-weight: 700;
+}
+
+/* ========================================
+   ISO CERTIFICATION
+======================================== */
+
+.quality-page .quality-certification {
+    text-align: center;
+}
+
+.quality-page .quality-certification > p:not(.quality-label) {
+    max-width: 850px;
+    margin: 0 auto 30px;
+}
+
+.quality-page .quality-iso-box {
+    max-width: 650px;
+    margin: 35px auto;
+    padding: 45px 30px;
+    background: #ffffff;
+    border: 1px solid #e0e5eb;
+    border-top: 4px solid var(--quality-orange);
+    border-radius: 6px;
+    box-shadow: 0 10px 30px rgba(19,33,54,0.06);
+}
+
+.quality-page .quality-iso-box strong {
+    display: block;
+    color: var(--quality-navy);
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.quality-page .quality-iso-box span {
+    display: block;
+    color: var(--quality-orange);
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.quality-page .quality-iso-box p {
+    margin-bottom: 0;
+}
+
+/* ========================================
+   INSPECTION EQUIPMENT CARDS
+======================================== */
+
+.quality-page .quality-card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 26px;
+}
+
+.quality-page .quality-card {
+    background: #ffffff;
+    border: 1px solid #e1e6eb;
+    border-radius: 7px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(19,33,54,0.06);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.quality-page .quality-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(19,33,54,0.12);
+}
+
+.quality-page .quality-card img {
+    display: block;
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    -webkit-user-drag: none;
+}
+
+.quality-page .quality-card-content {
+    padding: 25px;
+}
+
+.quality-page .quality-card h3::after {
+    content: "";
+    display: block;
+    width: 34px;
+    height: 2px;
+    background: var(--quality-orange);
+    margin-top: 12px;
+}
+
+.quality-page .quality-card p {
+    font-size: 15px;
+    margin-bottom: 0;
+}
+
+/* ========================================
+   QUALITY CONTROL PROCESS
+======================================== */
+
+.quality-page .quality-process-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.quality-page .quality-process-card {
+    background: #ffffff;
+    border: 1px solid #e0e5eb;
+    border-radius: 6px;
+    padding: 32px 28px;
+    transition:
+        border-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.quality-page .quality-process-card:hover {
+    border-color: var(--quality-orange);
+    transform: translateY(-4px);
+}
+
+.quality-page .quality-process-card > span {
+    display: block;
+    color: var(--quality-orange);
+    font-size: 38px;
+    font-weight: 800;
+    line-height: 1;
+    margin-bottom: 22px;
+}
+
+.quality-page .quality-process-card h3 {
+    font-size: 20px;
+}
+
+.quality-page .quality-process-card p {
+    font-size: 15px;
+    margin-bottom: 0;
+}
+
+/* ========================================
+   RELATED INFORMATION
+======================================== */
+
+.quality-page .quality-related-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.quality-page .quality-related-links a {
+    display: inline-block;
+    padding: 13px 20px;
+    border: 1px solid #dce2e8;
+    border-radius: 4px;
+    background: #ffffff;
+    color: var(--quality-navy);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+.quality-page .quality-related-links a:hover {
+    background: var(--quality-navy);
+    border-color: var(--quality-navy);
+    color: #ffffff;
+}
+
+/* ========================================
+   FINAL CONTACT SECTION
+======================================== */
+
+.quality-page .quality-contact {
+    background: var(--quality-navy);
+    color: #ffffff;
+    padding: 85px 0;
+    text-align: center;
+}
+
+.quality-page .quality-contact h2 {
+    color: #ffffff;
+}
+
+.quality-page .quality-contact .quality-label {
+    color: var(--quality-orange);
+}
+
+.quality-page .quality-contact p:not(.quality-label) {
+    color: #e2e8f0;
+    max-width: 800px;
+    margin: 0 auto 32px;
+}
+
+.quality-page .quality-contact-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.quality-page .quality-button-outline {
+    background: transparent;
+    border-color: #ffffff;
+    color: #ffffff;
+}
+
+.quality-page .quality-button-outline:hover {
+    background: #ffffff;
+    border-color: #ffffff;
+    color: var(--quality-navy);
+}
+
+/* ========================================
+   TABLET RESPONSIVE
+======================================== */
+
+@media (max-width: 1024px) {
+
+    .quality-page .quality-hero {
+        min-height: 520px;
+    }
+
+    .quality-page .quality-split {
+        gap: 35px;
+    }
+
+    .quality-page .quality-split img {
+        height: 350px;
+    }
+
+    .quality-page .quality-card-grid,
+    .quality-page .quality-process-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .quality-page .quality-highlights-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .quality-page .quality-highlights-grid > div:nth-child(2) {
+        border-right: none;
+    }
+
+    .quality-page .quality-highlights-grid > div:nth-child(-n+2) {
+        border-bottom: 1px solid rgba(255,255,255,0.15);
+    }
+}
+
+/* ========================================
+   MOBILE RESPONSIVE
+======================================== */
+
+@media (max-width: 767px) {
+
+    .quality-page .container {
+        width: 90%;
+    }
+
+    .quality-page .quality-hero {
+        min-height: 500px;
+        padding: 70px 0;
+        background-position: center;
+    }
+
+    .quality-page .quality-hero h1 {
+        font-size: 36px;
+    }
+
+    .quality-page .quality-hero-description {
+        font-size: 15px;
+    }
+
+    .quality-page .quality-section {
+        padding: 55px 0;
+    }
+
+    .quality-page .quality-split,
+    .quality-page .quality-card-grid,
+    .quality-page .quality-process-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .quality-page .quality-split img {
+        height: 300px;
+    }
+
+    .quality-page .quality-card img {
+        height: 240px;
+    }
+
+    .quality-page .quality-highlights {
+        padding: 20px 0;
+    }
+
+    .quality-page .quality-highlights strong {
+        font-size: 23px;
+    }
+
+    .quality-page .quality-highlights span {
+        font-size: 12px;
+    }
+
+    .quality-page .quality-contact {
+        padding: 55px 0;
+    }
+
+    .quality-page .quality-contact-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .quality-page .quality-button {
+        max-width: 100%;
+        white-space: normal;
+    }
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    .quality-page *,
+    .quality-page *::before,
+    .quality-page *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+}/* Final Quality Contact Section Fix */
+
+.quality-page section.quality-contact {
+    background: #132136 !important;
+    color: #ffffff;
+}
+
+.quality-page .quality-contact h2 {
+    color: #ffffff !important;
+}
+
+.quality-page .quality-contact p:not(.quality-label) {
+    color: #e2e8f0 !important;
+}
+
+.quality-page .quality-contact .quality-button-outline {
+    background: transparent !important;
+    border: 1px solid #ffffff;
+    color: #ffffff !important;
+}
+
+.quality-page .quality-contact .quality-button-outline:hover {
+    background: #ffffff !important;
+    color: #132136 !important;
+}/* Remove Duplicate Card Decoration */
+
+.quality-page .quality-card h3::before,
+.quality-page .quality-card-content::before {
+    display: none !important;
+}/* Inspection Equipment - Four Card Layout */
+
+#inspection-equipment .quality-card-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+}
+
+#inspection-equipment .quality-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+@media (max-width: 1100px) {
+    #inspection-equipment .quality-card-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    #inspection-equipment .quality-card-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* =========================================
+   PREMIUM ISO CERTIFICATION SHOWCASE
+   ========================================= */
+
+.iso-showcase {
+    position: relative;
+    overflow: hidden;
+    padding: 100px 0;
+    background:
+        repeating-radial-gradient(
+            circle at 90% 15%,
+            transparent 0,
+            transparent 27px,
+            rgba(255, 255, 255, 0.035) 28px,
+            transparent 29px
+        ),
+        linear-gradient(
+            125deg,
+            #101d30 0%,
+            #172b43 60%,
+            #102032 100%
+        );
+    color: #ffffff;
+    scroll-margin-top: 100px;
+}
+
+/* Two-column layout */
+
+.iso-showcase-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 80px;
+    align-items: center;
+}
+
+/* Certification information */
+
+.iso-showcase .iso-eyebrow {
+    color: #f58228;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    margin-bottom: 22px;
+}
+
+.iso-showcase h2 {
+    color: #ffffff;
+    font-size: clamp(32px, 3.2vw, 48px);
+    line-height: 1.2;
+    font-weight: 800;
+    margin: 0 0 24px;
+}
+
+.iso-standard {
+    color: #f58228;
+    font-size: clamp(38px, 4vw, 64px);
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -1px;
+    margin-bottom: 12px;
+}
+
+.iso-showcase-content h3 {
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 600;
+    margin: 0 0 24px;
+}
+
+.iso-showcase .iso-description {
+    color: #cbd5e1;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+/* Quality management benefits */
+
+.iso-benefits {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px 24px;
+    margin-bottom: 36px;
+}
+
+.iso-benefits > div {
+    position: relative;
+    padding-left: 26px;
+    color: #e2e8f0;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.iso-benefits > div::before {
+    content: "\2713";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #f58228;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+/* Certification details */
+
+.iso-details {
+    border-top: 1px solid rgba(255,255,255,0.16);
+    margin-bottom: 36px;
+}
+
+.iso-detail-row {
+    display: grid;
+    grid-template-columns: 155px 1fr;
+    gap: 20px;
+    padding: 16px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+    align-items: start;
+}
+
+.iso-detail-row span {
+    color: #aebed0;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.iso-detail-row strong {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+/* Certification buttons */
+
+.iso-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.iso-primary-button,
+.iso-secondary-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 17px 24px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+.iso-primary-button {
+    background: #ed7924;
+    border: 1px solid #ed7924;
+    color: #ffffff;
+}
+
+.iso-primary-button:hover {
+    background: #d96617;
+    border-color: #d96617;
+    color: #ffffff;
+}
+
+.iso-secondary-button {
+    background: transparent;
+    border: 1px solid #aebed0;
+    color: #ffffff;
+}
+
+.iso-secondary-button:hover {
+    background: rgba(255,255,255,0.1);
+    border-color: #ffffff;
+    color: #ffffff;
+}
+
+/* Original certificate display */
+
+.iso-showcase-visual {
+    text-align: center;
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+}
+
+.iso-certificate-frame {
+    display: block;
+    padding: 12px;
+    background: #ffffff;
+    border: 1px solid #d5dce5;
+    border-radius: 3px;
+    box-shadow: 0 24px 60px rgba(0,0,0,0.35);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+    cursor: zoom-in;
+}
+
+.iso-certificate-frame img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.iso-certificate-frame:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 30px 70px rgba(0,0,0,0.45);
+}
+
+.iso-certificate-caption {
+    margin-top: 28px;
+}
+
+.iso-certificate-caption h3 {
+    color: #ffffff;
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.iso-certificate-caption p {
+    color: #cbd5e1;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+.iso-certificate-caption span {
+    color: #f58228;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+}
+
+/* Tablet responsive layout */
+
+@media (max-width: 1100px) {
+    .iso-showcase {
+        padding: 80px 0;
+    }
+
+    .iso-showcase-grid {
+        gap: 40px;
+    }
+
+    .iso-benefits {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Mobile responsive layout */
+
+@media (max-width: 768px) {
+    .iso-showcase {
+        padding: 60px 0;
+    }
+
+    .iso-showcase-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .iso-showcase-visual {
+        max-width: 360px;
+    }
+
+    .iso-detail-row {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+
+    .iso-actions {
+        flex-direction: column;
+    }
+
+    .iso-primary-button,
+    .iso-secondary-button {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    .iso-certificate-frame,
+    .iso-primary-button,
+    .iso-secondary-button {
+        transition: none;
+    }
+
+    .iso-certificate-frame:hover {
+        transform: none;
+    }
+}
+/* =========================================
+   COMPACT ISO CERTIFICATION SHOWCASE
+   ========================================= */
+
+@media (min-width: 1101px) {
+
+    .iso-showcase {
+        padding: 45px 0;
+    }
+
+    .iso-showcase-grid {
+        grid-template-columns: 1.25fr 0.75fr;
+        gap: 65px;
+    }
+
+    .iso-showcase .iso-eyebrow {
+        font-size: 12px;
+        margin-bottom: 12px;
+    }
+
+    .iso-showcase h2 {
+        font-size: 36px;
+        margin-bottom: 12px;
+    }
+
+    .iso-standard {
+        font-size: 48px;
+        margin-bottom: 6px;
+    }
+
+    .iso-showcase-content h3 {
+        font-size: 20px;
+        margin-bottom: 14px;
+    }
+
+    .iso-showcase .iso-description {
+        font-size: 14px;
+        line-height: 1.7;
+        margin-bottom: 18px;
+    }
+
+    .iso-benefits {
+        gap: 10px 20px;
+        margin-bottom: 20px;
+    }
+
+    .iso-benefits > div {
+        font-size: 13px;
+    }
+
+    .iso-details {
+        margin-bottom: 20px;
+    }
+
+    .iso-detail-row {
+        padding: 9px 0;
+        grid-template-columns: 155px 1fr;
+        gap: 15px;
+    }
+
+    .iso-detail-row span {
+        font-size: 12px;
+    }
+
+    .iso-detail-row strong {
+        font-size: 13px;
+    }
+
+    .iso-showcase-visual {
+        max-width: 320px;
+    }
+
+    .iso-certificate-frame {
+        padding: 8px;
+    }
+
+    .iso-certificate-caption {
+        margin-top: 15px;
+    }
+
+    .iso-certificate-caption h3 {
+        font-size: 22px;
+        margin-bottom: 5px;
+    }
+
+    .iso-certificate-caption p {
+        font-size: 13px;
+        margin-bottom: 6px;
+    }
+
+    .iso-primary-button,
+    .iso-secondary-button {
+        padding: 12px 20px;
+        font-size: 11px;
+    }
+
+}
+
+/* =========================================
+   ISO CERTIFICATE LIGHTBOX
+========================================= */
+
+.iso-lightbox {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    width: max-content;
+    max-width: 94vw;
+    max-height: 96vh;
+    padding: 16px;
+    border: none;
+    border-radius: 8px;
+    background: #132235;
+    color: #ffffff;
+    overflow: auto;
+    box-shadow: 0 20px 80px rgba(0, 0, 0, 0.45);
+}
+
+.iso-lightbox::backdrop {
+    background: rgba(5, 12, 22, 0.88);
+    backdrop-filter: blur(5px);
+}
+
+.iso-lightbox img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 85vw;
+    max-height: 83vh;
+    object-fit: contain;
+    margin: 0 auto;
+    border-radius: 2px;
+}
+
+.iso-lightbox-close {
+    position: absolute;
+    top: 22px;
+    right: 22px;
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 50%;
+    background: #132235;
+    color: #ffffff;
+    font-size: 26px;
+    line-height: 1;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.iso-lightbox-close:hover {
+    background: #ed7823;
+}
+
+.iso-lightbox p {
+    margin: 12px 0 0;
+    text-align: center;
+    font-size: 13px;
+    color: #dce4ed;
+}
+
+.iso-certificate-frame {
+    cursor: zoom-in;
+}
+
+/* Mobile certificate preview */
+
+@media (max-width: 600px) {
+    .iso-lightbox {
+        padding: 10px;
+    }
+
+    .iso-lightbox img {
+        max-width: 86vw;
+        max-height: 80vh;
+    }
+
+    .iso-lightbox-close {
+        top: 14px;
+        right: 14px;
+    }
+
+    .iso-lightbox p {
+        font-size: 11px;
+    }
+}
