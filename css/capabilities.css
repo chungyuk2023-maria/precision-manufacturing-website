@@ -733,3 +733,148 @@
     color: #122034 !important;
     border-color: #ffffff;
 }
+/* Precision Machining Specifications */
+
+#precision-specifications {
+    background: #f5f7fa;
+    padding: 72px 0;
+}
+
+.precision-eyebrow {
+    color: #e87524;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.precision-spec-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 32px;
+}
+
+.precision-spec-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-top: 3px solid #e87524;
+    border-radius: 8px;
+    padding: 32px 20px;
+    text-align: center;
+}
+
+.precision-spec-card strong {
+    display: block;
+    color: #e87524;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.precision-spec-card h3 {
+    color: #132236;
+    font-size: 16px;
+    margin: 0;
+}
+
+.precision-spec-note {
+    margin-top: 24px;
+    font-size: 14px;
+    color: #64748b;
+}
+
+@media (max-width: 991px) {
+    .precision-spec-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 575px) {
+    .precision-spec-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #precision-specifications {
+        padding: 48px 0;
+    }
+}
+
+/* Right-Side Hero Content Layout */
+
+@media (min-width: 992px) {
+
+    .industry-hero > .container {
+        width: 100%;
+        max-width: 1440px;
+        box-sizing: border-box;
+        padding-left: 42%;
+        padding-right: 40px;
+        text-align: left;
+    }
+
+    .industry-hero h1 {
+        font-size: clamp(36px, 3.2vw, 56px);
+        line-height: 1.15;
+    }
+
+    .industry-hero p {
+        text-align: left;
+    }
+
+    .industry-hero .cta-button {
+        margin-left: 0;
+        margin-right: auto;
+    }
+}
+
+/* Capabilities Hero Background Correction */
+
+.capabilities-catalog .industry-hero {
+    background:
+        linear-gradient(
+            270deg,
+            rgba(16, 33, 54, 0.97) 0%,
+            rgba(16, 33, 54, 0.85) 35%,
+            rgba(16, 33, 54, 0.35) 65%,
+            rgba(16, 33, 54, 0.12) 100%
+        ),
+        url("../images/hero-capabilities-shafts.webp")
+        center right / cover no-repeat;
+}
+
+@media (max-width: 991px) {
+    .capabilities-catalog .industry-hero {
+        background:
+            linear-gradient(
+                rgba(16, 33, 54, 0.78),
+                rgba(16, 33, 54, 0.88)
+            ),
+            url("../images/hero-capabilities-shafts.webp")
+            center / cover no-repeat;
+    }
+}
+/* Final Capabilities Hero Photo Position */
+
+@media (min-width: 992px) {
+    .capabilities-catalog .industry-hero {
+        background-size: cover, 160% auto;
+        background-position: center, right center;
+    }
+}
+/* Capabilities Hero - Homepage Alignment Standard */
+
+@media (min-width: 992px) {
+    .capabilities-catalog .industry-hero > .container {
+        width: 100%;
+        max-width: none;
+        box-sizing: border-box;
+        padding-left: 63%;
+        padding-right: 4%;
+        text-align: left;
+    }
+
+    .capabilities-catalog .industry-hero h1 {
+        font-size: clamp(36px, 3.2vw, 56px);
+        line-height: 1.15;
+    }
+}

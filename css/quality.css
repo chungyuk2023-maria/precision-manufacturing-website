@@ -1105,3 +1105,42 @@
         font-size: 11px;
     }
 }
+/* Quality Hero - Homepage Alignment Standard */
+
+@media (min-width: 992px) {
+
+    .quality-page .quality-hero {
+        background-image:
+            linear-gradient(
+                90deg,
+                rgba(19, 33, 54, 0.12) 0%,
+                rgba(19, 33, 54, 0.40) 45%,
+                rgba(19, 33, 54, 0.80) 63%,
+                rgba(19, 33, 54, 0.95) 100%
+            ),
+            url("../images/hero-quality-laser.webp");
+            background-size: cover, 125% auto;
+background-position: center, right center;
+background-repeat: no-repeat;
+    }
+
+    .quality-page .quality-hero > .container {
+        width: 100%;
+        max-width: none;
+        margin: 0 auto;
+        padding-left: 63%;
+        padding-right: 4%;
+        box-sizing: border-box;
+        text-align: left;
+    }
+
+    .quality-page .quality-hero h1 {
+        max-width: none;
+        font-size: clamp(36px, 3.2vw, 52px);
+        line-height: 1.15;
+    }
+
+    .quality-page .quality-hero-description {
+        max-width: none;
+    }
+}

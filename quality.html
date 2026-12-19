@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Explore CHUNGYUK Precision Vietnam's quality management system, ISO 9001:2015 certification, precision measurement, dimensional inspection and manufacturing quality control for Swiss-Type CNC machined components.">
+    <meta name="description" content="Explore our ISO 9001:2015 quality management, three-stage inspection, First Article Inspection reports and batch traceability for precision components.">
 
     <title>Quality Assurance & ISO 9001:2015 | CHUNGYUK Precision Vietnam</title>
 
@@ -25,6 +25,9 @@
 <link rel="stylesheet" href="css/about.css">
 <link rel="stylesheet" href="css/quality.css">
 <link rel="stylesheet" href="css/hero-stats.css">
+<link rel="stylesheet" href="css/product-navigation.css">
+<script src="js/product-navigation.js" defer></script>
+<link rel="stylesheet" href="css/sitewide-section-standard.css">
 </head>
 
 <body>
@@ -36,18 +39,18 @@
       <img src="images/chungyuk-logo-360x120.png" alt="Chungyuk Precision Vietnam" width="180" height="60" class="brand-logo" />
     </a>
     <button class="header-menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
-    <nav id="primary-nav" class="main-nav" aria-label="Main Navigation"><a href="index.html">Home</a><details class="nav-dropdown"><summary>About Us</summary><div class="nav-submenu"><a href="about.html">Company Overview</a><a href="capabilities/index.html">Capabilities</a><a href="index.html#facility">Factory</a><a href="index.html#technology">Technology</a><a href="manufacturing-videos.html">Manufacturing Videos</a><a href="quality.html">Quality Assurance</a></div></details><details class="nav-dropdown"><summary>Product</summary><div class="nav-submenu"><a href="products/index.html">All Products</a><a href="materials/index.html">Materials</a></div></details><details class="nav-dropdown"><summary>Industry</summary><div class="nav-submenu"><a href="industries/index.html">All Industries</a><a href="industries/electric-motors-ev.html">Electric Motors & EV Motor Shafts</a><a href="industries/index.html#automotive">Automotive Components</a><a href="industries/index.html#sensors-instrumentation">Sensors & Instrumentation</a><a href="industries/index.html#robotics-automation">Robotics & Factory Automation</a><a href="industries/index.html#pumps-valves">Pumps, Valves & Fluid Control</a><a href="industries/index.html#power-tools-appliances">Power Tools & Small Appliances</a><a href="industries/index.html#electronics-connectors">Electronics & Connectors</a><a href="industries/index.html#hydraulics-pneumatics">Hydraulics & Pneumatics</a></div></details><a href="index.html#contact">Contact Us</a><a href="#footer-rfq" class="btn-quote">Request a Quote</a></nav>
+    <nav id="primary-nav" class="main-nav" aria-label="Main Navigation"><a href="index.html">Home</a><details class="nav-dropdown"><summary>About Us</summary><div class="nav-submenu"><a href="about.html">Company Overview</a><a href="capabilities/index.html">Capabilities</a><a href="factory.html">Factory</a><a href="technology.html">Technology</a><a href="quality.html">Quality Assurance</a></div></details><div class="nav-dropdown cy-product-nav"><div class="cy-product-trigger"><a href="products/index.html">Product</a><button type="button" class="cy-product-toggle" aria-expanded="false" aria-controls="cy-product-submenu" aria-label="Open Product sections"><span aria-hidden="true"></span></button></div><div class="nav-submenu cy-product-submenu" id="cy-product-submenu" hidden><a href="products/index.html#materials">Materials &amp; Grades</a><a href="products/index.html#cy-showcase-title">Component Showcase</a><a href="products/index.html#other-precision-applications">Industries &amp; Applications</a><div class="cy-industry-links" role="group" aria-label="Industry detail pages"><a href="industries/electric-motors-ev.html">Electric Motors &amp; EV</a><a href="capabilities/index.html">Manufacturing Capabilities</a></div></div></div><a href="index.html#contact">Contact Us</a><a href="#footer-rfq" class="btn-quote">Request a Quote</a></nav>
   </div>
 </header>
 <script>const headerToggle=document.querySelector('.header-menu-toggle');const primaryNav=document.getElementById('primary-nav');headerToggle.addEventListener('click',()=>{const open=primaryNav.classList.toggle('is-open');headerToggle.setAttribute('aria-expanded',String(open))});primaryNav.addEventListener('click',e=>{if(e.target.closest('a')){primaryNav.classList.remove('is-open');headerToggle.setAttribute('aria-expanded','false')}});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&primaryNav.classList.contains('is-open')){primaryNav.classList.remove('is-open');headerToggle.setAttribute('aria-expanded','false');headerToggle.focus()}});</script>
 
-    
+
 <!-- Homepage Banner -->
 
 <main class="quality-page">
 
     <!-- Quality Hero -->
-    <section class="quality-hero">
+    <section class="quality-hero" data-cy-banner="quality">
         <div class="container">
 
             <p class="quality-label">
@@ -72,53 +75,11 @@
 
         </div>
     </section>
+<section class="cy-page-stats" data-cy-stats="quality" aria-label="Quality Assurance highlights"><div class="hero-stats-grid"><div class="hero-stat"><svg class="hero-stat-icon" aria-hidden="true" focusable="false" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M24 4 41 11v13c0 9-9 16-17 20C16 40 7 33 7 24V11Z"/><path d="m15 24 6 6 13-14"/></svg><div class="hero-stat-text"><strong>ISO 9001:2015</strong><span>Quality Management System</span></div></div><div class="hero-stat"><svg class="hero-stat-icon" aria-hidden="true" focusable="false" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 6v31m0-23h34m-25 0v12H7m25-12v12h9V6M14 14v5m5-5v4m5-4v5m5-5v4M7 37h34M35 34v6"/></svg><div class="hero-stat-text"><strong>Inspection</strong><span>Dimensional Measurement</span></div></div><div class="hero-stat"><svg class="hero-stat-icon" aria-hidden="true" focusable="false" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="6" width="32" height="38" rx="3"/><path d="M17 6V3h14v3M13 17l4 4 6-7m-10 16 4 4 6-7M27 18h8m-8 13h8"/></svg><div class="hero-stat-text"><strong>Consistency</strong><span>In-Process Quality Control</span></div></div><div class="hero-stat"><svg class="hero-stat-icon" aria-hidden="true" focusable="false" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h40v24H4zM10 16v16m4-16v16m6-16v16m3-16v16m6-16v16m6-16v16m4-16v16"/></svg><div class="hero-stat-text"><strong>Traceability</strong><span>Component Identification</span></div></div></div></section>
+
 
     <!-- Quality Highlights -->
-    <section class="quality-highlights hero-stats">
-    <div class="container quality-highlights-grid hero-stats-grid">
-
-        <div class="hero-stat">
-            <svg class="hero-stat-icon" aria-hidden="true">
-                <use href="images/icons/hero-icons.svg#quality-shield"></use>
-            </svg>
-            <div class="hero-stat-text">
-                <strong>ISO 9001:2015</strong>
-                <span>Quality Management System</span>
-            </div>
-        </div>
-
-        <div class="hero-stat">
-            <svg class="hero-stat-icon" aria-hidden="true">
-                <use href="images/icons/hero-icons.svg#precision"></use>
-            </svg>
-            <div class="hero-stat-text">
-                <strong>Precision</strong>
-                <span>Dimensional Inspection</span>
-            </div>
-        </div>
-
-        <div class="hero-stat">
-            <svg class="hero-stat-icon" aria-hidden="true">
-                <use href="images/icons/hero-icons.svg#quality-control"></use>
-            </svg>
-            <div class="hero-stat-text">
-                <strong>Consistency</strong>
-                <span>Manufacturing Quality Control</span>
-            </div>
-        </div>
-
-        <div class="hero-stat">
-            <svg class="hero-stat-icon" aria-hidden="true">
-                <use href="images/icons/hero-icons.svg#laser-marking"></use>
-            </svg>
-            <div class="hero-stat-text">
-                <strong>Traceability</strong>
-                <span>Component Identification</span>
-            </div>
-        </div>
-
-    </div>
-</section>
+    
 
     <!-- Quality Management System -->
     <section class="quality-section" id="quality-system">
@@ -163,7 +124,7 @@
     </section>
 
     <!-- ISO Certification -->
-    
+
 <!-- ISO Certification - Premium Corporate Section -->
 <section class="iso-showcase" id="iso-certification">
 
@@ -241,7 +202,6 @@
             <div class="iso-actions">
 
                 <a href="images/iso-9001-certificate.jpg"
-                   target="_blank"
                    rel="noopener noreferrer"
                    class="iso-primary-button">
                     VIEW CERTIFICATE &#8599;
@@ -260,7 +220,6 @@
         <div class="iso-showcase-visual">
 
             <a href="images/iso-9001-certificate.jpg"
-               target="_blank"
                rel="noopener noreferrer"
                class="iso-certificate-frame">
 
@@ -403,7 +362,7 @@
             <p class="quality-intro">
                 Our quality control approach integrates
                 inspection and verification throughout
-                the manufacturing workflow.
+                the manufacturing workflow. Our three-stage inspection system includes incoming material verification, in-process inspection and final inspection. Material chemical composition certificates are verified at receiving. First Article Inspection (FAI) reports and batch traceability support customer-specific quality requirements. Additional quality documentation is available upon request, subject to technical review and confirmation.
             </p>
 
             <div class="quality-process-grid">
@@ -577,11 +536,9 @@
 
                 <a href="products/index.html">Products</a>
 
-                <a href="materials/index.html">Materials</a>
+                <a href="products/index.html#materials">Materials</a>
 
-                <a href="manufacturing-videos.html">
-                    Manufacturing Videos
-                </a>
+
 
             </div>
 
@@ -589,46 +546,40 @@
     </section>
 
     <!-- Contact and Quotation -->
-    <section class="quality-contact" id="contact">
-        <div class="container">
-
-            <p class="quality-label">
-                LET'S WORK TOGETHER
-            </p>
-
-            <h2>Quality You Can Trust.</h2>
-
-            <p>
-                Share your engineering drawings, dimensional
-                requirements and quality specifications
-                with our manufacturing team.
-            </p>
-
-            <div class="quality-contact-buttons">
-
-                <a href="#footer-rfq" class="quality-button">
-                    REQUEST A QUOTE
-                </a>
-
-                <a href="mailto:chungyuk2023@gmail.com"
-                   class="quality-button quality-button-outline">
-                    CONTACT OUR TEAM
-                </a>
-
-            </div>
-
-        </div>
-    </section>
+    <section data-cy-project id="contact" aria-labelledby="cy-cta-title"><div class="cy-cta-inner">
+<p class="cy-kicker">LET'S WORK TOGETHER</p>
+<h2 id="cy-cta-title">Let's Discuss Your Next Project.</h2>
+<p class="cy-note">Looking for a reliable precision manufacturing partner in Vietnam? Share your engineering drawings and machining requirements with our team.</p>
+<ul><li>Custom Manufacturing</li><li>Precision Engineering</li><li>Global Export Support</li></ul>
+<div class="cy-actions"><a href="#footer-rfq">REQUEST A QUOTE</a><a href="mailto:chungyuk2023@gmail.com">CONTACT OUR TEAM</a></div>
+</div></section>
 
 </main>
 
     <!-- Footer -->
     <footer class="corporate-footer">
-<div class="container footer-grid">
-<div><a class="footer-logo" href="index.html" aria-label="Chung Yuk Precision Vietnam Home"><img src="images/chungyuk-footer-reversed.webp" alt="CHUNG YUK PRECISION VIETNAM" width="360" height="120" loading="lazy"></a><p>Precision Manufacturing. Trusted Worldwide.</p><h2>Manufacturing location</h2><address>Factory No. 5 (Production Area Type 1), Lot TR-C-07, Tien Phong 7 Street, BW Supply Chain City Industrial Park, Binh Duong Ward, Ho Chi Minh City, Vietnam.</address><a class="footer-map" href="https://maps.app.goo.gl/AUi4yXmoG5mumADL7">View on Google Maps →</a><h2 class="footer-social-heading">Follow us</h2><ul class="footer-socials"><li><a href="https://www.linkedin.com/in/chungyuk-precision-644244454/" aria-label="LinkedIn" title="LinkedIn"><span aria-hidden="true">in</span><span class="footer-social-name">LinkedIn</span></a></li><li><a href="https://www.youtube.com/@ChungYukPrecisionVietnam" aria-label="YouTube" title="YouTube"><span aria-hidden="true">▶</span><span class="footer-social-name">YouTube</span></a></li><li><a href="https://www.facebook.com/chungyukvietnam/" aria-label="Facebook" title="Facebook"><span aria-hidden="true">f</span><span class="footer-social-name">Facebook</span></a></li><li><a href="https://x.com/chungyukvietnam" aria-label="X (Twitter)" title="X (Twitter)"><span aria-hidden="true">X</span><span class="footer-social-name">X (Twitter)</span></a></li><li><a href="https://www.tiktok.com/@chung.yuk.vn" aria-label="TikTok" title="TikTok"><span aria-hidden="true">♪</span><span class="footer-social-name">TikTok</span></a></li><li><a href="https://www.instagram.com/chungyukvietnam/" aria-label="Instagram" title="Instagram"><span aria-hidden="true">◎</span><span class="footer-social-name">Instagram</span></a></li></ul></div>
-<div><h2>Quick Links</h2><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="products/index.html">Product</a></li><li><a href="industries/index.html">Industry</a></li><li><a href="index.html#contact">Contact Us</a></li></ul></div>
-<div><h2>Resources</h2><ul><li><a href="index.html#technology">Manufacturing Technology</a></li><li><a href="quality.html">Quality Assurance</a></li><li><a href="quality.html">ISO 9001:2015 Certification</a></li></ul><h2 class="footer-social-heading">Contact details</h2><ul class="footer-contacts"><li>Email: <a href="mailto:chungyuk2023@gmail.com">chungyuk2023@gmail.com</a></li><li>Phone: <a href="tel:+84899752880">+84899752880</a></li><li>Zalo: <a href="https://zalo.me/84899752880">+84899752880</a></li><li>WhatsApp: <a href="https://wa.me/84899752880">+84899752880</a></li><li>Mon–Sat, 08:00–17:30 (ICT, UTC+7)</li></ul><!-- [PLACEHOLDER: Approved company profile download] --></div>
-<div><h2>Request a Quote</h2>
+<div class="container footer-grid footer-refined">
+<div class="footer-brand">
+<a class="footer-logo" href="index.html" aria-label="Chung Yuk Precision Vietnam Home"><img src="images/chungyuk-footer-reversed.webp" alt="CHUNG YUK PRECISION VIETNAM" width="360" height="120" loading="lazy"></a><p>Precision Manufacturing. Trusted Worldwide.</p><h2>Manufacturing location</h2><address>Factory No. 5 (Production Area Type 1), Lot TR-C-07, Tien Phong 7 Street, BW Supply Chain City Industrial Park, Ho Chi Minh City, Vietnam.</address><a class="footer-map" href="https://maps.app.goo.gl/AUi4yXmoG5mumADL7">View on Google Maps →</a>
+</div>
+<div class="footer-contact">
+<h2>Contact details</h2>
+<ul class="footer-contacts"><li>Email: <a href="mailto:chungyuk2023@gmail.com">chungyuk2023@gmail.com</a></li><li>Phone: <a href="tel:+84899752880">+84899752880</a></li><li>Zalo: <a href="https://zalo.me/84899752880">+84899752880</a></li><li>WhatsApp: <a href="https://wa.me/84899752880">+84899752880</a></li><li>Mon–Sat, 08:00–17:30 (ICT, UTC+7)</li></ul><!-- [PLACEHOLDER: Approved company profile download] -->
+</div>
+<div class="footer-resources">
+<h2>Resources</h2>
+<ul><li><a href="technology.html">Manufacturing Technology</a></li><li><a href="quality.html">Quality Assurance</a></li><li><a href="quality.html">ISO 9001:2015 Certification</a></li></ul>
+</div>
+<div class="footer-follow">
+<h2>Follow us</h2>
+<ul class="footer-socials"><li><a href="https://www.linkedin.com/in/chungyuk-precision-644244454/" aria-label="LinkedIn" title="LinkedIn"><span aria-hidden="true">in</span><span class="footer-social-name">LinkedIn</span></a></li><li><a href="https://www.youtube.com/@ChungYukPrecisionVietnam" aria-label="YouTube" title="YouTube"><span aria-hidden="true">▶</span><span class="footer-social-name">YouTube</span></a></li><li><a href="https://www.facebook.com/chungyukvietnam/" aria-label="Facebook" title="Facebook"><span aria-hidden="true">f</span><span class="footer-social-name">Facebook</span></a></li><li><a href="https://x.com/chungyukvietnam" aria-label="X (Twitter)" title="X (Twitter)"><span aria-hidden="true">X</span><span class="footer-social-name">X (Twitter)</span></a></li><li><a href="https://www.tiktok.com/@chung.yuk.vn" aria-label="TikTok" title="TikTok"><span aria-hidden="true">♪</span><span class="footer-social-name">TikTok</span></a></li><li><a href="https://www.instagram.com/chungyukvietnam/" aria-label="Instagram" title="Instagram"><span aria-hidden="true">◎</span><span class="footer-social-name">Instagram</span></a></li></ul>
+</div>
+<div class="footer-quick">
+<h2>Quick Links</h2>
+<ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="products/index.html">Product</a></li><li><a href="products/index.html#other-precision-applications">Industry</a></li><li><a href="index.html#contact">Contact Us</a></li></ul>
+</div>
+<div class="footer-inquiry">
+<h2>Request a Quote</h2>
 <form id="footer-rfq" class="footer-rfq-form" action="https://api.web3forms.com/submit" method="POST">
 <input type="hidden" name="access_key" value="b5eb39d4-7e79-4ae2-9c43-1261898be029">
 <input type="hidden" name="subject" value="New website RFQ - Chung Yuk Precision Vietnam">
@@ -660,7 +611,7 @@
     <img src="images/iso-9001-certificate.jpg"
          alt="CHUNGYUK Precision Vietnam ISO 9001:2015 Certificate">
 
-    <p>ISO 9001:2015 — Quality Management System</p>
+    <p>ISO 9001:2015 - Quality Management System</p>
 
 </dialog>
 

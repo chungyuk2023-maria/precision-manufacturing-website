@@ -41,11 +41,12 @@
     background:
         linear-gradient(
             90deg,
-            rgba(13, 25, 42, 0.94) 0%,
-            rgba(13, 25, 42, 0.75) 45%,
-            rgba(13, 25, 42, 0.20) 100%
+            rgba(13, 25, 42, 0.20) 0%,
+            rgba(13, 25, 42, 0.40) 45%,
+            rgba(13, 25, 42, 0.75) 63%,
+            rgba(13, 25, 42, 0.94) 100%
         ),
-        url("../images/cnc-production.jpg")
+        url("../images/hero-factory-production-final.webp")
         center center / cover no-repeat;
 }
 
@@ -480,5 +481,38 @@
 @media (max-width: 767px) {
     .factory-page .factory-contact {
         padding: 55px 0;
+    }
+}
+
+/* Factory Hero - Homepage Alignment Standard */
+
+@media (min-width: 992px) {
+
+    .factory-page .factory-hero > .container {
+        width: 100%;
+        max-width: none;
+        margin: 0 auto;
+        padding-left: 63%;
+        padding-right: 4%;
+        box-sizing: border-box;
+        text-align: left;
+    }
+
+    .factory-page .factory-hero h1 {
+        width: 100%;
+        max-width: none;
+        line-height: 1.2;
+    }
+
+    .factory-page .factory-hero p {
+        width: 100%;
+        max-width: none;
+    }
+
+}
+/* Factory Hero Position Adjustment */
+@media (min-width: 992px) {
+    .factory-hero {
+        background-position: center, 75% center;
     }
 }

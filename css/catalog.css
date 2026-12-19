@@ -43,3 +43,14 @@
 @media(max-width:560px){.catalog-page .catalog-checks,.catalog-page .catalog-split .industry-grid{grid-template-columns:1fr}}
 
 @media(min-width:1001px){.catalog-page.capabilities-catalog .industry-grid.industry-photo-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* Materials Dedicated Hero */
+.catalog-page .industry-hero.materials-hero {
+    background:
+        linear-gradient(90deg,
+            #102136 25%,
+            #102136e8 65%,
+            #102136b8),
+        url("../images/hero-materials-components.webp")
+        center right / cover;
+}

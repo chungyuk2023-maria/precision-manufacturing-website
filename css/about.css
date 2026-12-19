@@ -44,10 +44,12 @@
     background:
         linear-gradient(
             90deg,
-            rgba(10, 24, 42, 0.92),
-            rgba(10, 24, 42, 0.55)
+            rgba(10, 24, 42, 0.20) 0%,
+            rgba(10, 24, 42, 0.40) 45%,
+            rgba(10, 24, 42, 0.75) 63%,
+            rgba(10, 24, 42, 0.94) 100%
         ),
-        url("../images/hero-cnc-production.jpg")
+        url("../images/hero-about-precision.webp")
         center center / cover no-repeat;
 }
 
@@ -662,4 +664,28 @@
     min-height: 0;
     border-radius: 8px;
     object-fit: cover;
+}/* About Us Hero - Homepage Alignment Standard */
+
+@media (min-width: 992px) {
+
+    .company-about-page .company-hero > .container {
+        width: 100%;
+        max-width: none;
+        margin: 0 auto;
+        padding-left: 63%;
+        padding-right: 4%;
+        box-sizing: border-box;
+        text-align: left;
+    }
+
+    .company-about-page .company-hero h1 {
+        width: 100%;
+        max-width: none;
+        line-height: 1.2;
+    }
+
+    .company-about-page .company-hero p {
+        width: 100%;
+        max-width: none;
+    }
 }

@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<link rel="stylesheet" href="../css/hero-stats.css">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -13,6 +13,10 @@
   <link rel="stylesheet" href="../css/footer.css">
   <link rel="stylesheet" href="../css/header.css">
 <link rel="stylesheet" href="../css/capabilities.css">
+    <link rel="stylesheet" href="../css/hero-stats.css">
+<link rel="stylesheet" href="../css/product-navigation.css">
+<script src="../js/product-navigation.js" defer></script>
+<link rel="stylesheet" href="../css/sitewide-section-standard.css">
 </head>
 
 <body>
@@ -27,27 +31,11 @@
         <details class="nav-dropdown">
           <summary>About Us</summary>
           <div class="nav-submenu"><a href="../about.html">Company Overview</a><a
-              href="../capabilities/index.html">Capabilities</a><a href="../index.html#facility">Factory</a><a
-              href="../index.html#technology">Technology</a><a href="../manufacturing-videos.html">Manufacturing
-              Videos</a><a href="../quality.html">Quality Assurance</a></div>
+              href="../capabilities/index.html">Capabilities</a><a href="../factory.html">Factory</a><a
+              href="../technology.html">Technology</a><a href="../quality.html">Quality Assurance</a></div>
         </details>
-        <details class="nav-dropdown">
-          <summary>Product</summary>
-          <div class="nav-submenu"><a href="../products/index.html">All Products</a><a
-              href="../materials/index.html">Materials</a></div>
-        </details>
-        <details class="nav-dropdown">
-          <summary>Industry</summary>
-          <div class="nav-submenu"><a href="../industries/index.html">All Industries</a><a
-              href="../industries/electric-motors-ev.html">Electric Motors & EV Motor Shafts</a><a
-              href="../industries/index.html#automotive">Automotive Components</a><a
-              href="../industries/index.html#sensors-instrumentation">Sensors & Instrumentation</a><a
-              href="../industries/index.html#robotics-automation">Robotics & Factory Automation</a><a
-              href="../industries/index.html#pumps-valves">Pumps, Valves & Fluid Control</a><a
-              href="../industries/index.html#power-tools-appliances">Power Tools & Small Appliances</a><a
-              href="../industries/index.html#electronics-connectors">Electronics & Connectors</a><a
-              href="../industries/index.html#hydraulics-pneumatics">Hydraulics & Pneumatics</a></div>
-        </details><a href="../index.html#contact">Contact Us</a><a href="#footer-rfq" class="btn-quote">Request a
+        <div class="nav-dropdown cy-product-nav"><div class="cy-product-trigger"><a href="../products/index.html">Product</a><button type="button" class="cy-product-toggle" aria-expanded="false" aria-controls="cy-product-submenu" aria-label="Open Product sections"><span aria-hidden="true"></span></button></div><div class="nav-submenu cy-product-submenu" id="cy-product-submenu" hidden><a href="../products/index.html#materials">Materials &amp; Grades</a><a href="../products/index.html#cy-showcase-title">Component Showcase</a><a href="../products/index.html#other-precision-applications">Industries &amp; Applications</a><div class="cy-industry-links" role="group" aria-label="Industry detail pages"><a href="../industries/electric-motors-ev.html">Electric Motors &amp; EV</a><a href="../capabilities/index.html" aria-current="page">Manufacturing Capabilities</a></div></div></div>
+        <a href="../index.html#contact">Contact Us</a><a href="#footer-rfq" class="btn-quote">Request a
           Quote</a>
       </nav>
     </div>
@@ -57,7 +45,7 @@
 <main class="industry-page catalog-page capabilities-catalog">
 
     <!-- Hero Section -->
-    <section class="industry-hero">
+    <section class="industry-hero" data-cy-banner="capabilities">
         <div class="container">
             <div>
                 <a href="../index.html">Home</a> / Manufacturing Capabilities
@@ -77,53 +65,12 @@
             </a>
         </div>
     </section>
+<section class="cy-page-stats" data-cy-stats="capabilities" aria-label="Capabilities highlights"><div class="hero-stats-grid"><div class="hero-stat"><svg class="hero-stat-icon" aria-hidden="true" focusable="false" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="15"/><path d="M8 40 40 8M4 31v13h13M31 4h13v13M4 44l12-12M44 4 32 16"/></svg><div class="hero-stat-text"><strong>Ø1–26 mm</strong><span>Bar Diameter*</span></div></div><div class="hero-stat"><svg class="hero-stat-icon" aria-hidden="true" focusable="false" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11v26m38-26v26M5 24h38M12 19l-7 5 7 5m24-10 7 5-7 5M15 34h18"/></svg><div class="hero-stat-text"><strong>Up to 400 mm</strong><span>Machining Length*</span></div></div><div class="hero-stat"><svg class="hero-stat-icon" aria-hidden="true" focusable="false" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="14" width="40" height="20" rx="3"/><path d="M10 14v12m7-12v8m7-8v12m7-12v8m7-8v12"/></svg><div class="hero-stat-text"><strong>±0.003 mm</strong><span>Tightest Diameter Tolerance*</span></div></div><div class="hero-stat"><svg class="hero-stat-icon" aria-hidden="true" focusable="false" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 36h40M4 26l6-7 5 7 6-14 6 14 5-9 5 9 7-7M14 5h20M24 5v6"/></svg><div class="hero-stat-text"><strong>Ra 0.1 µm</strong><span>Best Surface Roughness*</span></div></div></div></section>
+<p class="cy-capabilities-qualification" data-cy-capabilities-note="approved-20261218">* Subject to material, part geometry and drawing review; not guaranteed for every component.</p>
+
 
     <!-- Manufacturing Capacity -->
-<section class="capabilities-capacity hero-stats">
-    <div class="container capabilities-stats hero-stats-grid">
 
-        <div class="hero-stat">
-            <svg class="hero-stat-icon" aria-hidden="true">
-                <use href="../images/icons/hero-icons.svg#cnc-machine"></use>
-            </svg>
-            <div class="hero-stat-text">
-                <strong>30</strong>
-                <span>Swiss-Type CNC Lathes</span>
-            </div>
-        </div>
-
-        <div class="hero-stat">
-            <svg class="hero-stat-icon" aria-hidden="true">
-                <use href="../images/icons/hero-icons.svg#secondary-machining"></use>
-            </svg>
-            <div class="hero-stat-text">
-                <strong>12</strong>
-                <span>Secondary-Operation Machines</span>
-            </div>
-        </div>
-
-        <div class="hero-stat">
-            <svg class="hero-stat-icon" aria-hidden="true">
-                <use href="../images/icons/hero-icons.svg#facility-area"></use>
-            </svg>
-            <div class="hero-stat-text">
-                <strong>1,500 m²</strong>
-                <span>Manufacturing Facility</span>
-            </div>
-        </div>
-
-        <div class="hero-stat">
-            <svg class="hero-stat-icon" aria-hidden="true">
-                <use href="../images/icons/hero-icons.svg#quality-shield"></use>
-            </svg>
-            <div class="hero-stat-text">
-                <strong>ISO 9001:2015</strong>
-                <span>Quality Management System</span>
-            </div>
-        </div>
-
-    </div>
-</section>
 
     <!-- Manufacturing Overview -->
     <section class="section" id="swiss-type-cnc">
@@ -171,7 +118,55 @@
     </section>
 
     <!-- Machine Profile -->
-    <section class="section" id="machine-profiles">
+    <section class="section" id="precision-specifications">
+    <div class="container">
+        <p class="precision-eyebrow">PRECISION ENGINEERING</p>
+        <h2>Precision Machining Capabilities</h2>
+
+        <p>Our manufacturing capabilities support complex precision components and customer-specific engineering requirements.</p>
+
+        <div class="precision-spec-grid">
+
+            <div class="precision-spec-card">
+                <strong>&Oslash;1&ndash;26 mm</strong>
+                <h3>Swiss-Type CNC Turning</h3>
+            </div>
+
+            <div class="precision-spec-card">
+                <strong>&Oslash;3&ndash;55 mm</strong>
+                <h3>Conventional CNC Turning</h3>
+            </div>
+
+            <div class="precision-spec-card">
+                <strong>400 mm</strong>
+                <h3>Maximum Machining Length</h3>
+            </div>
+
+            <div class="precision-spec-card">
+                <strong>&plusmn;0.003 mm</strong>
+                <h3>Best Diameter Tolerance</h3>
+            </div>
+
+            <div class="precision-spec-card">
+                <strong>Ra 0.1 &micro;m</strong>
+                <h3>Best Surface Roughness</h3>
+            </div>
+
+            <div class="precision-spec-card">
+                <strong>5 &micro;m</strong>
+                <h3>Concentricity &amp; Runout</h3>
+            </div>
+
+        </div>
+
+        <p class="precision-spec-note">
+            Achievable specifications depend on material,
+            component geometry, machining process and
+            engineering drawing review.
+        </p>
+    </div>
+</section>
+<section class="section" id="machine-profiles">
         <div class="container">
 
             <p class="section-label">MANUFACTURING TECHNOLOGY</p>
@@ -435,6 +430,20 @@
                         based on customer drawings, material
                         specifications and dimensional requirements.
                     </p>
+<p>
+    <strong>In-House Secondary Operations:</strong>
+    Precision grinding and knurling support dimensional
+    accuracy, surface finish and customer-specific
+    manufacturing requirements.
+</p>
+<p>
+    <strong>Additional Processes - Available Upon Request:</strong>
+    Case hardening, through hardening, zinc plating,
+    nickel plating, black oxide and anodizing.
+    All additional processes are subject to technical
+    review and confirmation.
+</p>
+
 
                     <p>
                         Share your engineering drawings, required
@@ -509,9 +518,9 @@
 
             <div class="catalog-tags">
                 <a href="../products/index.html">Products</a>
-                <a href="../materials/index.html">Materials</a>
-                <a href="../industries/index.html">Industries</a>
-                <a href="../manufacturing-videos.html">Manufacturing Videos</a>
+                <a href="../products/index.html#materials">Materials</a>
+                <a href="../products/index.html#other-precision-applications">Industries</a>
+
                 <a href="../about.html">About Us</a>
             </div>
 
@@ -519,43 +528,54 @@
     </section>
 
     <!-- Contact and Quotation -->
-    <section class="capabilities-contact">
-        <div class="container">
-
-            <p class="section-label">LET'S WORK TOGETHER</p>
-
-            <h2>Let's Build Your Next Project Together.</h2>
-
-            <p>
-                Share your technical drawings, material specifications,
-                required quantities and quality requirements with our team.
-            </p>
-
-            <a class="cta-button" href="#footer-rfq">
-                REQUEST A QUOTE
-            </a>
-
-            <a class="cta-button capabilities-outline"
-               href="mailto:chungyuk2023@gmail.com">
-                CONTACT OUR TEAM
-            </a>
-
-        </div>
-    </section>
+    <section data-cy-project id="contact" aria-labelledby="cy-cta-title"><div class="cy-cta-inner">
+<p class="cy-kicker">LET'S WORK TOGETHER</p>
+<h2 id="cy-cta-title">Let's Discuss Your Next Project.</h2>
+<p class="cy-note">Looking for a reliable precision manufacturing partner in Vietnam? Share your engineering drawings and machining requirements with our team.</p>
+<ul><li>Custom Manufacturing</li><li>Precision Engineering</li><li>Global Export Support</li></ul>
+<div class="cy-actions"><a href="#footer-rfq">REQUEST A QUOTE</a><a href="mailto:chungyuk2023@gmail.com">CONTACT OUR TEAM</a></div>
+</div></section>
 
 </main>
 
   <footer class="corporate-footer">
-    <div class="container footer-grid">
-      <div><a class="footer-logo" href="../index.html" aria-label="Chung Yuk Precision Vietnam Home"><img
+    <div class="container footer-grid footer-refined">
+<div class="footer-brand">
+<a class="footer-logo" href="../index.html" aria-label="Chung Yuk Precision Vietnam Home"><img
             src="../images/chungyuk-footer-reversed.webp" alt="CHUNG YUK PRECISION VIETNAM" width="360" height="120"
             loading="lazy"></a>
         <p>Precision Manufacturing. Trusted Worldwide.</p>
         <h2>Manufacturing location</h2>
         <address>Factory No. 5 (Production Area Type 1), Lot TR-C-07, Tien Phong 7 Street, BW Supply Chain City
-          Industrial Park, Binh Duong Ward, Ho Chi Minh City, Vietnam.</address><a class="footer-map"
+          Industrial Park, Ho Chi Minh City, Vietnam.</address><a class="footer-map"
           href="https://maps.app.goo.gl/AUi4yXmoG5mumADL7">View on Google Maps →</a>
-        <h2 class="footer-social-heading">Follow us</h2>
+
+</div>
+<div class="footer-contact">
+<h2>Contact details</h2>
+
+        <ul class="footer-contacts">
+          <li>Email: <a href="mailto:chungyuk2023@gmail.com">chungyuk2023@gmail.com</a></li>
+          <li>Phone: <a href="tel:+84899752880">+84899752880</a></li>
+          <li>Zalo: <a href="https://zalo.me/84899752880">+84899752880</a></li>
+          <li>WhatsApp: <a href="https://wa.me/84899752880">+84899752880</a></li>
+          <li>Mon–Sat, 08:00–17:30 (ICT, UTC+7)</li>
+        </ul><!-- [PLACEHOLDER: Approved company profile download] -->
+
+</div>
+<div class="footer-resources">
+<h2>Resources</h2>
+
+        <ul>
+          <li><a href="../technology.html">Manufacturing Technology</a></li>
+          <li><a href="../quality.html">Quality Assurance</a></li>
+          <li><a href="../quality.html">ISO 9001:2015 Certification</a></li>
+        </ul>
+
+</div>
+<div class="footer-follow">
+<h2>Follow us</h2>
+
         <ul class="footer-socials">
           <li><a href="https://www.linkedin.com/in/chungyuk-precision-644244454/" aria-label="LinkedIn"
               title="LinkedIn"><span aria-hidden="true">in</span><span class="footer-social-name">LinkedIn</span></a>
@@ -571,35 +591,22 @@
           <li><a href="https://www.instagram.com/chungyukvietnam/" aria-label="Instagram" title="Instagram"><span
                 aria-hidden="true">◎</span><span class="footer-social-name">Instagram</span></a></li>
         </ul>
-      </div>
-      <div>
-        <h2>Quick Links</h2>
+
+</div>
+<div class="footer-quick">
+<h2>Quick Links</h2>
+
         <ul>
           <li><a href="../index.html">Home</a></li>
           <li><a href="../about.html">About Us</a></li>
           <li><a href="../products/index.html">Product</a></li>
-          <li><a href="../industries/index.html">Industry</a></li>
+          <li><a href="../products/index.html#other-precision-applications">Industry</a></li>
           <li><a href="../index.html#contact">Contact Us</a></li>
         </ul>
-      </div>
-      <div>
-        <h2>Resources</h2>
-        <ul>
-          <li><a href="../index.html#technology">Manufacturing Technology</a></li>
-          <li><a href="../quality.html">Quality Assurance</a></li>
-          <li><a href="../quality.html">ISO 9001:2015 Certification</a></li>
-        </ul>
-        <h2 class="footer-social-heading">Contact details</h2>
-        <ul class="footer-contacts">
-          <li>Email: <a href="mailto:chungyuk2023@gmail.com">chungyuk2023@gmail.com</a></li>
-          <li>Phone: <a href="tel:+84899752880">+84899752880</a></li>
-          <li>Zalo: <a href="https://zalo.me/84899752880">+84899752880</a></li>
-          <li>WhatsApp: <a href="https://wa.me/84899752880">+84899752880</a></li>
-          <li>Mon–Sat, 08:00–17:30 (ICT, UTC+7)</li>
-        </ul><!-- [PLACEHOLDER: Approved company profile download] -->
-      </div>
-      <div>
-        <h2>Request a Quote</h2>
+
+</div>
+<div class="footer-inquiry">
+<h2>Request a Quote</h2>
         <form id="footer-rfq" class="footer-rfq-form" action="https://api.web3forms.com/submit" method="POST">
           <input type="hidden" name="access_key" value="b5eb39d4-7e79-4ae2-9c43-1261898be029">
           <input type="hidden" name="subject" value="New website RFQ - Chung Yuk Precision Vietnam">

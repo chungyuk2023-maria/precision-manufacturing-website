@@ -1,0 +1,883 @@
+/* Scope the two sections without touching the navigation, stats, body or footer. */
+html body main [data-cy-banner] {
+  display:flex!important;position:relative!important;align-items:center!important;justify-content:flex-end!important;
+  box-sizing:border-box!important;width:100%!important;max-width:none!important;
+  margin:0!important;padding:44px 0!important;min-height:588px!important;height:auto!important;max-height:none!important;
+  color:white!important;text-align:left!important;isolation:isolate;
+}
+html body main [data-cy-banner] > .container {
+  display:block!important;position:relative!important;z-index:2;box-sizing:border-box!important;
+  flex:0 0 auto!important;width:33%!important;min-width:0!important;max-width:none!important;
+  height:auto!important;margin:0 4% 0 auto!important;padding:0!important;text-align:left!important;
+  float:none!important;inset:auto!important;transform:none!important;
+}
+html body main [data-cy-banner] > .container > :is(h1,p,span,div) {
+  box-sizing:border-box!important;width:auto!important;min-width:0!important;max-width:none!important;
+  font-family:Inter,Arial,sans-serif!important;white-space:normal!important;text-align:left!important;
+  color:white!important;margin:0!important;padding:0!important;display:block!important;
+  letter-spacing:normal!important;word-break:normal!important;overflow-wrap:break-word!important;
+}
+html body main [data-cy-banner] > .container > div:first-child {font-size:16px!important;line-height:1.65!important;margin:0 0 16px!important}
+html body main [data-cy-banner] > .container > div:first-child a {color:white!important;text-decoration:underline}
+html body main [data-cy-banner] > .container > :is(p,span):has(+ h1) {
+  font-size:14px!important;line-height:1.65!important;letter-spacing:2px!important;
+  font-weight:700!important;color:#ff913d!important;text-transform:uppercase!important;margin-bottom:18px!important;
+}
+html body main [data-cy-banner] > .container > h1 {
+  font-weight:700!important;font-size:clamp(34px,2.94vw,56px)!important;
+  line-height:1.15!important;letter-spacing:-.025em!important;margin-bottom:20px!important;
+}
+html body main [data-cy-banner] > .container > h1 + p {
+  font-family:Arial,sans-serif!important;font-size:17px!important;font-weight:400!important;line-height:1.8!important;text-wrap:pretty;
+}
+html body main [data-cy-banner] > .container > a {
+  display:inline-flex!important;justify-content:center!important;align-items:center!important;
+  max-width:100%!important;min-width:0!important;width:auto!important;min-height:60px!important;height:auto!important;
+  margin:20px 0 0!important;padding:14px 28px!important;border:0!important;box-sizing:border-box!important;
+  font:700 16px/1.45 Arial,sans-serif!important;text-align:center!important;letter-spacing:.045em!important;
+  color:white!important;text-decoration:none!important;text-transform:uppercase!important;
+  background:#e87924!important;border-radius:4px!important;white-space:normal!important;text-wrap:balance;
+}
+html body main [data-cy-banner] > .container > a:hover {background:#c4550c!important}
+html body main [data-cy-banner="product"] > .container > h1 + p {text-wrap:balance}
+@media(min-width:1100px){
+ html body main [data-cy-banner="product"]{background-position:center,center calc(100% + 9.86328125vw)!important}
+}
+@media(min-width:992px) and (max-width:1450px){
+ html body main [data-cy-banner] > .container {width:max(33%,min(440px,43%))!important;}
+ html body main [data-cy-banner] > .container > a {font-size:14px!important;padding-inline:18px!important}
+}
+@media(max-width:991px){
+ html body main [data-cy-banner] {min-height:500px!important;padding:60px 0!important}
+ html body main [data-cy-banner]::after {content:"";position:absolute;inset:0;background:rgba(9,24,41,.47);z-index:1;pointer-events:none}
+ html body main [data-cy-banner] > .container {width:calc(100% - 48px)!important;max-width:620px!important;margin:0 auto!important}
+ html body main [data-cy-banner] > .container > h1 {font-size:clamp(30px,6.4vw,42px)!important;line-height:1.14!important}
+ html body main [data-cy-banner] > .container > :is(p,span):has(+ h1) {font-size:12px!important;letter-spacing:1.6px!important;margin-bottom:14px!important}
+ html body main [data-cy-banner] > .container > h1 + p {font-size:16px!important;line-height:1.65!important}
+ html body main [data-cy-banner] > .container > a {font-size:14px!important;padding:14px 18px!important;min-height:50px!important}
+ html body main [data-cy-banner="home"] {padding-bottom:82px!important}
+}
+@media(max-width:380px){
+ html body main [data-cy-banner] > .container {width:calc(100% - 32px)!important}
+}
+html body main [data-cy-project] {
+  display:block!important;box-sizing:border-box!important;max-width:none!important;width:100%!important;
+  padding:48px 20px!important;margin:0!important;border:0!important;border-top:3px solid #e87924!important;
+  font-family:Inter,Arial,sans-serif!important;color:#fff!important;text-align:center!important;
+  background:linear-gradient(90deg,#ffffff09 1px,transparent 1px) 0 0 /32px 32px,
+    linear-gradient(#ffffff09 1px,transparent 1px) 0 0 /32px 32px,
+    linear-gradient(110deg,#101d2e,#243b50)!important;
+}
+html body main [data-cy-project] .cy-cta-inner{width:100%;max-width:1080px;margin:0 auto;text-align:center}
+html body main [data-cy-project] .cy-cta-inner > * {padding:0;text-align:center;margin:0 auto;border:none}
+html body main [data-cy-project] .cy-cta-inner .cy-kicker {color:#ff913d;font:700 13px/1.75 Arial,sans-serif;letter-spacing:2px;margin:0 auto 16px}
+html body main [data-cy-project] .cy-cta-inner h2 {color:white;font:700 clamp(28px,3vw,38px)/1.25 Inter,Arial,sans-serif;letter-spacing:-.8px;margin:0 auto 15px;max-width:none;text-wrap:balance}
+html body main [data-cy-project] .cy-cta-inner .cy-note {font:400 17px/1.7 Arial,sans-serif;color:#dce4ec;max-width:780px;margin:0 auto}
+html body main [data-cy-project] .cy-cta-inner ul {list-style:none;display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:center;margin:22px auto 26px}
+html body main [data-cy-project] .cy-cta-inner li {margin:0;padding:0;list-style:none;color:white;font:400 14px/1.75 Arial,sans-serif}
+html body main [data-cy-project] .cy-cta-inner li:before {content:"✓";color:#ff913d;margin-right:8px;font-weight:700}
+html body main [data-cy-project] .cy-actions {display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+html body main [data-cy-project] .cy-actions a {
+  display:inline-flex;box-sizing:border-box;align-items:center;justify-content:center;min-height:48px;max-width:100%;
+  padding:12px 26px;font:700 14px/1.75 Arial,sans-serif;letter-spacing:normal;text-decoration:none;
+  margin:0;border-radius:4px;border:1px solid #fff;background:transparent;color:#fff
+}
+html body main [data-cy-project] .cy-actions a:first-child {background:#e87924;border-color:#e87924}
+html body main [data-cy-project] .cy-actions a:hover {background:white;border-color:white;color:#122438}
+html body main :is([data-cy-banner],[data-cy-project]) a:focus-visible {outline:3px solid white;outline-offset:4px}
+@media(max-width:700px){
+ html body main [data-cy-project] {padding:36px 20px!important}
+ html body main [data-cy-project] .cy-cta-inner .cy-note {font-size:16px}
+ html body main [data-cy-project] .cy-cta-inner ul {display:grid;justify-items:start;width:fit-content;gap:8px}
+ html body main [data-cy-project] .cy-actions {display:grid;grid-template-columns:minmax(0,315px);gap:12px}
+}
+
+/* Common highlight design; each page has its own data and line icons. */
+html body main .cy-page-stats {
+    width:100%; margin:0; padding:18px 0; background:#122034; color:#fff;
+    border:0; border-bottom:3px solid #f58220;
+}
+html body main .cy-page-stats .hero-stats-grid {
+    display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:0;
+    width:92%; max-width:1440px; margin:0 auto; padding:0; align-items:stretch;
+}
+html body main .cy-page-stats .hero-stat {
+    display:flex; flex-direction:row; justify-content:flex-start; align-items:center;
+    gap:16px; min-width:0; min-height:84px; padding:10px 20px;
+    border:0; border-right:1px solid rgba(255,255,255,.15);
+    box-sizing:border-box; text-align:left;
+}
+html body main .cy-page-stats .hero-stat:last-child {border-right:0}
+html body main .cy-page-stats .hero-stat-icon {
+    box-sizing:border-box; display:block; flex:0 0 60px; width:60px; height:60px; padding:12px;
+    border:1px solid rgba(245,130,32,.3); border-radius:50%; background:rgba(245,130,32,.055);
+    color:#f58220; stroke:currentColor; fill:none;
+}
+html body main .cy-page-stats .hero-stat-text {min-width:0;text-align:left}
+html body main .cy-page-stats strong {
+    display:block;margin:0;color:#f58220;font:700 clamp(20px,1.6vw,27px)/1.25 Arial,sans-serif;overflow-wrap:anywhere;
+}
+html body main .cy-page-stats span {
+    display:block;margin:5px 0 0;color:white;font:400 13px/1.45 Arial,sans-serif;
+}
+@media(max-width:991px) {
+    html body main .cy-page-stats .hero-stats-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+    html body main .cy-page-stats .hero-stat:nth-child(2n) {border-right:0}
+    html body main .cy-page-stats .hero-stat:nth-child(-n+2) {border-bottom:1px solid rgba(255,255,255,.15)}
+}
+@media(max-width:560px) {
+    html body main .cy-page-stats {padding:12px 0}
+    html body main .cy-page-stats .hero-stat {gap:8px;padding:12px 8px;min-height:94px}
+    html body main .cy-page-stats .hero-stat-icon {flex-basis:38px;width:38px;height:38px;padding:6px}
+    html body main .cy-page-stats strong {font-size:18px}
+    html body main .cy-page-stats span {font-size:11px}
+}
+/* New, separate introduction on the existing Manufacturing Videos page. */
+html body main [data-cy-banner="videos"] {
+    background:linear-gradient(90deg,rgba(16,29,48,.12),rgba(16,29,48,.9)),url('../images/cnc-production.jpg') center / cover no-repeat;
+}
+html body main .cy-ev-specs-row {width:92%;max-width:1160px;margin:20px auto}
+html body main .cy-hub-review[data-cy-review-standard] .cy-review-grid {display:block}
+main.cy-product-hub .cy-hub-jump .container {column-gap:32px}
+main.cy-product-hub .cy-hub-jump a {padding-inline:0}
+
+html body main .cy-page-stats .cy-stats-note {color:#d4dee8; max-width:1440px; width:92%; margin:0 auto; padding:0 20px; text-align:center; font:400 11px/1.4 Arial,sans-serif}
+@media(min-width:1200px){
+ html body main .cy-page-stats.cy-stats-six .hero-stats-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+ html body main .cy-page-stats.cy-stats-six .hero-stat{padding-inline:12px;gap:10px}
+ html body main .cy-page-stats.cy-stats-six strong{font-size:clamp(19px,1.35vw,24px)}
+ html body main .cy-page-stats.cy-stats-six .hero-stat-icon{flex-basis:50px;width:50px;height:50px;padding:10px}
+}
+@media(min-width:992px) and (max-width:1199px){
+ html body main .cy-page-stats.cy-stats-six .hero-stats-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ html body main .cy-page-stats.cy-stats-six .hero-stat:nth-child(3n){border-right:0}
+ html body main .cy-page-stats.cy-stats-six .hero-stat:nth-child(-n+3){border-bottom:1px solid rgba(255,255,255,.15)}
+}
+@media(max-width:991px){
+ html body main .cy-page-stats .hero-stat:not(:nth-last-child(-n+2)){border-bottom:1px solid rgba(255,255,255,.15)}
+ html body main .cy-page-stats.cy-stats-six .hero-stat:last-child{border-bottom:0}
+}
+
+/* Product Option C: fit the approved longer qualitative titles using
+   normal word breaks. Other page strips retain their existing type sizes. */
+html body main .cy-page-stats[data-cy-stats="product"] strong {
+    font-size:clamp(19px,1.45vw,25px);
+    overflow-wrap:normal;
+}
+@media(max-width:560px){
+    html body main .cy-page-stats[data-cy-stats="product"] strong {
+        font-size:clamp(15px,4vw,18px);
+        overflow-wrap:anywhere;
+    }
+}
+
+/* BEGIN CHUNGYUK APPROVED HERO / STATS / GLOBAL MARKETS */
+@media(min-width:992px) {
+  /* Correct Capabilities alone; all six approved heroes remain untouched. */
+  html body main [data-cy-banner="capabilities"] {
+    height:588px!important;
+    min-height:588px!important;
+    max-height:588px!important;
+    padding-block:24px!important;
+  }
+}
+
+/* One type scale at each breakpoint, including the four-item About and Product strips. */
+html body main .cy-page-stats[data-cy-stats] strong {
+  font-family:Arial,sans-serif!important;
+  font-size:25px!important;
+  font-weight:700!important;
+  line-height:1.25!important;
+  letter-spacing:normal!important;
+  word-break:normal!important;
+  overflow-wrap:break-word!important;
+  white-space:normal!important;
+}
+html body main .cy-page-stats[data-cy-stats] .hero-stat-text span {
+  font-family:Arial,sans-serif!important;
+  font-size:13px!important;
+  font-weight:400!important;
+  line-height:1.45!important;
+  letter-spacing:normal!important;
+  white-space:normal!important;
+  word-break:normal!important;
+  overflow-wrap:break-word!important;
+}
+html body main .cy-page-stats[data-cy-stats] .hero-stats-grid {
+  align-items:stretch;
+}
+html body main .cy-page-stats[data-cy-stats] .hero-stat {
+  min-width:0;
+  min-height:84px;
+  align-items:center;
+  border:0;
+  border-right:1px solid rgba(255,255,255,.15);
+}
+html body main .cy-page-stats[data-cy-stats] .hero-stat:last-child {
+  border-right:0;
+}
+html body main .cy-page-stats[data-cy-stats] .hero-stat-text {min-width:0;flex:1 1 auto}
+html body main .cy-page-stats[data-cy-stats] .cy-stats-note {
+  font:400 11px/1.45 Arial,sans-serif;
+}
+@media(max-width:1099px){
+  html body main .cy-page-stats[data-cy-stats] .hero-stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  html body main .cy-page-stats[data-cy-stats] .hero-stat:nth-child(2n){border-right:0}
+  html body main .cy-page-stats[data-cy-stats] .hero-stat:not(:nth-last-child(-n+2)){border-bottom:1px solid rgba(255,255,255,.15)}
+  html body main .cy-page-stats[data-cy-stats] .hero-stat:nth-last-child(-n+2){border-bottom:0}
+  html body main .cy-page-stats[data-cy-stats] strong{font-size:22px!important}
+}
+@media(max-width:560px){
+  html body main .cy-page-stats[data-cy-stats] .hero-stat {min-height:94px;gap:8px;padding:12px 8px}
+  html body main .cy-page-stats[data-cy-stats] strong {font-size:18px!important}
+  html body main .cy-page-stats[data-cy-stats] .hero-stat-text span {font-size:12px!important}
+}
+@media(max-width:375px){
+  html body main .cy-page-stats[data-cy-stats] .hero-stats-grid{grid-template-columns:1fr}
+  html body main .cy-page-stats[data-cy-stats] .hero-stat{border-right:0;border-bottom:1px solid rgba(255,255,255,.15);min-height:76px}
+  html body main .cy-page-stats[data-cy-stats] .hero-stat:last-child{border-bottom:0}
+}
+/* Home global market focus. Responsive map is a locally stored geographic illustration. */
+html body main .cy-global-markets {
+  background:#f6f8fa;
+  padding:64px 24px 58px;
+  margin:0;
+  color:#122034;
+  box-sizing:border-box;
+}
+html body main .cy-global-markets .cy-market-inner{max-width:1280px;margin:0 auto}
+html body main .cy-global-markets .cy-market-heading{text-align:center;max-width:875px;margin:0 auto 30px}
+html body main .cy-global-markets .cy-market-heading h2{margin:0 0 14px;color:#122034;font:700 clamp(28px,3vw,38px)/1.25 Inter,Arial,sans-serif;letter-spacing:-.6px;text-wrap:balance}
+html body main .cy-global-markets .cy-market-heading p{margin:0;color:#41536a;font:400 17px/1.7 Arial,sans-serif;text-wrap:pretty}
+html body main .cy-global-markets figure{margin:0}
+html body main .cy-global-markets .cy-map-stage{position:relative;width:100%;aspect-ratio:1680/768;background:#f7f9fb;border:1px solid #dbe2e9;border-radius:8px;overflow:hidden;box-sizing:border-box}
+html body main .cy-global-markets .cy-map-stage img{display:block;width:100%;height:100%;object-fit:contain;margin:0;padding:0}
+html body main .cy-global-markets .cy-market-label{
+  position:absolute;transform:translate(-50%,0);max-width:26%;padding:10px 15px;border:1px solid #d8e0e7;
+  background:rgba(255,255,255,.97);color:#122034;border-radius:5px;text-align:center;box-shadow:0 3px 12px #12203412;
+  font-family:Arial,sans-serif;box-sizing:border-box;z-index:1;
+}
+html body main .cy-global-markets .cy-market-label strong{display:block;color:#122034;font-size:15px;line-height:1.25;font-weight:700;white-space:normal}
+html body main .cy-global-markets .cy-market-label span{display:block;color:#536578;font-size:12px;line-height:1.4;margin-top:4px}
+html body main .cy-global-markets .cy-market-us{left:23.88%;top:38%;border-top:3px solid #e87924}
+html body main .cy-global-markets .cy-market-eu{left:52.9%;top:32%}
+html body main .cy-global-markets .cy-market-vn{left:78.16%;top:53%;border-top:3px solid #e87924}
+html body main .cy-global-markets figcaption{margin:14px auto 0;text-align:center;color:#506277;font:400 13px/1.5 Arial,sans-serif}
+html body main .cy-global-markets .cy-market-mobile-legend{display:none}
+@media(max-width:700px){
+  html body main .cy-global-markets{padding:42px 16px}
+  html body main .cy-global-markets .cy-market-heading{margin-bottom:22px}
+  html body main .cy-global-markets .cy-market-heading p{font-size:16px}
+  html body main .cy-global-markets .cy-market-label{display:none}
+  html body main .cy-global-markets .cy-market-mobile-legend{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0 0;text-align:center}
+  html body main .cy-global-markets .cy-market-mobile-legend div{min-width:0;border-top:2px solid #e87924;padding:9px 4px;background:#fff;border-radius:3px}
+  html body main .cy-global-markets .cy-market-mobile-legend strong{display:block;color:#122034;font:700 13px/1.3 Arial,sans-serif}
+  html body main .cy-global-markets .cy-market-mobile-legend span{display:block;color:#526479;margin-top:4px;font:400 12px/1.35 Arial,sans-serif}
+}
+/* END CHUNGYUK APPROVED HERO / STATS / GLOBAL MARKETS */
+
+
+/* BEGIN CHUNGYUK CAPABILITIES BAR HEIGHT FIX */
+html body main p[data-cy-capabilities-note="approved-20261218"] {
+    display:block;
+    box-sizing:border-box;
+    width:92%;
+    max-width:1440px;
+    margin:0 auto;
+    padding:12px 16px 0;
+    background:transparent;
+    color:#506277;
+    text-align:center;
+    font:400 12px/1.5 Arial,sans-serif;
+}
+/* END CHUNGYUK CAPABILITIES BAR HEIGHT FIX */
+
+
+/* BEGIN CHUNGYUK PACIFIC ENGINEERING ATLAS */
+html body main .cy-global-markets[data-cy-map-style="pacific-engineering"] {
+  padding:24px 24px 20px;
+  background:#f6f8fa;
+}
+html body main .cy-global-markets[data-cy-map-style="pacific-engineering"] .cy-market-inner {
+  max-width:1440px;
+  width:100%;
+  margin:0 auto;
+}
+html body main .cy-global-markets[data-cy-map-style="pacific-engineering"] .cy-market-heading {
+  max-width:1180px;
+  margin:0 auto 10px;
+}
+html body main .cy-global-markets[data-cy-map-style="pacific-engineering"] .cy-market-heading h2 {
+  margin-bottom:8px;
+}
+html body main .cy-global-markets[data-cy-map-style="pacific-engineering"] .cy-market-heading p {
+  max-width:1180px;
+  margin:0 auto;
+  line-height:1.55;
+}
+html body main .cy-global-markets[data-cy-map-style="pacific-engineering"] figure {
+  display:block;
+  margin:0 auto;
+  padding:0;
+  width:100%;
+  max-width:1200px;
+  border:0;
+  background:transparent;
+  box-shadow:none;
+}
+html body main .cy-global-markets[data-cy-map-style="pacific-engineering"] .cy-pacific-map {
+  display:block;
+  width:100%;
+  max-width:1200px;
+  height:auto;
+  aspect-ratio:2400/860;
+  object-fit:contain;
+  margin:0 auto;
+  padding:0;
+  border:0;
+  border-radius:0;
+  background:transparent;
+  box-shadow:none;
+}
+html body main .cy-global-markets[data-cy-map-style="pacific-engineering"] figcaption {
+  margin:6px auto 0;
+  text-align:center;
+  font:400 12px/1.5 Arial,sans-serif;
+}
+@media(max-width:700px) {
+  html body main .cy-global-markets[data-cy-map-style="pacific-engineering"] {
+    padding:30px 16px 24px;
+  }
+  html body main .cy-global-markets[data-cy-map-style="pacific-engineering"] .cy-market-heading {
+    margin-bottom:16px;
+  }
+  html body main .cy-global-markets[data-cy-map-style="pacific-engineering"] .cy-market-mobile-legend {
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:8px;
+    margin:12px auto 0;
+  }
+  html body main .cy-global-markets[data-cy-map-style="pacific-engineering"] .cy-market-mobile-legend div {
+    padding:8px 3px;
+    border-top:2px solid #e87924;
+    background:transparent;
+    border-radius:0;
+  }
+  html body main .cy-global-markets[data-cy-map-style="pacific-engineering"] figcaption {
+    margin-top:12px;
+  }
+}
+@media(max-width:390px) {
+  html body main .cy-global-markets[data-cy-map-style="pacific-engineering"] .cy-market-mobile-legend {
+    grid-template-columns:1fr;
+    text-align:left;
+  }
+  html body main .cy-global-markets[data-cy-map-style="pacific-engineering"] .cy-market-mobile-legend div {
+    border-top:0;
+    border-left:2px solid #e87924;
+    padding:5px 10px;
+  }
+}
+/* END CHUNGYUK PACIFIC ENGINEERING ATLAS */
+
+
+/* BEGIN CHUNGYUK PACIFIC REGIONAL MAP */
+@media(max-width:700px) {
+  html body main .cy-global-markets[data-cy-map-version="regional"] .cy-market-mobile-legend {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    align-items:stretch;
+  }
+}
+@media(max-width:390px) {
+  html body main .cy-global-markets[data-cy-map-version="regional"] .cy-market-mobile-legend {
+    grid-template-columns:1fr;
+  }
+}
+/* END CHUNGYUK PACIFIC REGIONAL MAP */
+
+
+/* BEGIN CHUNGYUK MOBILE LAYOUT CORRECTIONS 2026-12-18 */
+/* Align the main navigation labels and dropdown controls at the existing menu breakpoint. */
+@media (max-width: 1100px) {
+  html body .site-header .main-nav {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+  }
+  html body .site-header .main-nav > * {
+    flex-shrink: 0;
+  }
+  html body .site-header .main-nav > a:not(.btn-quote),
+  html body .site-header .main-nav > .nav-dropdown > summary,
+  html body .site-header .main-nav > .cy-product-nav > .cy-product-trigger > a {
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+    min-height: 44px;
+    margin: 0;
+    padding: 8px 10px !important;
+    font: 600 14px/1.4 Arial, sans-serif !important;
+  }
+  html body .site-header .main-nav > .nav-dropdown > summary {
+    justify-content: space-between;
+    padding-right: 18px !important;
+  }
+  html body .site-header .main-nav > .nav-dropdown > summary::after {
+    flex-shrink: 0;
+    width: 7px;
+    height: 7px;
+    margin: -3px 0 0 8px;
+  }
+  html body .site-header .main-nav > .cy-product-nav > .cy-product-trigger {
+    gap: 0;
+    min-height: 44px;
+    width: 100%;
+  }
+  html body .site-header .main-nav > .cy-product-nav > .cy-product-trigger > a {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+  html body .site-header .main-nav > .cy-product-nav .cy-product-toggle {
+    flex: 0 0 44px;
+    width: 44px;
+    height: 44px;
+    margin: 0;
+    padding: 0;
+  }
+  html body .site-header .main-nav > .cy-product-nav .cy-product-submenu {
+    margin: 0 0 4px 8px;
+    padding: 2px 8px !important;
+  }
+  html body .site-header .main-nav > .nav-dropdown .nav-submenu a {
+    display: flex;
+    align-items: center;
+    font: 600 13px/1.4 Arial, sans-serif !important;
+  }
+}
+/* The existing one-column statistics layout requires a separator after every
+   row except the final row, including row three. */
+@media (max-width: 375px) {
+  html body main .cy-page-stats[data-cy-stats] .hero-stats-grid > .hero-stat:not(:last-child) {
+    border-right: 0 !important;
+    border-bottom: 1px solid rgba(255,255,255,.15) !important;
+  }
+  html body main .cy-page-stats[data-cy-stats] .hero-stats-grid > .hero-stat:last-child {
+    border-right: 0 !important;
+    border-bottom: 0 !important;
+  }
+}
+/* Capabilities: preserve every original machine photo and description, without
+   relying on mouse hover or forcing a tall image-only card on touchscreens. */
+@media (max-width: 991px) {
+  main.capabilities-catalog #auxiliary-equipment .equipment-gallery {
+    gap: 14px;
+  }
+  main.capabilities-catalog #auxiliary-equipment .equipment-card {
+    display: grid;
+    grid-template-columns: minmax(0,38%) minmax(0,1fr);
+    align-items: center;
+    gap: 12px;
+    box-sizing: border-box;
+    padding: 12px;
+    aspect-ratio: auto;
+    height: auto;
+    min-height: 0;
+  }
+  main.capabilities-catalog #auxiliary-equipment .equipment-card > img {
+    display: block;
+    width: 100%;
+    height: clamp(92px, 33vw, 136px);
+    min-width: 0;
+    object-fit: contain;
+    aspect-ratio: auto;
+    border: 0;
+    transform: none !important;
+  }
+  main.capabilities-catalog #auxiliary-equipment .equipment-card > .equipment-overlay {
+    position: static;
+    inset: auto;
+    display: block;
+    padding: 0;
+    min-width: 0;
+    height: auto;
+    background: transparent !important;
+  }
+  main.capabilities-catalog #auxiliary-equipment .equipment-overlay h3 {
+    color: #102136;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 0;
+    overflow-wrap: break-word;
+  }
+  main.capabilities-catalog #auxiliary-equipment .equipment-overlay h3::after {
+    width: 24px !important;
+    height: 2px;
+    margin-top: 6px;
+  }
+  main.capabilities-catalog #auxiliary-equipment .equipment-overlay p {
+    color: #536376 !important;
+    font-size: 13px;
+    line-height: 1.5;
+    margin: 6px 0 0 !important;
+    max-height: none !important;
+    opacity: 1 !important;
+    overflow: visible;
+    overflow-wrap: break-word;
+  }
+}
+@media (max-width: 600px) {
+  main.capabilities-catalog #auxiliary-equipment .equipment-gallery {
+    grid-template-columns: minmax(0,1fr);
+  }
+}
+/* Products: span the entire gallery width instead of leaving an empty column. */
+@media (max-width: 900px) {
+  main.cy-product-hub .cy-showcase-v31 .cy-gallery > .cy-rfq-card {
+    grid-column: 1 / -1;
+    width: 100%;
+    min-width: 0;
+    align-self: start;
+    justify-content: flex-start;
+  }
+}
+@media (max-width: 600px) {
+  main.cy-product-hub .cy-showcase-v31 .cy-gallery > .cy-rfq-card {
+    padding: 16px;
+    gap: 8px;
+  }
+  main.cy-product-hub .cy-showcase-v31 .cy-rfq-card h3 {
+    font-size: 18px;
+    line-height: 1.3;
+  }
+  main.cy-product-hub .cy-showcase-v31 .cy-rfq-card p {
+    font-size: 14px;
+    line-height: 1.45;
+  }
+  main.cy-product-hub .cy-showcase-v31 .cy-rfq-card ul {
+    font-size: 13px;
+    line-height: 1.5;
+    margin: 0;
+    padding-left: 18px;
+  }
+  main.cy-product-hub .cy-showcase-v31 .cy-rfq-card li + li {
+    margin-top: 3px;
+  }
+  main.cy-product-hub .cy-showcase-v31 .cy-rfq-card .cy-rfq-note {
+    font-size: 13px;
+  }
+  main.cy-product-hub .cy-showcase-v31 .cy-rfq-card .cy-rfq-button {
+    min-height: 44px;
+    padding: 9px 14px;
+    margin-top: 4px;
+    font-size: 14px;
+  }
+}
+/* END CHUNGYUK MOBILE LAYOUT CORRECTIONS 2026-12-18 */
+
+
+/* BEGIN CHUNGYUK MOBILE CONTENT SPACING 2026-12-18 */
+/* Only main content on phones: keep approved heroes, four-icon highlight
+   strips, Product page, map, closing CTA, header and footer unchanged. */
+@media (max-width: 768px) {
+  /* Home: compact section transitions and card interiors. */
+  main:has(> [data-cy-banner="home"]) > :is(#about,#capabilities,#technology,#facility,#products,#quality,#packaging) {
+    padding-block: 32px;
+  }
+  main:has(> [data-cy-banner="home"]) :is(#about,#capabilities,#technology,#facility,#products,#quality,#packaging) :is(.section-heading,.facility-heading,.products-heading,.quality-heading,.technology-heading,.packaging-heading) {
+    margin-bottom: 20px;
+  }
+  main:has(> [data-cy-banner="home"]) :is(.about-content,.section-heading,.facility-heading,.products-heading,.quality-heading,.technology-heading,.packaging-heading) > :is(.section-label,.products-label,.quality-label,.packaging-label) {
+    margin-bottom: 8px;
+  }
+  main:has(> [data-cy-banner="home"]) :is(.about-content,.section-heading,.facility-heading,.products-heading,.quality-heading,.technology-heading,.packaging-heading) > h2 {
+    margin-top: 0;
+    margin-bottom: 12px;
+  }
+  main:has(> [data-cy-banner="home"]) .about-grid {
+    gap: 18px;
+  }
+  main:has(> [data-cy-banner="home"]) .about-content > p:not(.section-label) {
+    margin-bottom: 14px;
+  }
+  main:has(> [data-cy-banner="home"]) #about .company-stats {
+    margin-top: 20px;
+    padding-top: 16px;
+    gap: 10px;
+  }
+  main:has(> [data-cy-banner="home"]) #about .stat-item h3 {
+    margin-bottom: 4px;
+  }
+  main:has(> [data-cy-banner="home"]) :is(.capabilities-grid,.facility-grid,.products-grid,.quality-grid,.technology-grid,.packaging-grid) {
+    gap: 14px;
+  }
+  main:has(> [data-cy-banner="home"]) :is(.capability-content,.facility-content,.product-content,.quality-card-content,.technology-card-content,.packaging-card-content) {
+    padding: 16px;
+  }
+  main:has(> [data-cy-banner="home"]) :is(.capability-content,.product-content,.quality-card-content,.packaging-card-content)::before,
+  main:has(> [data-cy-banner="home"]) .facility-content h3::before {
+    margin-bottom: 10px;
+  }
+  main:has(> [data-cy-banner="home"]) :is(.capability-content,.facility-content,.product-content,.quality-card-content,.technology-card-content,.packaging-card-content) h3 {
+    margin-bottom: 8px;
+  }
+  main:has(> [data-cy-banner="home"]) #technology .technology-main {
+    margin-bottom: 20px;
+    gap: 18px;
+  }
+  main:has(> [data-cy-banner="home"]) #technology .technology-image {
+    padding: 12px;
+  }
+  main:has(> [data-cy-banner="home"]) #technology .technology-content h3 {
+    margin-block: 8px 12px;
+  }
+  main:has(> [data-cy-banner="home"]) #technology .technology-list {
+    margin-block: 16px;
+  }
+  main:has(> [data-cy-banner="home"]) #technology .technology-list li {
+    margin-bottom: 8px;
+  }
+  main:has(> [data-cy-banner="home"]) #technology .technology-card img {
+    height: clamp(170px, 48vw, 210px);
+    object-fit: contain;
+  }
+  main:has(> [data-cy-banner="home"]) #technology .image-credit {
+    margin-top: 8px;
+  }
+  main:has(> [data-cy-banner="home"]) #technology > .container:last-child {
+    padding-block: 16px 0 !important;
+  }
+  main:has(> [data-cy-banner="home"]) #products .products-cta {
+    margin-top: 20px;
+  }
+  main:has(> [data-cy-banner="home"]) #quality .quality-overview {
+    margin-top: 16px;
+  }
+  main:has(> [data-cy-banner="home"]) #quality :is(.quality-description,.quality-certificate) {
+    padding: 16px;
+  }
+
+  /* Company Overview: retain one-column readable content; tighten number cards. */
+  .company-about-page .company-section:not([data-cy-banner]):not([data-cy-project]):not(.cy-page-stats) {
+    padding-block: 32px;
+  }
+  .company-about-page :is(.company-split,.company-card-grid,.company-strength-grid,.company-values-grid) {
+    gap: 14px;
+  }
+  .company-about-page .company-heading {
+    margin-bottom: 18px;
+  }
+  .company-about-page :is(.company-heading,.company-copy) > h2 {
+    margin-bottom: 12px;
+  }
+  .company-about-page :is(.company-heading,.company-copy) > .company-eyebrow {
+    margin-bottom: 8px;
+  }
+  .company-about-page .company-copy > p:not(.company-eyebrow) {
+    margin-bottom: 12px;
+  }
+  .company-about-page :is(.company-card-body,.company-strength,.company-value) {
+    padding: 16px;
+  }
+  .company-about-page .company-card-body::before {
+    margin-bottom: 10px;
+  }
+  .company-about-page :is(.company-card,.company-strength,.company-value) h3 {
+    margin-bottom: 8px;
+  }
+  .company-about-page .company-strength:has(> span + h3) {
+    display: grid;
+    grid-template-columns: 34px minmax(0,1fr);
+    column-gap: 12px;
+    row-gap: 6px;
+    align-items: start;
+  }
+  .company-about-page .company-strength:has(> span + h3) > span {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    font-size: 26px;
+    line-height: 1.15;
+    margin: 0;
+  }
+  .company-about-page .company-strength:has(> span + h3) > :is(h3,p) {
+    grid-column: 2;
+    margin: 0;
+  }
+  .company-about-page .company-checklist {
+    margin-block: 14px;
+  }
+  .company-about-page .company-checklist li {
+    margin-bottom: 8px;
+  }
+  .company-about-page .company-world-map {
+    margin-bottom: 18px;
+  }
+  .company-about-page .company-global-grid {
+    margin-top: 16px;
+  }
+  .company-about-page .company-global-grid article {
+    padding: 14px 10px;
+  }
+  .company-about-page .company-global-description {
+    margin-top: 16px;
+  }
+  .company-about-page .company-value h3::after {
+    margin-top: 8px;
+  }
+
+  /* Capabilities: compact body sections and scan-friendly specification tiles.
+     The separate approved navy hero-stat strip is not targeted. */
+  main.capabilities-catalog > .section:not([data-cy-banner]):not([data-cy-project]):not(.cy-page-stats),
+  main.capabilities-catalog > #precision-specifications {
+    padding-block: 32px;
+  }
+  main.capabilities-catalog > .section:not([data-cy-project]) .container > :is(.section-label,.precision-eyebrow) {
+    margin-bottom: 8px;
+  }
+  main.capabilities-catalog > .section:not([data-cy-project]) .container > h2 {
+    margin-top: 0;
+    margin-bottom: 14px;
+  }
+  main.capabilities-catalog .capabilities-split {
+    gap: 18px;
+  }
+  main.capabilities-catalog .capabilities-split p {
+    margin-bottom: 12px;
+  }
+  main.capabilities-catalog .precision-spec-grid {
+    gap: 12px;
+    margin-top: 18px;
+  }
+  main.capabilities-catalog .precision-spec-card {
+    box-sizing: border-box;
+    min-width: 0;
+    padding: 14px 9px;
+  }
+  main.capabilities-catalog .precision-spec-card strong {
+    font-size: 21px;
+    line-height: 1.2;
+    margin-bottom: 6px;
+    overflow-wrap: normal;
+  }
+  main.capabilities-catalog .precision-spec-card h3 {
+    font-size: 14px;
+    line-height: 1.4;
+    overflow-wrap: break-word;
+  }
+  main.capabilities-catalog .precision-spec-note {
+    margin-top: 14px;
+  }
+  main.capabilities-catalog .equipment-intro {
+    margin-block: 10px 18px;
+  }
+  main.capabilities-catalog .equipment-laser {
+    margin-top: 24px;
+    padding: 16px;
+    gap: 16px;
+  }
+  main.capabilities-catalog .equipment-laser .laser-content h3 {
+    margin-bottom: 12px;
+  }
+  main.capabilities-catalog .laser-features {
+    margin-top: 14px;
+  }
+  main.capabilities-catalog .laser-features li {
+    margin-bottom: 8px;
+  }
+
+  /* Factory, Technology and Quality Assurance: same section rhythm, compact
+     cards and checklists, keeping text and full certificate accessible. */
+  .factory-page .factory-section:not([data-cy-banner]):not([data-cy-project]):not(.cy-page-stats),
+  .technology-page .technology-section:not([data-cy-banner]):not([data-cy-project]):not(.cy-page-stats),
+  .quality-page .quality-section:not([data-cy-banner]):not([data-cy-project]):not(.cy-page-stats),
+  .quality-page .iso-showcase:not([data-cy-banner]):not([data-cy-project]) {
+    padding-block: 32px;
+  }
+  .factory-page .factory-split,
+  .factory-page .factory-photo-grid,
+  .technology-page .technology-split,
+  .technology-page .technology-card-grid,
+  .quality-page .quality-split,
+  .quality-page .quality-card-grid,
+  .quality-page .quality-process-grid {
+    gap: 14px;
+  }
+  .factory-page .factory-section h2,
+  .technology-page .technology-section :is(.technology-content,.technology-section-heading) h2,
+  .quality-page .quality-section h2 {
+    margin-bottom: 12px;
+  }
+  .factory-page .factory-section .factory-label,
+  .technology-page .technology-section .technology-label,
+  .quality-page .quality-section .quality-label {
+    margin-bottom: 8px;
+  }
+  .factory-page .factory-section p:not(.factory-label),
+  .technology-page .technology-section :is(.technology-content,.technology-section-heading) p:not(.technology-label),
+  .quality-page .quality-section p:not(.quality-label) {
+    margin-bottom: 12px;
+  }
+  .factory-page .factory-photo-grid {
+    margin-block: 18px;
+  }
+  .factory-page .factory-card h3 {
+    margin: 16px 16px 10px;
+    padding-bottom: 8px;
+  }
+  .factory-page .factory-section .factory-card p {
+    margin: 0 16px 16px;
+  }
+  .technology-page .technology-section-heading {
+    margin-bottom: 18px;
+  }
+  .technology-page .technology-section .technology-card img {
+    height: clamp(170px, 48vw, 210px);
+    object-fit: contain;
+  }
+  .technology-page .technology-card-content,
+  .quality-page .quality-card-content,
+  .quality-page .quality-process-card {
+    padding: 16px;
+  }
+  .technology-page .technology-card h3,
+  .quality-page .quality-card h3,
+  .quality-page .quality-process-card h3 {
+    margin-bottom: 8px;
+  }
+  .quality-page .quality-card h3::after {
+    margin-top: 8px;
+  }
+  .technology-page .technology-checklist,
+  .quality-page .quality-checklist {
+    margin-block: 14px;
+  }
+  .technology-page .technology-checklist li,
+  .quality-page .quality-checklist li {
+    margin-bottom: 8px;
+  }
+  .quality-page .quality-intro {
+    margin-bottom: 18px;
+  }
+  .quality-page .quality-section .quality-process-card > span {
+    font-size: 28px;
+    margin-bottom: 8px;
+  }
+  .quality-page .quality-section :is(.quality-card,.quality-process-card) p {
+    margin-bottom: 0;
+  }
+  .quality-page .iso-showcase-grid {
+    gap: 24px;
+  }
+  .quality-page .iso-showcase :is(.iso-eyebrow,h2,.iso-description,.iso-benefits,.iso-details) {
+    margin-bottom: 16px;
+  }
+  .quality-page .iso-benefits {
+    gap: 10px 16px;
+  }
+}
+/* Two columns on common 360/390px phones. Smaller screens keep one column. */
+@media (min-width: 340px) and (max-width: 575px) {
+  main.capabilities-catalog .precision-spec-grid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+}
+/* END CHUNGYUK MOBILE CONTENT SPACING 2026-12-18 */

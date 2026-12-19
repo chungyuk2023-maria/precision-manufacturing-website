@@ -1,0 +1,128 @@
+/* CHUNG YUK | Compact sitewide Product split-link navigation. */
+.site-header .cy-product-nav { position:relative; }
+.site-header .cy-product-trigger {
+ display:flex;align-items:center;gap:2px;
+}
+.site-header .cy-product-toggle {
+ appearance:none;background:transparent;color:#1f2328;border:0;border-radius:5px;
+ cursor:pointer;display:grid;place-items:center;width:28px;height:36px;padding:0;flex-shrink:0;
+}
+.site-header .cy-product-toggle span {
+ display:block;width:7px;height:7px;border-right:1.5px solid currentColor;
+ border-bottom:1.5px solid currentColor;transform:rotate(45deg) translate(-2px,-2px);
+}
+.site-header .cy-product-toggle[aria-expanded="true"] span { transform:rotate(225deg) translate(-1px,-1px); }
+.site-header .cy-product-toggle:hover { color:#f05a1a; }
+.site-header .cy-product-toggle:focus-visible,
+.site-header .cy-product-submenu a:focus-visible {
+ outline:2px solid #f47721;outline-offset:2px;
+}
+.site-header .cy-product-submenu {
+ top:100%;left:0;right:auto;min-width:250px;padding:6px;
+}
+.site-header .cy-product-submenu[hidden] { display:none!important; }
+.site-header .cy-product-submenu a {
+ display:block;padding:12px 14px;border-radius:4px;white-space:nowrap;
+}
+.site-header .cy-product-submenu a:hover { background:#f1f4f6;color:#a94b12; }
+@media(max-width:1100px){
+ .site-header .cy-product-trigger { justify-content:space-between;min-height:40px; }
+ .site-header .cy-product-toggle { width:44px;height:44px; }
+ .site-header .cy-product-submenu { position:static;min-width:0;box-shadow:none;padding:3px 0 3px 14px; }
+ .site-header .cy-product-submenu a { white-space:normal; }
+}
+
+/* BEGIN CHUNG YUK INDUSTRY DESTINATION LINKS */
+.site-header .cy-product-submenu .cy-industry-links {
+  border-left:2px solid #e87924;
+  margin:0 6px 5px 14px;
+  padding:0 0 0 7px;
+}
+.site-header .cy-product-submenu .cy-industry-links a {
+  display:block;
+  min-width:0;
+  padding:9px 10px;
+  font-size:14px;
+  line-height:1.4;
+  font-weight:600;
+  color:#102136;
+  white-space:normal;
+  border-radius:4px;
+}
+.site-header .cy-product-submenu .cy-industry-links a:hover,
+.site-header .cy-product-submenu .cy-industry-links a[aria-current="page"] {
+  color:#a94b12;
+  background:#f1f4f6;
+}
+.site-header .nav-dropdown[open] > summary::after {
+  transform:rotate(225deg);
+}
+.site-header .nav-dropdown > summary:focus-visible,
+.site-header .cy-product-submenu a:focus-visible {
+  outline:2px solid #e87924;
+  outline-offset:2px;
+}
+@media(min-width:1101px) {
+  .site-header .cy-product-submenu {
+    box-sizing:border-box;
+    min-width:275px;
+    max-width:calc(100vw - 32px);
+    max-height:calc(100vh - 100px);
+    overflow-y:auto;
+    overscroll-behavior:contain;
+  }
+}
+@media(max-width:1100px) {
+  .site-header .cy-product-submenu .cy-industry-links {
+    margin-left:14px;
+    padding-left:7px;
+  }
+  .site-header .cy-product-submenu .cy-industry-links a {
+    min-height:40px;
+    display:flex;
+    align-items:center;
+  }
+}
+/* Two destination-page buttons only; ordinary inquiry links are unchanged. */
+.cy-product-hub .cy-showcase-v31 .cy-market-card .cy-app a.cy-detail-link {
+  display:inline-flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  box-sizing:border-box;
+  max-width:100%;
+  min-height:44px;
+  margin:5px 0 2px;
+  padding:9px 13px;
+  border:1px solid #102136;
+  border-radius:5px;
+  background:#102136;
+  color:#fff;
+  font-size:14px;
+  line-height:1.35;
+  font-weight:700;
+  white-space:normal;
+  text-decoration:none;
+  text-align:left;
+  transition:background-color .18s ease,border-color .18s ease;
+}
+.cy-product-hub .cy-showcase-v31 .cy-market-card .cy-app a.cy-detail-link span[aria-hidden="true"] {
+  color:#ff9b4a;
+  font-size:18px;
+  line-height:1;
+  flex-shrink:0;
+}
+.cy-product-hub .cy-showcase-v31 .cy-market-card .cy-app a.cy-detail-link:hover {
+  background:#233c56;
+  border-color:#e87924;
+  text-decoration:none;
+  color:white;
+}
+.cy-product-hub .cy-showcase-v31 .cy-market-card .cy-app a.cy-detail-link:focus-visible {
+  outline:2px solid #e87924;
+  outline-offset:3px;
+}
+@media(prefers-reduced-motion:reduce) {
+  .cy-product-hub .cy-showcase-v31 .cy-market-card .cy-app a.cy-detail-link {transition:none;}
+}
+/* END CHUNG YUK INDUSTRY DESTINATION LINKS */

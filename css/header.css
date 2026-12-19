@@ -18,3 +18,107 @@ main section[id],#contact{scroll-margin-top:100px}
 @media(max-width:1100px){.header-menu-toggle{display:block;background:white;color:#1f2328;border:1px solid #e5e7eb;border-radius:6px;padding:8px 12px;font:inherit;cursor:pointer}.site-header .main-nav{display:none;position:absolute;top:100%;left:0;right:0;background:white;padding:16px;align-items:stretch;flex-direction:column;border-bottom:1px solid #e5e7eb;max-height:75vh;overflow:auto}.site-header .main-nav.is-open{display:flex}.site-header .main-nav .btn-quote{text-align:center}}
 
 .site-header .nav-dropdown{position:relative;color:#1f2328;font-size:15px;font-weight:600}.site-header .nav-dropdown summary{cursor:pointer;white-space:nowrap;list-style:none}.site-header .nav-dropdown summary::-webkit-details-marker{display:none}.site-header .nav-dropdown summary::after{content:"";display:inline-block;width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);margin:0 0 3px 8px}.site-header .nav-submenu{position:absolute;top:100%;left:0;min-width:250px;background:white;border:1px solid #e5e7eb;border-radius:6px;padding:8px;box-shadow:0 8px 24px #10213620;z-index:1001}.site-header .nav-submenu a{display:block;padding:10px 12px;white-space:normal}.site-header .nav-submenu a:hover{background:#f5f6f7}.site-header .nav-dropdown summary:hover{color:#f05a1a}@media(max-width:1100px){.site-header .nav-submenu{position:static;box-shadow:none;border:0;padding:4px 0 4px 12px}.site-header .nav-dropdown summary{padding:8px 0}}
+
+/* COMPACT MOBILE NAVIGATION START */
+
+@media (max-width: 1100px) {
+
+    .site-header .main-nav {
+        gap: 0 !important;
+        padding: 10px 16px !important;
+        max-height: 70vh !important;
+        max-height: 70dvh !important;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        box-sizing: border-box;
+    }
+
+    .site-header .main-nav > a,
+    .site-header .nav-dropdown summary {
+        font-size: 14px !important;
+        min-height: 44px;
+        padding: 8px 10px !important;
+        box-sizing: border-box;
+    }
+
+    .site-header .main-nav > a {
+        display: flex;
+        align-items: center;
+    }
+
+    .site-header .nav-dropdown summary {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .site-header .nav-dropdown summary::after {
+        margin: 0 4px 3px 8px;
+    }
+
+    .site-header .nav-dropdown[open] summary::after {
+        transform: rotate(225deg);
+    }
+
+    .site-header .nav-submenu {
+        background: #f4f6f8;
+        min-width: 0 !important;
+        padding: 2px 8px !important;
+        margin: 0 0 4px 8px;
+        border-radius: 5px;
+    }
+
+    .site-header .nav-submenu a {
+        font-size: 13px !important;
+        min-height: 40px;
+        padding: 6px 10px !important;
+        display: flex;
+        align-items: center;
+        box-sizing: border-box;
+        white-space: normal;
+    }
+
+    .site-header .main-nav .btn-quote {
+        justify-content: center;
+        min-height: 44px;
+        margin-top: 6px;
+        padding: 8px 12px !important;
+        font-size: 14px !important;
+    }
+}
+
+/* COMPACT MOBILE NAVIGATION END */
+
+/* CHUNG YUK: Industry dropdown only */
+.site-header .cy-industry-dropdown .nav-submenu {
+  box-sizing:border-box;
+  min-width:0;
+}
+.site-header .cy-industry-dropdown .nav-submenu > a:first-child {
+  font-weight:700;
+  color:#a43f0c;
+  border-bottom:1px solid #e5e7eb;
+  margin-bottom:4px;
+  padding-bottom:12px;
+}
+.site-header .cy-industry-dropdown .nav-submenu > a:focus-visible {
+  outline:2px solid #f05a1a;
+  outline-offset:-2px;
+}
+@media(min-width:1101px) {
+  .site-header .cy-industry-dropdown > .nav-submenu {
+    width:min(320px,calc(100vw - 32px));
+    left:auto;
+    right:0;
+    max-height:min(70vh,580px);
+    overflow-y:auto;
+    overscroll-behavior:contain;
+  }
+}
+@media(max-width:1100px) {
+  .site-header .cy-industry-dropdown > .nav-submenu {
+    width:100%;
+    max-width:100%;
+    overflow-wrap:anywhere;
+  }
+}

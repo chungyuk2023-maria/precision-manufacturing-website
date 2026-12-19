@@ -67,3 +67,351 @@
 .corporate-footer .footer-social-name{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .corporate-footer .footer-socials a{width:32px;height:32px;box-sizing:border-box;justify-content:center;padding:0}
 @media(max-width:560px){.corporate-footer .footer-logo{margin-top:0}}
+
+
+/* REFINED FOOTER START */
+
+.corporate-footer .container.footer-refined {
+    width: 94%;
+    max-width: 1680px;
+    padding: 24px 0 16px;
+    display: grid;
+    grid-template-columns:
+        minmax(0, 1.5fr)
+        minmax(0, 1fr)
+        minmax(0, .85fr)
+        minmax(0, 320px);
+    grid-template-areas:
+        "brand contact resources inquiry"
+        "follow quick quick inquiry";
+    gap: 14px 24px;
+    align-items: start;
+}
+
+.footer-refined .footer-brand { grid-area: brand; }
+.footer-refined .footer-contact { grid-area: contact; }
+.footer-refined .footer-resources { grid-area: resources; }
+.footer-refined .footer-follow { grid-area: follow; }
+.footer-refined .footer-quick { grid-area: quick; }
+
+.corporate-footer .footer-refined .footer-inquiry {
+    grid-area: inquiry;
+    align-self: stretch;
+    display: flex;
+    flex-direction: column;
+}
+
+.corporate-footer .footer-refined h2 {
+    font-size: 16px;
+    margin: 0 0 10px;
+    line-height: 1.35;
+}
+
+.corporate-footer .footer-refined h2::after {
+    width: 26px;
+    margin-top: 6px;
+}
+
+.corporate-footer .footer-refined p,
+.corporate-footer .footer-refined li,
+.corporate-footer .footer-refined address {
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.corporate-footer .footer-refined p {
+    margin-bottom: 8px;
+}
+
+.corporate-footer .footer-refined li {
+    margin-bottom: 7px;
+}
+
+.corporate-footer .footer-refined .footer-logo {
+    width: 100%;
+    max-width: 360px;
+    margin: -12px 0 4px;
+}
+
+.corporate-footer .footer-refined .footer-logo img {
+    width: 100%;
+    height: auto;
+}
+
+.corporate-footer .footer-refined address {
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.corporate-footer .footer-refined .footer-map {
+    margin-top: 6px;
+    font-size: 12px;
+}
+
+.corporate-footer .footer-refined .footer-socials {
+    gap: 7px;
+}
+
+.corporate-footer .footer-refined .footer-socials li {
+    margin: 0;
+}
+
+.corporate-footer .footer-refined .footer-socials a {
+    width: 26px;
+    height: 26px;
+}
+
+.corporate-footer .footer-refined .footer-quick ul {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 18px;
+}
+
+.corporate-footer .footer-refined .footer-quick li {
+    margin: 0;
+}
+
+.footer-refined .footer-rfq-fields {
+    gap: 8px;
+}
+
+.footer-refined .footer-rfq-form input:not([type=hidden]):not([type=checkbox]) {
+    height: 32px;
+    padding: 6px 8px;
+    font-size: 12px;
+}
+
+.footer-refined .footer-rfq-form textarea {
+    height: 76px;
+    min-height: 76px;
+    padding: 8px;
+    font-size: 12px;
+}
+
+.footer-refined .footer-rfq-form button {
+    min-height: 34px;
+    margin-top: 8px;
+    padding: 7px 10px;
+    font-size: 13px;
+}
+
+.corporate-footer .footer-refined .footer-rfq-note {
+    font-size: 11px;
+    line-height: 1.5;
+    margin: 5px 0 0;
+}
+
+.corporate-footer .footer-refined .footer-inquiry > .footer-rfq-note {
+    margin-top: auto;
+    padding-top: 6px;
+}
+
+.corporate-footer .footer-refined .footer-follow,
+.corporate-footer .footer-refined .footer-quick {
+    align-self: end;
+}
+
+@media (max-width: 1100px) {
+    .corporate-footer .container.footer-refined {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-areas:
+            "brand contact"
+            "follow resources"
+            "quick inquiry";
+        gap: 24px;
+    }
+}
+
+@media (max-width: 560px) {
+    .corporate-footer .container.footer-refined {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-areas:
+            "brand"
+            "follow"
+            "contact"
+            "resources"
+            "quick"
+            "inquiry";
+        gap: 20px;
+    }
+
+    .corporate-footer .footer-refined .footer-logo {
+        max-width: 300px;
+        margin-top: 0;
+    }
+
+    .footer-refined .footer-rfq-fields {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+/* REFINED FOOTER END */
+
+/* FOOTER ALIGNMENT START */
+
+.corporate-footer .footer-refined .footer-brand address {
+    max-width: 390px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.corporate-footer .footer-refined .footer-follow,
+.corporate-footer .footer-refined .footer-quick {
+    align-self: start;
+}
+
+.corporate-footer .footer-refined .footer-inquiry > .footer-rfq-note {
+    margin-top: 4px;
+    padding-top: 0;
+}
+
+.corporate-footer .footer-refined .footer-inquiry {
+    align-self: start;
+}
+
+.corporate-footer .footer-refined + .footer-note {
+    display: none;
+}
+
+.corporate-footer .container.footer-refined {
+    padding-bottom: 20px;
+    row-gap: 12px;
+}
+
+@media (min-width: 1101px) {
+    .corporate-footer .footer-refined .footer-inquiry {
+        align-self: stretch;
+    }
+
+    .corporate-footer .footer-refined .footer-rfq-form {
+        flex: none;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .corporate-footer .footer-refined .footer-rfq-fields {
+        flex: none;
+        grid-template-rows: 32px 32px 76px;
+    }
+
+    .corporate-footer .footer-refined .footer-rfq-form textarea {
+        height: 76px; min-height: 76px;
+    }
+}
+
+/* FOOTER ALIGNMENT END */
+/* Final RFQ spacing */
+@media (min-width: 1101px) {
+    .corporate-footer .footer-refined .footer-rfq-fields {
+        gap: 16px;
+        grid-template-rows: 38px 38px 76px;
+    }
+
+    .corporate-footer .footer-refined .footer-rfq-form input:not([type=hidden]):not([type=checkbox]) {
+        height: 38px;
+    }
+
+    .corporate-footer .footer-refined .footer-rfq-form button {
+        margin-top: 14px;
+        min-height: 38px;
+    }
+
+    .corporate-footer .footer-refined .footer-rfq-note {
+        margin-top: 8px;
+    }
+}
+
+
+/* Final RFQ bottom alignment */
+@media (min-width: 1101px) {
+    .corporate-footer .footer-refined .footer-rfq-form {
+        flex: 1;
+        justify-content: space-between;
+    }
+
+    .corporate-footer .footer-refined .footer-rfq-form textarea {
+        height: 76px;
+        min-height: 76px;
+    }
+}
+
+/* STANDARDIZED CTA START */
+
+main .company-contact,
+main .factory-contact,
+main .technology-contact,
+main .capabilities-contact,
+main .quality-contact,
+main .catalog-cta {
+    background: #132133 !important;
+    color: #ffffff !important;
+    text-align: center;
+    padding: 64px 24px !important;
+}
+
+main :is(
+    .company-contact,
+    .factory-contact,
+    .technology-contact,
+    .capabilities-contact,
+    .quality-contact,
+    .catalog-cta
+) :is(h2, h3) {
+    color: #ffffff !important;
+}
+
+main :is(
+    .company-contact,
+    .factory-contact,
+    .technology-contact,
+    .capabilities-contact,
+    .quality-contact,
+    .catalog-cta
+) p {
+    color: #d7dfe8 !important;
+}
+
+main :is(
+    .company-contact,
+    .factory-contact,
+    .technology-contact,
+    .capabilities-contact,
+    .quality-contact,
+    .catalog-cta
+) :is(
+    .company-label,
+    .factory-label,
+    .technology-label,
+    .quality-label,
+    .section-label
+) {
+    color: #ef8027 !important;
+}
+
+@media (max-width: 767px) {
+    main :is(
+        .company-contact,
+        .factory-contact,
+        .technology-contact,
+        .capabilities-contact,
+        .quality-contact,
+        .catalog-cta
+    ) {
+        padding: 40px 20px !important;
+    }
+
+    main :is(
+        .company-contact,
+        .factory-contact,
+        .technology-contact,
+        .capabilities-contact,
+        .quality-contact,
+        .catalog-cta
+    ) h2 {
+        font-size: 26px !important;
+        line-height: 1.25 !important;
+    }
+}
+
+/* STANDARDIZED CTA END */

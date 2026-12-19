@@ -515,3 +515,39 @@
         transform: none;
     }
 }
+/* Technology Hero - Homepage Alignment Standard */
+
+@media (min-width: 992px) {
+
+    .technology-hero {
+        background-image:
+            linear-gradient(
+                90deg,
+                rgba(15, 30, 48, 0.12) 0%,
+                rgba(15, 30, 48, 0.40) 45%,
+                rgba(15, 30, 48, 0.80) 63%,
+                rgba(15, 30, 48, 0.95) 100%
+            ),
+            url("../images/hero-technology-machining.webp");
+    }
+
+    .technology-hero > .container {
+        width: 100%;
+        max-width: none;
+        margin: 0 auto;
+        padding-left: 63%;
+        padding-right: 4%;
+        box-sizing: border-box;
+        text-align: left;
+    }
+
+    .technology-hero h1 {
+    max-width: none;
+    font-size: clamp(36px, 3.2vw, 52px);
+    line-height: 1.15;
+}
+
+    .technology-hero-description {
+        max-width: none;
+    }
+}

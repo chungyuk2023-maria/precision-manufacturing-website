@@ -1,0 +1,42 @@
+/* Approved EV Hero C and single-row Stats B. Only this EV page loads this stylesheet. */
+html body main [data-cy-banner="ev"][data-cy-ev-hero="c-20261219"] {
+  background-color:#122034!important;
+  background-image:linear-gradient(90deg,rgba(13,29,48,.10) 0%,rgba(13,29,48,.15) 30.9%,rgba(13,29,48,.43) 47.1%,rgba(13,29,48,.79) 62.5%,rgba(13,29,48,.87) 80.9%,rgba(13,29,48,.91) 100%),url('../images/industries/ev-samples/ev-hero-company-samples.webp')!important;
+  background-position:center,center 54%!important;
+  background-size:cover,cover!important;
+  background-repeat:no-repeat,no-repeat!important;
+}
+/* Reuse shared desktop hero height, text positioning, typography and responsive layout. */
+@media(min-width:1100px) {
+  /* Fit the longer first label; all four cells retain the shared Product strip sizing. */
+  html body main .cy-page-stats[data-cy-stats="ev"][data-cy-ev-stats="b-20261219"] .hero-stat:first-child strong {
+    font-size:clamp(18px,1.45vw,24px)!important;
+  }
+}
+@media(max-width:991px) {
+  html body main [data-cy-banner="ev"][data-cy-ev-hero="c-20261219"]{
+    background-position:center,center 54%!important;
+  }
+}
+html body main [data-cy-ev-context="20261219"] {
+  box-sizing:border-box;
+  width:min(1160px,92%);
+  margin:0 auto;
+  padding:14px 0 0;
+  color:#526477;
+  font:400 13px/1.55 Arial,sans-serif;
+}
+html body main [data-cy-ev-context="20261219"] nav {
+  margin:0 0 6px;
+  font:inherit;
+}
+html body main [data-cy-ev-context="20261219"] nav a {
+  color:#526477;
+  text-decoration:underline;
+  text-underline-offset:2px;
+}
+html body main [data-cy-ev-context="20261219"] p {
+  margin:0;
+  color:#526477;
+  font:inherit;
+}

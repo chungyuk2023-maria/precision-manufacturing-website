@@ -4,9 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Chung Yuk Precision Vietnam specializes in Swiss-Type CNC turning and precision parts manufacturing. Contact us for a quotation.">
+    <meta name="description" content="Explore our Vietnam production facility, Swiss-type CNC turning equipment, bar-fed machining and manufacturing workflow for custom precision components.">
 
-    <title>Chung Yuk Precision | CNC Turning & Precision Parts</title>
+    <title>Factory &amp; Production | CHUNG YUK PRECISION VIETNAM</title>
 
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/industries.css">
@@ -26,6 +26,9 @@
 <link rel="stylesheet" href="css/about.css">
 <link rel="stylesheet" href="css/factory.css">
 <link rel="stylesheet" href="css/hero-stats.css">
+<link rel="stylesheet" href="css/product-navigation.css">
+<script src="js/product-navigation.js" defer></script>
+<link rel="stylesheet" href="css/sitewide-section-standard.css">
 </head>
 
 <body>
@@ -37,7 +40,7 @@
       <img src="images/chungyuk-logo-360x120.png" alt="Chungyuk Precision Vietnam" width="180" height="60" class="brand-logo" />
     </a>
     <button class="header-menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
-    <nav id="primary-nav" class="main-nav" aria-label="Main Navigation"><a href="index.html">Home</a><details class="nav-dropdown"><summary>About Us</summary><div class="nav-submenu"><a href="about.html">Company Overview</a><a href="capabilities/index.html">Capabilities</a><a href="index.html#facility">Factory</a><a href="index.html#technology">Technology</a><a href="manufacturing-videos.html">Manufacturing Videos</a><a href="quality.html">Quality Assurance</a></div></details><details class="nav-dropdown"><summary>Product</summary><div class="nav-submenu"><a href="products/index.html">All Products</a><a href="materials/index.html">Materials</a></div></details><details class="nav-dropdown"><summary>Industry</summary><div class="nav-submenu"><a href="industries/index.html">All Industries</a><a href="industries/electric-motors-ev.html">Electric Motors & EV Motor Shafts</a><a href="industries/index.html#automotive">Automotive Components</a><a href="industries/index.html#sensors-instrumentation">Sensors & Instrumentation</a><a href="industries/index.html#robotics-automation">Robotics & Factory Automation</a><a href="industries/index.html#pumps-valves">Pumps, Valves & Fluid Control</a><a href="industries/index.html#power-tools-appliances">Power Tools & Small Appliances</a><a href="industries/index.html#electronics-connectors">Electronics & Connectors</a><a href="industries/index.html#hydraulics-pneumatics">Hydraulics & Pneumatics</a></div></details><a href="index.html#contact">Contact Us</a><a href="#footer-rfq" class="btn-quote">Request a Quote</a></nav>
+    <nav id="primary-nav" class="main-nav" aria-label="Main Navigation"><a href="index.html">Home</a><details class="nav-dropdown"><summary>About Us</summary><div class="nav-submenu"><a href="about.html">Company Overview</a><a href="capabilities/index.html">Capabilities</a><a href="factory.html">Factory</a><a href="technology.html">Technology</a><a href="quality.html">Quality Assurance</a></div></details><div class="nav-dropdown cy-product-nav"><div class="cy-product-trigger"><a href="products/index.html">Product</a><button type="button" class="cy-product-toggle" aria-expanded="false" aria-controls="cy-product-submenu" aria-label="Open Product sections"><span aria-hidden="true"></span></button></div><div class="nav-submenu cy-product-submenu" id="cy-product-submenu" hidden><a href="products/index.html#materials">Materials &amp; Grades</a><a href="products/index.html#cy-showcase-title">Component Showcase</a><a href="products/index.html#other-precision-applications">Industries &amp; Applications</a><div class="cy-industry-links" role="group" aria-label="Industry detail pages"><a href="industries/electric-motors-ev.html">Electric Motors &amp; EV</a><a href="capabilities/index.html">Manufacturing Capabilities</a></div></div></div><a href="index.html#contact">Contact Us</a><a href="#footer-rfq" class="btn-quote">Request a Quote</a></nav>
   </div>
 </header>
 <script>const headerToggle=document.querySelector('.header-menu-toggle');const primaryNav=document.getElementById('primary-nav');headerToggle.addEventListener('click',()=>{const open=primaryNav.classList.toggle('is-open');headerToggle.setAttribute('aria-expanded',String(open))});primaryNav.addEventListener('click',e=>{if(e.target.closest('a')){primaryNav.classList.remove('is-open');headerToggle.setAttribute('aria-expanded','false')}});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&primaryNav.classList.contains('is-open')){primaryNav.classList.remove('is-open');headerToggle.setAttribute('aria-expanded','false');headerToggle.focus()}});</script>
@@ -48,7 +51,7 @@
 <main class="factory-page">
 
     <!-- Factory Hero -->
-    <section class="factory-hero">
+    <section class="factory-hero" data-cy-banner="factory">
         <div class="container">
 
             <p class="factory-label">
@@ -72,53 +75,11 @@
 
         </div>
     </section>
+<section class="cy-page-stats" data-cy-stats="factory" aria-label="Factory highlights"><div class="hero-stats-grid"><div class="hero-stat"><svg class="hero-stat-icon" aria-hidden="true" focusable="false" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 42V19l13-9v9l14-9v9l13-9v32zM9 32h30M10 25h7v7h-7zm12 0h7v7h-7zm12 0h5v7h-5z"/></svg><div class="hero-stat-text"><strong>1,500 m²</strong><span>Manufacturing Facility</span></div></div><div class="hero-stat"><svg class="hero-stat-icon" aria-hidden="true" focusable="false" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 39h40M8 39V7h32v32M13 12h10v18H13zm14 0h8v18h-8zM13 34h22M18 16v10m12-8h2"/></svg><div class="hero-stat-text"><strong>Production</strong><span>CNC Machining Area</span></div></div><div class="hero-stat"><svg class="hero-stat-icon" aria-hidden="true" focusable="false" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 6v31m0-23h34m-25 0v12H7m25-12v12h9V6M14 14v5m5-5v4m5-4v5m5-5v4M7 37h34M35 34v6"/></svg><div class="hero-stat-text"><strong>Inspection</strong><span>Quality Control Facility</span></div></div><div class="hero-stat"><svg class="hero-stat-icon" aria-hidden="true" focusable="false" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15 24 5l19 10v24L24 44 5 39zM5 15l19 9 19-9M24 24v20M14 10l19 10v9"/></svg><div class="hero-stat-text"><strong>Logistics</strong><span>Packaging &amp; Storage</span></div></div></div></section>
+
 
     <!-- Factory Statistics -->
-<section class="factory-statistics hero-stats">
-    <div class="container factory-stats-grid hero-stats-grid">
 
-        <div class="hero-stat">
-            <svg class="hero-stat-icon" aria-hidden="true">
-                <use href="images/icons/hero-icons.svg#cnc-machine"></use>
-            </svg>
-            <div class="hero-stat-text">
-                <strong>30</strong>
-                <span>Swiss-Type CNC Lathes</span>
-            </div>
-        </div>
-
-        <div class="hero-stat">
-            <svg class="hero-stat-icon" aria-hidden="true">
-                <use href="images/icons/hero-icons.svg#secondary-machining"></use>
-            </svg>
-            <div class="hero-stat-text">
-                <strong>12</strong>
-                <span>Secondary-Operation Machines</span>
-            </div>
-        </div>
-
-        <div class="hero-stat">
-            <svg class="hero-stat-icon" aria-hidden="true">
-                <use href="images/icons/hero-icons.svg#facility-area"></use>
-            </svg>
-            <div class="hero-stat-text">
-                <strong>1,500 m²</strong>
-                <span>Manufacturing Facility</span>
-            </div>
-        </div>
-
-        <div class="hero-stat">
-            <svg class="hero-stat-icon" aria-hidden="true">
-                <use href="images/icons/hero-icons.svg#quality-shield"></use>
-            </svg>
-            <div class="hero-stat-text">
-                <strong>ISO 9001:2015</strong>
-                <span>Quality Management System</span>
-            </div>
-        </div>
-
-    </div>
-</section>
 
     <!-- Facility Overview -->
     <section class="factory-section" id="facility">
@@ -240,7 +201,7 @@
                     and customer-specific material requirements.
                 </p>
 
-                <a href="materials/index.html"
+                <a href="products/index.html#materials"
                    class="factory-button">
                     EXPLORE MATERIALS
                 </a>
@@ -362,7 +323,7 @@
                     Factory No. 5 (Production Area Type 1),
                     Lot TR-C-07, Tien Phong 7 Street,
                     BW Supply Chain City Industrial Park,
-                    Binh Duong Ward, Ho Chi Minh City, Vietnam.
+                    Ho Chi Minh City, Vietnam.
                 </p>
 
                 <a href="https://maps.app.goo.gl/AUi4yXmoG5mumADL7"
@@ -381,40 +342,40 @@
     </section>
 
     <!-- Contact and Quotation -->
-    <section class="factory-contact" id="contact">
-        <div class="container">
-
-            <p class="factory-label">LET'S WORK TOGETHER</p>
-
-            <h2>Let's Build Your Next Project Together.</h2>
-
-            <p>
-                Share your technical drawings, material
-                specifications, required quantities and
-                quality requirements with our team.
-            </p>
-
-            <a href="#footer-rfq" class="factory-button">
-                REQUEST A QUOTE
-            </a>
-
-            <a href="mailto:chungyuk2023@gmail.com"
-               class="factory-button factory-button-outline">
-                CONTACT OUR TEAM
-            </a>
-
-        </div>
-    </section>
+    <section data-cy-project id="contact" aria-labelledby="cy-cta-title"><div class="cy-cta-inner">
+<p class="cy-kicker">LET'S WORK TOGETHER</p>
+<h2 id="cy-cta-title">Let's Discuss Your Next Project.</h2>
+<p class="cy-note">Looking for a reliable precision manufacturing partner in Vietnam? Share your engineering drawings and machining requirements with our team.</p>
+<ul><li>Custom Manufacturing</li><li>Precision Engineering</li><li>Global Export Support</li></ul>
+<div class="cy-actions"><a href="#footer-rfq">REQUEST A QUOTE</a><a href="mailto:chungyuk2023@gmail.com">CONTACT OUR TEAM</a></div>
+</div></section>
 
 </main>
 
     <!-- Footer -->
     <footer class="corporate-footer">
-<div class="container footer-grid">
-<div><a class="footer-logo" href="index.html" aria-label="Chung Yuk Precision Vietnam Home"><img src="images/chungyuk-footer-reversed.webp" alt="CHUNG YUK PRECISION VIETNAM" width="360" height="120" loading="lazy"></a><p>Precision Manufacturing. Trusted Worldwide.</p><h2>Manufacturing location</h2><address>Factory No. 5 (Production Area Type 1), Lot TR-C-07, Tien Phong 7 Street, BW Supply Chain City Industrial Park, Binh Duong Ward, Ho Chi Minh City, Vietnam.</address><a class="footer-map" href="https://maps.app.goo.gl/AUi4yXmoG5mumADL7">View on Google Maps →</a><h2 class="footer-social-heading">Follow us</h2><ul class="footer-socials"><li><a href="https://www.linkedin.com/in/chungyuk-precision-644244454/" aria-label="LinkedIn" title="LinkedIn"><span aria-hidden="true">in</span><span class="footer-social-name">LinkedIn</span></a></li><li><a href="https://www.youtube.com/@ChungYukPrecisionVietnam" aria-label="YouTube" title="YouTube"><span aria-hidden="true">▶</span><span class="footer-social-name">YouTube</span></a></li><li><a href="https://www.facebook.com/chungyukvietnam/" aria-label="Facebook" title="Facebook"><span aria-hidden="true">f</span><span class="footer-social-name">Facebook</span></a></li><li><a href="https://x.com/chungyukvietnam" aria-label="X (Twitter)" title="X (Twitter)"><span aria-hidden="true">X</span><span class="footer-social-name">X (Twitter)</span></a></li><li><a href="https://www.tiktok.com/@chung.yuk.vn" aria-label="TikTok" title="TikTok"><span aria-hidden="true">♪</span><span class="footer-social-name">TikTok</span></a></li><li><a href="https://www.instagram.com/chungyukvietnam/" aria-label="Instagram" title="Instagram"><span aria-hidden="true">◎</span><span class="footer-social-name">Instagram</span></a></li></ul></div>
-<div><h2>Quick Links</h2><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="products/index.html">Product</a></li><li><a href="industries/index.html">Industry</a></li><li><a href="index.html#contact">Contact Us</a></li></ul></div>
-<div><h2>Resources</h2><ul><li><a href="index.html#technology">Manufacturing Technology</a></li><li><a href="quality.html">Quality Assurance</a></li><li><a href="quality.html">ISO 9001:2015 Certification</a></li></ul><h2 class="footer-social-heading">Contact details</h2><ul class="footer-contacts"><li>Email: <a href="mailto:chungyuk2023@gmail.com">chungyuk2023@gmail.com</a></li><li>Phone: <a href="tel:+84899752880">+84899752880</a></li><li>Zalo: <a href="https://zalo.me/84899752880">+84899752880</a></li><li>WhatsApp: <a href="https://wa.me/84899752880">+84899752880</a></li><li>Mon–Sat, 08:00–17:30 (ICT, UTC+7)</li></ul><!-- [PLACEHOLDER: Approved company profile download] --></div>
-<div><h2>Request a Quote</h2>
+<div class="container footer-grid footer-refined">
+<div class="footer-brand">
+<a class="footer-logo" href="index.html" aria-label="Chung Yuk Precision Vietnam Home"><img src="images/chungyuk-footer-reversed.webp" alt="CHUNG YUK PRECISION VIETNAM" width="360" height="120" loading="lazy"></a><p>Precision Manufacturing. Trusted Worldwide.</p><h2>Manufacturing location</h2><address>Factory No. 5 (Production Area Type 1), Lot TR-C-07, Tien Phong 7 Street, BW Supply Chain City Industrial Park, Ho Chi Minh City, Vietnam.</address><a class="footer-map" href="https://maps.app.goo.gl/AUi4yXmoG5mumADL7">View on Google Maps →</a>
+</div>
+<div class="footer-contact">
+<h2>Contact details</h2>
+<ul class="footer-contacts"><li>Email: <a href="mailto:chungyuk2023@gmail.com">chungyuk2023@gmail.com</a></li><li>Phone: <a href="tel:+84899752880">+84899752880</a></li><li>Zalo: <a href="https://zalo.me/84899752880">+84899752880</a></li><li>WhatsApp: <a href="https://wa.me/84899752880">+84899752880</a></li><li>Mon–Sat, 08:00–17:30 (ICT, UTC+7)</li></ul><!-- [PLACEHOLDER: Approved company profile download] -->
+</div>
+<div class="footer-resources">
+<h2>Resources</h2>
+<ul><li><a href="technology.html">Manufacturing Technology</a></li><li><a href="quality.html">Quality Assurance</a></li><li><a href="quality.html">ISO 9001:2015 Certification</a></li></ul>
+</div>
+<div class="footer-follow">
+<h2>Follow us</h2>
+<ul class="footer-socials"><li><a href="https://www.linkedin.com/in/chungyuk-precision-644244454/" aria-label="LinkedIn" title="LinkedIn"><span aria-hidden="true">in</span><span class="footer-social-name">LinkedIn</span></a></li><li><a href="https://www.youtube.com/@ChungYukPrecisionVietnam" aria-label="YouTube" title="YouTube"><span aria-hidden="true">▶</span><span class="footer-social-name">YouTube</span></a></li><li><a href="https://www.facebook.com/chungyukvietnam/" aria-label="Facebook" title="Facebook"><span aria-hidden="true">f</span><span class="footer-social-name">Facebook</span></a></li><li><a href="https://x.com/chungyukvietnam" aria-label="X (Twitter)" title="X (Twitter)"><span aria-hidden="true">X</span><span class="footer-social-name">X (Twitter)</span></a></li><li><a href="https://www.tiktok.com/@chung.yuk.vn" aria-label="TikTok" title="TikTok"><span aria-hidden="true">♪</span><span class="footer-social-name">TikTok</span></a></li><li><a href="https://www.instagram.com/chungyukvietnam/" aria-label="Instagram" title="Instagram"><span aria-hidden="true">◎</span><span class="footer-social-name">Instagram</span></a></li></ul>
+</div>
+<div class="footer-quick">
+<h2>Quick Links</h2>
+<ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="products/index.html">Product</a></li><li><a href="products/index.html#other-precision-applications">Industry</a></li><li><a href="index.html#contact">Contact Us</a></li></ul>
+</div>
+<div class="footer-inquiry">
+<h2>Request a Quote</h2>
 <form id="footer-rfq" class="footer-rfq-form" action="https://api.web3forms.com/submit" method="POST">
 <input type="hidden" name="access_key" value="b5eb39d4-7e79-4ae2-9c43-1261898be029">
 <input type="hidden" name="subject" value="New website RFQ - Chung Yuk Precision Vietnam">

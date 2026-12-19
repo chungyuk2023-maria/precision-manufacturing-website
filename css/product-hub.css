@@ -1,0 +1,50 @@
+/* CHUNG YUK | Unified product hub. Scoped to the Products main page. */
+.cy-product-hub { --cy-navy:#102136; --cy-orange:#f47721; --cy-muted:#536376; --cy-border:#dce2e8; }
+.cy-product-hub .cy-hub-jump { border-bottom:1px solid var(--cy-border); background:#fff; }
+.cy-product-hub .cy-hub-jump .container { display:flex; align-items:center; gap:8px 24px; flex-wrap:wrap; padding:14px 0; }
+.cy-product-hub .cy-hub-jump a { color:var(--cy-navy); font-size:15px; font-weight:700; text-decoration:none; padding:10px 4px; }
+.cy-product-hub .cy-hub-jump a:hover { color:#a94b12; text-decoration:underline; }
+.cy-product-hub .cy-hub-jump a:focus-visible { outline:2px solid var(--cy-orange); outline-offset:3px; }
+.cy-product-hub [id] { scroll-margin-top:145px; }
+.cy-product-hub .cy-showcase-v31 .cy-industries.cy-market-section {
+  border-top:1px solid var(--cy-border); border-bottom:0;
+  margin-top:44px; margin-bottom:0; padding-top:36px; padding-bottom:0;
+}
+.cy-product-hub .cy-showcase-v31 .cy-section-intro h2,
+.cy-product-hub .cy-hub-materials h2,
+.cy-product-hub .cy-hub-review h2 { margin-top:0; color:var(--cy-navy); }
+.cy-product-hub .cy-hub-materials { background:#f4f6f8; }
+.cy-product-hub .cy-hub-materials .cy-material-intro { margin:8px 0 24px; max-width:780px; color:var(--cy-muted); }
+.cy-product-hub .cy-material-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px; }
+.cy-product-hub .cy-material-card { min-width:0; border:1px solid var(--cy-border); border-radius:9px; background:#fff; overflow:hidden; display:flex; flex-direction:column; }
+.cy-product-hub .cy-material-card img {
+  display:block; width:100%; height:auto; aspect-ratio:16 / 10; object-fit:cover;
+  object-position:center; margin:0; padding:0; border-bottom:1px solid var(--cy-border);
+  background:#fff; flex-shrink:0;
+}
+.cy-product-hub .cy-material-card .cy-material-copy { padding:18px; flex:1; }
+.cy-product-hub .cy-material-card h3 { font-size:18px; color:var(--cy-navy); margin:0; line-height:1.4; }
+.cy-product-hub .cy-material-card p { color:var(--cy-muted); font-size:14px; line-height:1.65; margin:8px 0 0; }
+.cy-product-hub .cy-material-card .catalog-tags { margin:8px 0; }
+.cy-product-hub .cy-material-card .catalog-tags span { border-radius:5px; color:var(--cy-navy); background:#f4f6f8; font-weight:600; font-size:12px; padding:5px 8px; }
+.cy-product-hub .cy-material-card .cy-material-ref { display:block; font-size:11px; color:var(--cy-muted); margin:0 0 6px; }
+.cy-product-hub .cy-material-card .cy-material-copy a { display:inline-block; margin:12px 0 0; font-size:14px; color:#97430e; text-decoration:none; }
+.cy-product-hub .cy-material-note { color:var(--cy-muted); font-size:13px; margin:16px 0 0; line-height:1.65; }
+.cy-product-hub .cy-hub-review .cy-review-grid { display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); gap:30px; align-items:stretch; }
+.cy-product-hub .cy-hub-review p { color:var(--cy-muted); line-height:1.7; margin:12px 0; }
+.cy-product-hub .cy-hub-review .catalog-checks { margin:20px 0; }
+.cy-product-hub .cy-hub-review .cy-review-rfq { background:var(--cy-navy); border-radius:10px; padding:26px; display:flex; flex-direction:column; align-items:flex-start; justify-content:center; }
+.cy-product-hub .cy-review-rfq h3 { color:#fff; font-size:23px; margin:0; }
+.cy-product-hub .cy-review-rfq p { color:#dce5ee; }
+.cy-product-hub .cy-review-rfq a { background:var(--cy-orange); color:#102136 !important; padding:12px 18px; border-radius:5px; text-decoration:none; font-weight:700; margin-top:6px !important; }
+@media(max-width:900px) {
+ .cy-product-hub .cy-material-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .cy-product-hub .cy-hub-review .cy-review-grid { grid-template-columns:1fr; }
+}
+@media(max-width:600px) {
+ .cy-product-hub .cy-hub-jump .container { gap:4px 14px; }
+ .cy-product-hub .cy-hub-jump a { font-size:13px; }
+ .cy-product-hub .cy-material-grid { grid-template-columns:1fr; gap:14px; }
+ .cy-product-hub .cy-showcase-v31 .cy-industries.cy-market-section { margin-top:32px; padding-top:24px; }
+ .cy-product-hub .cy-review-rfq { padding:20px; }
+}
