@@ -606,7 +606,6 @@
 #customer-cooperation .cy-customer-process .company-strength { padding: 20px; }
 #customer-cooperation .cy-process-thumbnail { height: 80px; overflow: hidden; border-radius: 5px; margin: 10px 0 14px; background: #f4f6f9; }
 #customer-cooperation .cy-process-thumbnail img { display: block; width: 100%; height: 100%; object-fit: cover; }
-#customer-cooperation .cy-process-review img { transform: scale(2.5); transform-origin: left center; }
 #customer-cooperation .cy-customer-process h3 { margin-bottom: 0; }
 @media (max-width: 767px) {
     #customer-cooperation .cy-customer-process { grid-template-columns: 1fr; }
