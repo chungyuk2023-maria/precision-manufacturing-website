@@ -610,3 +610,184 @@
 @media (max-width: 767px) {
     #customer-cooperation .cy-customer-process { grid-template-columns: 1fr; }
 }
+
+
+/* BEGIN CHUNGYUK ABOUT PHILOSOPHY */
+.company-about-page :is(#about-quality, #company-values) svg {
+    fill: none; stroke: var(--company-orange); stroke-width: 1.8;
+    stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0;
+}
+main.company-about-page > section#about-quality {
+    padding: 28px 0; background: var(--company-light);
+    border-block: 1px solid var(--company-border);
+}
+main.company-about-page > section#about-quality > .container {
+    display: flex; align-items: center; justify-content: space-between; gap: 28px;
+}
+main.company-about-page #about-quality .company-copy { flex: 1; min-width: 0; }
+main.company-about-page #about-quality .company-copy h2 { margin: 0 0 10px; }
+main.company-about-page #about-quality .company-copy p {
+    margin: 0; line-height: 1.65; color: var(--company-text);
+}
+main.company-about-page #about-quality .quality-chips {
+    display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 14px 0 0;
+}
+main.company-about-page #about-quality .quality-chips li {
+    display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px;
+    background: white; border: 1px solid var(--company-border); border-radius: 30px;
+    color: var(--company-navy); font-size: 12px; font-weight: 500; line-height: 1.4;
+}
+main.company-about-page #about-quality .quality-chips svg { width: 15px; height: 15px; }
+main.company-about-page > section#about-quality .company-button { flex-shrink: 0; margin: 0; }
+main.company-about-page > section#company-values { background: white; padding: 42px 0; }
+main.company-about-page #company-values .company-heading { text-align: left; margin: 0 0 22px; }
+main.company-about-page #company-values .company-values-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; gap: 20px;
+}
+main.company-about-page #company-values .company-value { padding: 26px; border-radius: 8px; box-shadow: none; }
+main.company-about-page #company-values .philosophy-icon { display: block; width: 40px; height: 40px; margin-bottom: 14px; }
+main.company-about-page #company-values .company-value h3 { font-size: 21px; margin: 0 0 10px; }
+main.company-about-page #company-values .company-value h3::after { display: none; }
+main.company-about-page #company-values .company-value p { font-size: 15px; line-height: 1.75; margin: 0; }
+main.company-about-page #company-values .mission-card {
+    background: var(--company-navy); border: 1px solid var(--company-navy);
+}
+main.company-about-page #company-values .mission-card h3 { color: white; }
+main.company-about-page #company-values .mission-card p { color: #d1dae5; }
+main.company-about-page #company-values .vision-card {
+    background: white; border: 1px solid var(--company-border); border-top: 3px solid var(--company-orange);
+}
+main.company-about-page #company-values .vision-card h3 { color: var(--company-navy); }
+main.company-about-page #company-values .vision-card p { color: var(--company-text); }
+main.company-about-page #company-values .core-values-block { margin-top: 26px; }
+main.company-about-page #company-values .core-values-heading {
+    display: flex; align-items: center; gap: 14px; margin: 0 0 14px;
+    color: var(--company-navy); font-size: 13px; font-weight: 700; letter-spacing: 1.2px;
+}
+main.company-about-page #company-values .core-values-heading::after {
+    content: ""; flex: 1; height: 1px; background: var(--company-border);
+}
+main.company-about-page #company-values .core-values-grid {
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px;
+    list-style: none; margin: 0; padding: 0;
+}
+main.company-about-page #company-values .core-value-tile {
+    display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 14px 16px;
+    background: var(--company-light); border-radius: 8px; color: var(--company-navy);
+    font-size: 14px; font-weight: 500; line-height: 1.45;
+}
+main.company-about-page #company-values .core-value-tile svg { width: 21px; height: 21px; }
+@media (min-width: 768px) and (max-width: 1023px) {
+    main.company-about-page #company-values .core-values-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 767px) {
+    main.company-about-page > section#about-quality { padding: 24px 0; }
+    main.company-about-page > section#about-quality > .container {
+        flex-direction: column; align-items: flex-start; gap: 16px;
+    }
+    main.company-about-page > section#about-quality .company-button { white-space: normal; }
+    main.company-about-page > section#company-values { padding: 28px 0; }
+    main.company-about-page #company-values .company-values-grid,
+    main.company-about-page #company-values .core-values-grid { grid-template-columns: 1fr; gap: 12px; }
+    main.company-about-page #company-values .company-value { padding: 20px; }
+    main.company-about-page #company-values .core-values-block { margin-top: 22px; }
+}
+/* END CHUNGYUK ABOUT PHILOSOPHY */
+
+
+/* BEGIN QUALITY TECHNICAL HIGHLIGHTS */
+
+main.company-about-page > section#about-quality > .container {
+    display: block;
+}
+
+main.company-about-page #about-quality .quality-band-top {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 28px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--company-border);
+}
+
+main.company-about-page #about-quality .quality-band-top h2 {
+    margin-bottom: 12px;
+}
+
+main.company-about-page #about-quality .quality-band-top .company-copy p {
+    max-width: 900px;
+    margin: 0 0 5px;
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: left;
+    color: var(--company-text);
+}
+
+main.company-about-page #about-quality .quality-technical-highlights {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin: 18px 0 0;
+    padding: 12px 0;
+    list-style: none;
+    background: white;
+    border: 1px solid var(--company-border);
+    border-radius: 8px;
+}
+
+main.company-about-page #about-quality .quality-technical-highlights li {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 14px 22px;
+    min-width: 0;
+}
+
+main.company-about-page #about-quality .quality-technical-highlights li + li {
+    border-left: 1px solid var(--company-border);
+}
+
+main.company-about-page #about-quality .quality-technical-highlights svg {
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+    fill: none;
+    stroke: var(--company-orange);
+    stroke-width: 1.7;
+}
+
+main.company-about-page #about-quality .quality-technical-highlights strong {
+    display: block;
+    color: var(--company-navy);
+    font-size: 18px;
+    line-height: 1.35;
+    font-weight: 700;
+}
+
+main.company-about-page #about-quality .quality-technical-highlights span {
+    display: block;
+    color: var(--company-text);
+    font-size: 14px;
+    line-height: 1.5;
+    margin-top: 4px;
+}
+
+@media (max-width: 991px) {
+    main.company-about-page #about-quality .quality-band-top {
+        grid-template-columns: 1fr;
+        justify-items: start;
+        gap: 16px;
+    }
+}
+
+@media (max-width: 767px) {
+    main.company-about-page #about-quality .quality-technical-highlights {
+        grid-template-columns: 1fr;
+    }
+
+    main.company-about-page #about-quality .quality-technical-highlights li + li {
+        border-left: 0;
+        border-top: 1px solid var(--company-border);
+    }
+}
+
+/* END QUALITY TECHNICAL HIGHLIGHTS */
