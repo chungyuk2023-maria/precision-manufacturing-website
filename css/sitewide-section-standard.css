@@ -678,9 +678,7 @@ html body main .cy-global-markets[data-cy-map-style="pacific-engineering"] figca
   .company-about-page :is(.company-card-body,.company-strength,.company-value) {
     padding: 16px;
   }
-  .company-about-page .company-card-body::before {
-    margin-bottom: 10px;
-  }
+  
   .company-about-page :is(.company-card,.company-strength,.company-value) h3 {
     margin-bottom: 8px;
   }
@@ -708,18 +706,10 @@ html body main .cy-global-markets[data-cy-map-style="pacific-engineering"] figca
   .company-about-page .company-checklist li {
     margin-bottom: 8px;
   }
-  .company-about-page .company-world-map {
-    margin-bottom: 18px;
-  }
-  .company-about-page .company-global-grid {
-    margin-top: 16px;
-  }
-  .company-about-page .company-global-grid article {
-    padding: 14px 10px;
-  }
-  .company-about-page .company-global-description {
-    margin-top: 16px;
-  }
+  
+  
+  
+  
   .company-about-page .company-value h3::after {
     margin-top: 8px;
   }

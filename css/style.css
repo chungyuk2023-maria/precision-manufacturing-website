@@ -233,12 +233,7 @@ header {
     }
 }/* 10. About Us Section */
 
-.about-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 50px;
-    align-items: center;
-}
+
 
 .section-label {
     color: #E87527;
@@ -248,93 +243,37 @@ header {
     margin-bottom: 15px;
 }
 
-.about-content h2 {
-    font-size: 36px;
-    line-height: 1.25;
-    margin-bottom: 20px;
-}
 
-.about-content p {
-    line-height: 1.8;
-    margin-bottom: 25px;
-}
 
-.about-image img {
-    width: 100%;
-    height: auto;
-    display: block;
-    border-radius: 6px;
-}
 
-.about-button {
-    display: inline-block;
-    background-color: #101D30;
-    color: #ffffff;
-    padding: 14px 22px;
-    text-decoration: none;
-    font-size: 12px;
-    font-weight: bold;
-    border-radius: 3px;
-    transition: background-color 0.3s;
-}
 
-.about-button:hover {
-    background-color: #E87527;
-}
+
+
+
+
+
 
 /* Company Statistics */
 
-.company-stats {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
-    margin-top: 50px;
-    padding-top: 35px;
-    border-top: 1px solid #D4DCE7;
-    text-align: center;
-}
 
-.stat-item h3 {
-    font-size: 38px;
-    color: #E87527;
-    margin-bottom: 8px;
-}
 
-.stat-item p {
-    font-size: 15px;
-    font-weight: 600;
-    color: #101D30;
-}
+
+
+
 
 /* Mobile About Us Layout */
 
 @media (max-width: 768px) {
 
-    .about-grid {
-        grid-template-columns: 1fr;
-        gap: 30px;
-    }
+    
 
-    .about-content h2 {
-        font-size: 28px;
-    }
+    
 
-    .company-stats {
-        gap: 15px;
-    }
+    
 
-    .stat-item h3 {
-        font-size: 26px;
-    }
+    
 
-    .stat-item p {
-        font-size: 12px;
-    }
-}.about-content .section-label {
-    color: #E87527;
-    font-weight: 700;
-    font-size: 13px;
-    letter-spacing: 2px;
+    
 }/* 11. Manufacturing Capabilities */
 
 .capabilities-section {
@@ -428,101 +367,40 @@ header {
 }
 /* 12. Manufacturing Facility Section */
 
-.facility-section {
-    padding: 90px 0;
-    background-color: #ffffff;
-}
 
-.facility-heading {
-    text-align: center;
-    max-width: 750px;
-    margin: 0 auto 45px;
-}
 
-.facility-heading .section-label {
-    color: #E87527;
-    font-size: 13px;
-    font-weight: 700;
-    letter-spacing: 2px;
-    margin-bottom: 15px;
-}
 
-.facility-heading h2 {
-    font-size: 36px;
-    color: #101D30;
-    margin-bottom: 18px;
-}
 
-.facility-heading p {
-    color: #526174;
-    line-height: 1.7;
-}
 
-.facility-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 30px;
-}
 
-.facility-card {
-    background-color: #F4F6F8;
-    border-radius: 8px;
-    overflow: hidden;
-    box-shadow: 0 5px 20px rgba(16, 29, 48, 0.06);
-}
 
-.facility-card img {
-    width: 100%;
-    aspect-ratio: 16 / 10;
-    object-fit: cover;
-    object-position: center;
-    display: block;
-}
 
-.facility-content {
-    padding: 28px;
-}
 
-.facility-content h3 {
-    color: #101D30;
-    font-size: 23px;
-    margin-bottom: 12px;
-}
 
-.facility-content h3::before {
-    content: "";
-    display: block;
-    width: 35px;
-    height: 3px;
-    background-color: #E87527;
-    margin-bottom: 18px;
-}
 
-.facility-content p {
-    font-size: 15px;
-    line-height: 1.8;
-    color: #526174;
-}
+
+
+
+
+
+
+
+
+
+
+
+
 
 /* Responsive Manufacturing Facility */
 
 @media (max-width: 768px) {
-    .facility-section {
-        padding: 60px 0;
-    }
+    
 
-    .facility-grid {
-        grid-template-columns: 1fr;
-        gap: 25px;
-    }
+    
 
-    .facility-heading h2 {
-        font-size: 28px;
-    }
+    
 
-    .facility-content {
-        padding: 22px;
-    }
+    
 }
 
 /* =====================================
@@ -767,11 +645,7 @@ header {
     font-weight: bold;
 }
 
-.quality-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 30px;
-}
+
 
 .quality-card {
     background: #f4f6f8;
@@ -819,8 +693,7 @@ header {
         padding: 60px 0;
     }
 
-    .quality-overview,
-    .quality-grid {
+    .quality-overview {
         grid-template-columns: 1fr;
         gap: 30px;
     }
@@ -1466,7 +1339,6 @@ p {
     max-width: 100%;
 }
 
-.about-image img,
 .facility-image img {
     width: 100%;
     height: auto;
@@ -1681,7 +1553,6 @@ section[id] {
 /* Professional Manufacturing Cards */
 
 .product-card,
-.facility-card,
 .quality-card {
     overflow: hidden;
     border-radius: 6px;
@@ -1691,14 +1562,12 @@ section[id] {
 }
 
 .product-card:hover,
-.facility-card:hover,
 .quality-card:hover {
     transform: translateY(-5px);
     box-shadow: 0 12px 30px rgba(16, 34, 56, 0.13);
 }
 
 .product-card img,
-.facility-card img,
 .quality-card img {
     display: block;
     width: 100%;
@@ -1708,13 +1577,11 @@ section[id] {
 }
 
 .product-content,
-.facility-content,
 .quality-content {
     padding: 28px;
 }
 
 .product-card h3,
-.facility-card h3,
 .quality-card h3 {
     font-size: 24px;
     line-height: 1.35;
@@ -1722,37 +1589,30 @@ section[id] {
 }
 
 .product-card p,
-.facility-card p,
 .quality-card p {
     font-size: 16px;
     line-height: 1.8;
     color: #46576b;
 }
 
-.products-grid,
-.facility-grid,
-.quality-grid {
+.products-grid {
     gap: 30px;
 }
 
 @media (max-width: 768px) {
 
-    .products-grid,
-    .facility-grid,
-    .quality-grid {
+    .products-grid {
         grid-template-columns: 1fr;
         gap: 24px;
     }
 
     .product-content,
-    .facility-content,
-    .quality-content {
+.quality-content {
         padding: 22px;
     }
 
     .product-card h3,
-    .facility-card h3,
-    .quality-card h3 {
+.quality-card h3 {
         font-size: 22px;
     }
 }
@@ -1812,13 +1672,7 @@ section[id] {
     color: #46576b;
 }
 
-.technology-main {
-    display: grid;
-    grid-template-columns: 1.15fr 1fr;
-    align-items: center;
-    gap: 65px;
-    margin-bottom: 55px;
-}
+
 
 .technology-image {
     background: #ffffff;
@@ -1844,26 +1698,11 @@ section[id] {
     line-height: 1.8;
 }
 
-.technology-list {
-    list-style: none;
-    padding: 0;
-    margin: 25px 0 35px;
-}
 
-.technology-list li {
-    position: relative;
-    padding-left: 30px;
-    margin-bottom: 14px;
-    font-size: 17px;
-}
 
-.technology-list li::before {
-    content: "✓";
-    position: absolute;
-    left: 0;
-    color: #f47721;
-    font-weight: 700;
-}
+
+
+
 
 .technology-grid {
     display: grid;
@@ -1910,10 +1749,7 @@ section[id] {
 
 @media (max-width: 900px) {
 
-    .technology-main {
-        grid-template-columns: 1fr;
-        gap: 35px;
-    }
+    
 
     .technology-section {
         padding: 70px 0;
@@ -2492,136 +2328,56 @@ main section[id] {
    Packaging & Shipment Preparation
 ===================================== */
 
-.packaging-section {
-    padding: 90px 0;
-    background: #f5f7fa;
-    border-top: 1px solid #e5e9ef;
-}
 
-.packaging-heading {
-    text-align: center;
-    max-width: 850px;
-    margin: 0 auto 45px;
-}
 
-.packaging-label {
-    display: block;
-    color: #e87924;
-    font-size: 13px;
-    font-weight: 700;
-    letter-spacing: 2px;
-    margin-bottom: 14px;
-}
 
-.packaging-heading h2 {
-    color: #132238;
-    font-size: clamp(28px, 3vw, 38px);
-    line-height: 1.25;
-    margin: 0 0 18px;
-}
 
-.packaging-heading p {
-    color: #536174;
-    font-size: 17px;
-    line-height: 1.8;
-}
 
-.packaging-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 28px;
-}
 
-.packaging-card {
-    background: #ffffff;
-    border: 1px solid #e5e9ef;
-    border-radius: 8px;
-    overflow: hidden;
-    box-shadow: 0 4px 16px rgba(19, 34, 56, 0.06);
-    transition: transform 0.3s ease,
-                box-shadow 0.3s ease;
-}
 
-.packaging-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 25px rgba(19, 34, 56, 0.12);
-}
 
-.packaging-card img {
-    display: block;
-    width: 100%;
-    aspect-ratio: 4 / 3;
-    object-fit: cover;
-    object-position: center;
-}
 
-.packaging-card-content {
-    padding: 28px;
-}
 
-.packaging-card-content::before {
-    content: "";
-    display: block;
-    width: 40px;
-    height: 3px;
-    background: #e87924;
-    margin-bottom: 18px;
-}
 
-.packaging-card-content h3 {
-    color: #132238;
-    font-size: 22px;
-    margin: 0 0 12px;
-}
 
-.packaging-card-content p {
-    color: #536174;
-    font-size: 16px;
-    line-height: 1.75;
-    margin: 0;
-}
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 /* Tablet Layout */
 
 @media (max-width: 1024px) {
-    .packaging-grid {
-        gap: 20px;
-    }
+    
 
-    .packaging-card-content {
-        padding: 22px;
-    }
+    
 }
 
 /* Mobile Layout */
 
 @media (max-width: 768px) {
-    .packaging-section {
-        padding: 55px 0;
-    }
+    
 
-    .packaging-grid {
-        grid-template-columns: 1fr;
-        gap: 24px;
-    }
+    
 
-    .packaging-heading {
-        margin-bottom: 30px;
-    }
+    
 
-    .packaging-heading p {
-        font-size: 16px;
-    }
+    
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .packaging-card {
-        transition: none;
-    }
+    
 
-    .packaging-card:hover {
-        transform: none;
-    }
+    
 }/* About Us - Contact and Quotation Section */
 
 .company-about-page .company-contact {
@@ -2760,32 +2516,11 @@ main section[id] {
     line-height: 1.65;
 }
 
-#quality .iso-quality-highlights {
-    display: grid;
-    gap: 7px;
-    list-style: none;
-    padding: 0;
-    margin: 0 0 20px;
-}
 
-#quality .iso-quality-highlights li {
-    position: relative;
-    background: #ffffff;
-    border: 1px solid #e5e9ee;
-    border-radius: 4px;
-    padding: 9px 12px 9px 36px;
-    font-size: 14px;
-    line-height: 1.4;
-    color: #142438;
-}
 
-#quality .iso-quality-highlights li::before {
-    content: "\2713";
-    position: absolute;
-    left: 13px;
-    color: #e87924;
-    font-weight: 700;
-}
+
+
+
 
 #quality .quality-description .cta-button {
     margin-top: 0;
@@ -2821,78 +2556,31 @@ main section[id] {
 
 /* ISO Compact Highlights */
 
-#quality .iso-quality-highlights {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 10px 18px;
-    margin: 16px 0 22px;
-}
 
-#quality .iso-quality-highlights li {
-    background: transparent;
-    border: none;
-    padding: 5px 0 5px 24px;
-    font-size: 14px;
-    font-weight: 500;
-}
 
-#quality .iso-quality-highlights li::before {
-    left: 0;
-}
+
+
+
 
 @media (max-width: 767px) {
-    #quality .iso-quality-highlights {
-        grid-template-columns: 1fr;
-        gap: 6px;
-    }
+    
 }
 
 
 /* ISO Detail Grid */
 
-#quality .iso-detail-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 20px 24px;
-    margin: 18px 0 24px;
-    padding-top: 18px;
-    border-top: 1px solid #d6dce1;
-}
 
-#quality .iso-detail-grid > div {
-    position: relative;
-    padding-left: 26px;
-}
 
-#quality .iso-detail-grid > div::before {
-    content: "\2713";
-    position: absolute;
-    left: 0;
-    top: 0;
-    color: #e87924;
-    font-size: 18px;
-    font-weight: 700;
-}
 
-#quality .iso-detail-grid strong {
-    display: block;
-    color: #142638;
-    font-size: 15px;
-    margin-bottom: 5px;
-}
 
-#quality .iso-detail-grid span {
-    display: block;
-    color: #526071;
-    font-size: 13px;
-    line-height: 1.5;
-}
+
+
+
+
+
 
 @media (max-width: 767px) {
-    #quality .iso-detail-grid {
-        grid-template-columns: 1fr;
-        gap: 14px;
-    }
+    
 }
 
 
