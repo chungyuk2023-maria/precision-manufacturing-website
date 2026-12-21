@@ -1,0 +1,171 @@
+/* Home and Company Overview only. Preserve the approved hero, stats, CTA and footer. */
+main.cy-home-layout,
+main.company-about-page {
+  --cy-layout-navy: #102238;
+  --cy-layout-orange: #e87527;
+  --cy-layout-border: #dfe5eb;
+  --cy-layout-muted: #46576b;
+  --cy-layout-light: #f3f5f7;
+}
+main.cy-home-layout > :is(#products,#capabilities,#technology,#quality),
+main.company-about-page > .company-section:not([data-cy-banner]) {
+  padding: 48px 0;
+}
+main.cy-home-layout > :is(#products,#capabilities,#technology,#quality) > .container,
+main.company-about-page > .company-section:not([data-cy-banner]) > .container {
+  width: min(92%, 1280px);
+  max-width: 1280px;
+  margin-inline: auto;
+}
+main.cy-home-layout > :is(#products,#technology) { background: #fff; }
+main.cy-home-layout > :is(#capabilities,#quality) { background: var(--cy-layout-light); }
+main.cy-home-layout :is(.products-heading,.section-heading,.technology-heading,.quality-heading),
+main.company-about-page .company-heading {
+  max-width: none; margin: 0 0 22px; text-align: left;
+}
+main.cy-home-layout :is(.products-heading,.section-heading,.technology-heading,.quality-heading) :is(.products-label,.section-label,.quality-label),
+main.company-about-page .company-section .company-eyebrow {
+  display: block; margin: 0 0 7px; font-size: 12px; line-height: 1.4; letter-spacing: 1.45px;
+}
+main.cy-home-layout :is(.products-heading,.section-heading,.technology-heading,.quality-heading) h2,
+main.company-about-page .company-section :is(.company-copy,.company-heading) h2 {
+  margin: 0 0 10px; font-size: clamp(26px,2.3vw,34px); line-height: 1.23; color: var(--cy-layout-navy);
+}
+main.cy-home-layout :is(.products-heading,.section-heading,.technology-heading,.quality-heading) p:not([class]),
+main.company-about-page .company-heading p {
+  max-width: 900px; margin: 0; color: var(--cy-layout-muted); font-size: 15px; line-height: 1.6;
+}
+main.cy-home-layout :is(.products-grid,.capabilities-grid,.technology-grid),
+main.company-about-page :is(.company-strength-grid,.company-values-grid) { gap: 18px; }
+main.cy-home-layout :is(.product-card,.capability-card,.technology-card) {
+  border: 1px solid var(--cy-layout-border); border-radius: 7px; box-shadow: none;
+  display: flex; flex-direction: column; min-width: 0; background: #fff;
+}
+main.cy-home-layout :is(.product-card,.capability-card,.technology-card):hover {
+  transform: none; border-color: #bdc9d5; box-shadow: 0 5px 15px #1022380d;
+}
+main.cy-home-layout :is(.product-card,.capability-card) img {
+  display: block; width: 100%; height: auto; aspect-ratio: 16/10; object-fit: cover;
+}
+main.cy-home-layout :is(.product-content,.capability-content,.technology-card-content) {
+  padding: 18px; flex: 1; min-width: 0;
+}
+main.cy-home-layout :is(.product-content,.capability-content)::before {
+  width: 28px; height: 3px; margin: 0 0 11px;
+}
+main.cy-home-layout :is(.product-card,.capability-card,.technology-card) h3 {
+  font-size: 19px; line-height: 1.35; margin: 0 0 8px; color: var(--cy-layout-navy);
+}
+main.cy-home-layout :is(.product-card,.capability-card,.technology-card) p {
+  font-size: 15px; line-height: 1.58; color: var(--cy-layout-muted); margin: 0;
+}
+main.cy-home-layout .products-cta {
+  margin: 20px 0 0; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;
+  text-align: left; border-top: 1px solid var(--cy-layout-border); padding-top: 16px;
+}
+main.cy-home-layout .products-cta p { margin: 0; font-size: 15px; }
+main.cy-home-layout .products-button { padding: 12px 18px; }
+main.cy-home-layout #technology > .container { padding-block: 0 !important; }
+main.cy-home-layout .technology-card img {
+  height: clamp(180px,17vw,235px); width: 100%; object-fit: contain; background: #f6f7f9;
+}
+main.cy-home-layout #facility img { object-fit: cover; }
+main.cy-home-layout .technology-card-content { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+main.cy-home-layout .technology-card-content h3 { margin: 0; }
+main.cy-home-layout .technology-card-content .image-credit { margin: 0; line-height: 1.4; }
+main.cy-home-layout .technology-card-content > :last-child { margin-top: auto; }
+main.cy-home-layout :is(.technology-card-content,.quality-description) .cta-button {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 42px; padding: 10px 14px; border-radius: 4px; border: 1px solid var(--cy-layout-navy);
+  background: var(--cy-layout-navy); color: #fff; text-decoration: none; font-size: 12px; line-height: 1.35;
+}
+main.cy-home-layout :is(.technology-card-content,.quality-description) .cta-button:hover { background: #28455f; }
+main.cy-home-layout .quality-overview { grid-template-columns: minmax(0,230px) minmax(0,1fr); margin: 0; gap: 18px; align-items: stretch; }
+main.cy-home-layout .quality-certificate {
+  display: grid; place-items: center; background: #fff; border: 1px solid var(--cy-layout-border); padding: 12px; border-radius: 7px;
+}
+main.cy-home-layout .quality-certificate img { max-height: 250px; width: auto; max-width: 100%; object-fit: contain; box-shadow: none; }
+main.cy-home-layout .quality-description {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 10px; padding: 16px; background: #fff;
+  border: 1px solid var(--cy-layout-border); border-radius: 7px; min-width: 0;
+}
+main.cy-home-layout .quality-description h3 { font-size: 20px; margin: 0; }
+main.cy-home-layout .quality-feature-image { width: 100%; align-self: stretch; border-radius: 5px; }
+main.cy-home-layout .quality-feature-image img { width: 100%; height: 100%; max-height: 250px; aspect-ratio: 16/10; object-fit: cover; border-radius: 5px; }
+main.cy-home-layout .quality-description a:first-of-type {
+  background: #fff; color: var(--cy-layout-navy);
+}
+main.cy-home-layout .quality-description a:first-of-type:hover { background: #eef2f6; }
+main.cy-home-layout > [aria-label="Export markets"] { padding: 10px 20px; }
+main.cy-home-layout > [aria-label="Export markets"] .cy-stats-note { margin: 0 auto; padding: 0; line-height: 1.5; }
+
+/* About: compact editorial two-column introduction and six clearly numbered strengths. */
+main.company-about-page .company-split { gap: 28px; }
+main.company-about-page #company-overview .company-split { gap: 32px; }
+main.company-about-page .company-section .company-copy p { line-height: 1.65; font-size: 15px; margin: 0 0 12px; }
+main.company-about-page .company-section .company-copy .company-button { margin-top: 4px; padding: 11px 18px; }
+main.company-about-page .company-image { box-shadow: none; border: 1px solid var(--cy-layout-border); border-radius: 7px; }
+main.company-about-page #why-chungyuk .company-strength {
+  display: grid; grid-template-columns: 40px minmax(0,1fr); align-items: start;
+  column-gap: 14px; row-gap: 6px; padding: 20px; border-radius: 7px;
+}
+main.company-about-page #why-chungyuk .company-strength > span {
+  grid-row: 1 / span 2; margin: 0; font-size: 26px; line-height: 1.15; font-variant-numeric: tabular-nums;
+}
+main.company-about-page #why-chungyuk .company-strength h3 { grid-column: 2; margin: 0; font-size: 18px; line-height: 1.35; }
+main.company-about-page #why-chungyuk .company-strength p { grid-column: 2; line-height: 1.55; font-size: 14px; }
+main.company-about-page #customer-cooperation .company-copy { max-width: none; margin: 0 0 18px; }
+main.company-about-page #customer-cooperation .company-copy p:last-child { margin-bottom: 0; }
+main.company-about-page #customer-cooperation .cy-customer-process .company-strength {
+  position: relative; padding: 0; overflow: hidden; background: #fff; border-radius: 7px;
+}
+main.company-about-page #customer-cooperation .cy-process-thumbnail { height: auto; aspect-ratio: 16/8; margin: 0; border-radius: 0; }
+main.company-about-page #customer-cooperation .cy-process-thumbnail img { width: 100%; height: 100%; object-fit: cover; }
+main.company-about-page #customer-cooperation .cy-process-thumbnail img[src*="drawing-samples"] { object-fit: contain; background: #f4f6f9; }
+main.company-about-page #customer-cooperation .cy-customer-process .company-strength > span {
+  position: absolute; z-index: 1; top: 10px; left: 10px; margin: 0;
+  color: #fff; background: var(--cy-layout-navy); border-left: 3px solid var(--cy-layout-orange);
+  border-radius: 3px; font-size: 15px; line-height: 1.2; padding: 7px 11px;
+}
+main.company-about-page #customer-cooperation .cy-customer-process h3 { margin: 0; font-size: 17px; padding: 14px 16px; }
+main.company-about-page #about-quality { background: #edf1f5; padding: 26px 0; border-block: 1px solid var(--cy-layout-border); }
+main.company-about-page #about-quality > .container { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+main.company-about-page #about-quality .company-copy p { margin-bottom: 0; }
+main.company-about-page #about-quality .company-button { flex: 0 0 auto; white-space: nowrap; margin-top: 0; }
+main.company-about-page #company-values { background: #fff; }
+main.company-about-page .company-value { padding: 22px; border-top: 3px solid var(--cy-layout-orange); }
+main.company-about-page .company-value h3 { font-size: 20px; margin: 0 0 12px; }
+main.company-about-page .company-value h3::after { display: none; }
+main.company-about-page .company-value p { margin: 0; line-height: 1.65; }
+main.company-about-page .company-value .company-checklist { margin: 0; }
+main.company-about-page .company-value .company-checklist li { margin: 0 0 5px; line-height: 1.5; }
+
+@media (min-width: 1200px) {
+  main.cy-home-layout .products-grid { grid-template-columns: repeat(4,minmax(0,1fr)); }
+  main.cy-home-layout .quality-description { display: grid; grid-template-columns: minmax(0,1.35fr) minmax(0,.9fr); grid-template-rows: auto auto auto; align-content: center; align-items: center; }
+  main.cy-home-layout .quality-feature-image { grid-row: 1 / span 3; align-self: stretch; }
+  main.cy-home-layout .quality-description h3, main.cy-home-layout .quality-description a { grid-column: 2; }
+}
+@media (min-width: 769px) {
+  main.cy-home-layout .capabilities-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  main.cy-home-layout .technology-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  main.company-about-page #why-chungyuk .company-strength-grid,
+  main.company-about-page #customer-cooperation .cy-customer-process,
+  main.company-about-page .company-values-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  main.company-about-page #customer-cooperation .company-copy { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.25fr); column-gap: 32px; align-items: start; }
+  main.company-about-page #customer-cooperation .company-copy .company-eyebrow { grid-column: 1; grid-row: 1; }
+  main.company-about-page #customer-cooperation .company-copy h2 { grid-column: 1; grid-row: 2 / span 3; }
+  main.company-about-page #customer-cooperation .company-copy p { grid-column: 2; }
+  main.company-about-page #customer-cooperation .company-copy p:first-of-type { grid-row: 1 / span 2; }
+}
+@media (max-width: 768px) {
+  main.cy-home-layout > :is(#products,#capabilities,#technology,#quality),
+  main.company-about-page > .company-section:not([data-cy-banner]) { padding: 30px 0; }
+  main.cy-home-layout :is(.products-grid,.capabilities-grid,.technology-grid,.quality-overview),
+  main.company-about-page :is(.company-split,.company-strength-grid,.company-values-grid) { grid-template-columns: 1fr; gap: 14px; }
+  main.company-about-page #customer-cooperation .cy-customer-process { grid-template-columns: 1fr; }
+  main.company-about-page #company-overview .company-split { gap: 18px; }
+  main.company-about-page #about-quality > .container { flex-direction: column; align-items: flex-start; gap: 14px; }
+  main.company-about-page #about-quality .company-button { white-space: normal; }
+  main.cy-home-layout .quality-certificate img { max-height: 200px; }
+}
