@@ -1,0 +1,88 @@
+/* Contact and customer engagement — scoped to the new components. */
+.cy-contact-page {color:#132238;background:#f4f6f8;font-family:Inter,Arial,sans-serif;}
+.cy-contact-page *,.cy-engage *,.cy-updates-dialog * {box-sizing:border-box;}
+.cy-contact-hero {padding:48px 24px 42px;background:linear-gradient(120deg,#132238,#23445b);color:white;border-bottom:3px solid #f47b20;}
+.cy-contact-wrap {max-width:1280px;margin:auto;padding:0 24px;}
+.cy-contact-hero .cy-contact-wrap {padding:0;}
+.cy-contact-eyebrow {font-size:13px;font-weight:700;letter-spacing:.12em;color:#ffab6b;margin:0 0 10px;text-transform:uppercase;}
+.cy-contact-hero h1 {font-size:clamp(32px,4vw,46px);line-height:1.15;color:#fff;margin:0 0 10px;font-weight:800;}
+.cy-contact-hero p:last-child {margin:0;color:#dae4ed;font-size:16px;line-height:1.65;}
+.cy-contact-layout {display:grid;grid-template-columns:minmax(0, .85fr) minmax(0, 1.25fr);gap:24px;align-items:start;padding-top:38px;padding-bottom:28px;}
+.cy-contact-card {background:#fff;border:1px solid #dbe1e6;border-radius:8px;padding:30px;box-shadow:0 4px 18px #13223808;}
+.cy-contact-card h2 {font-size:25px;line-height:1.25;color:#132238;margin:0 0 18px;letter-spacing:-.025em;}
+.cy-sales-card {border-top:3px solid #f47b20;}
+.cy-sales-person {display:flex;gap:15px;align-items:center;margin:0 0 20px;}
+.cy-sales-avatar {display:grid;place-items:center;background:#132238;color:white;border-radius:50%;width:54px;height:54px;font-size:22px;font-weight:600;flex:0 0 54px;}
+.cy-sales-person strong {font-size:17px;line-height:1.4;display:block;}
+.cy-sales-person span {display:block;font-size:14px;color:#526174;line-height:1.5;}
+.cy-contact-details {margin:0 0 20px;}
+.cy-contact-details>div {display:grid;grid-template-columns:100px minmax(0,1fr);gap:12px;border-top:1px solid #e4e8ec;padding:12px 0;font-size:14px;line-height:1.55;}
+.cy-contact-details dt {color:#526174;}
+.cy-contact-details dd {margin:0;font-weight:600;overflow-wrap:anywhere;}
+.cy-contact-page a:not(.cy-contact-button) {color:#173e65;text-decoration:underline;text-underline-offset:3px;}
+.cy-inquiry-help {padding:17px 19px;background:#f1f4f7;border-left:3px solid #f47b20;margin:0 0 18px;}
+.cy-inquiry-help h3 {font-size:16px;margin:0 0 7px;}
+.cy-inquiry-help ul {font-size:14px;line-height:1.75;margin:0;padding-left:20px;color:#405166;}
+.cy-contact-actions {display:flex;gap:10px;flex-wrap:wrap;}
+.cy-contact-button,.cy-engage button,.cy-updates-dialog button {font:inherit;cursor:pointer;}
+.cy-contact-button {display:inline-flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;line-height:1.35;min-height:44px;padding:12px 16px;border:1px solid #132238;background:#fff;color:#132238;border-radius:4px;text-decoration:none;text-align:center;}
+.cy-contact-button:hover {background:#e9eef4;}
+.cy-contact-button.cy-primary {background:#f47b20;color:#132238;border-color:#f47b20;}
+.cy-contact-button.cy-primary:hover {background:#e66b12;}
+.cy-contact-page #contact-rfq {scroll-margin-top:104px;}
+.cy-contact-rfq>p {color:#526174;font-size:14px;line-height:1.65;margin:-7px 0 20px;}
+.cy-rfq-fields {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:19px 16px;}
+.cy-rfq-fields label {display:flex;flex-direction:column;gap:7px;font-size:14px;color:#132238;font-weight:600;}
+.cy-rfq-fields .cy-wide {grid-column:1/-1;}
+.cy-rfq-fields input,.cy-rfq-fields textarea,.cy-updates-dialog input[type=email],.cy-engage input {width:100%;min-width:0;border:1px solid #b9c5d0;border-radius:4px;background:white;color:#132238;font:inherit;font-weight:400;font-size:16px;padding:12px 13px;line-height:1.4;}
+.cy-rfq-fields textarea {min-height:132px;resize:vertical;}
+.cy-rfq-fields input:focus,.cy-rfq-fields textarea:focus,.cy-updates-dialog input:focus,.cy-engage input:focus {outline:2px solid #f47b20;outline-offset:1px;}
+.cy-drawings {padding:14px 16px;margin:18px 0;background:#f1f4f7;font-size:14px;line-height:1.6;}
+.cy-data-note {color:#526174;font-size:13px;line-height:1.6;margin:0 0 15px;}
+.cy-contact-rfq .cy-contact-button {width:100%;font-size:15px;}
+.cy-form-status {margin:12px 0 0;color:#132238;font-size:14px;line-height:1.5;}
+.cy-form-status:empty {display:none;}
+.cy-form-status[data-error="true"] {color:#a22922;}
+.cy-contact-location {padding-bottom:38px;}
+.cy-location-card {display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:center;}
+.cy-location-card h2 {margin:0 0 9px;}
+.cy-location-card address {font-style:normal;color:#405166;font-size:15px;line-height:1.7;max-width:740px;}
+.cy-location-actions {display:flex;flex-direction:column;gap:8px;}
+.cy-map-slot {grid-column:1/-1;}
+.cy-map-slot iframe {display:block;width:100%;height:340px;border:0;border-radius:4px;}
+.cy-engage {position:fixed;bottom:22px;right:22px;z-index:800;font:14px/1.5 Inter,Arial,sans-serif;color:#132238;}
+.cy-engage [hidden],.cy-updates-dialog [hidden],.cy-contact-page [hidden] {display:none!important;}
+.cy-engage-launch {display:flex;align-items:center;gap:9px;border:1px solid #ed7217;border-radius:30px;background:#f47b20;color:#132238;font-weight:700!important;padding:12px 18px;box-shadow:0 5px 18px #13223836;float:right;min-height:50px;}
+.cy-engage-launch svg {width:23px;height:23px;flex:none;}
+.cy-engage-panel {clear:both;width:min(365px,calc(100vw - 32px));background:#fff;border:1px solid #d2dbe3;border-radius:12px;box-shadow:0 12px 40px #13223830;overflow:hidden;margin-bottom:12px;display:flex;flex-direction:column;max-height:min(600px,calc(100dvh - 110px));}
+.cy-engage-head {display:flex;align-items:flex-start;justify-content:space-between;gap:12px;background:#132238;color:white;padding:17px 18px;border-bottom:3px solid #f47b20;}
+.cy-engage-head strong {display:block;color:white;font-size:15px;line-height:1.4;}
+.cy-engage-head small {display:block;color:#d3e0eb;font-size:12px;}
+.cy-engage-close,.cy-updates-close {display:grid;place-items:center;border:0;background:transparent;color:inherit;font-size:25px!important;width:32px;height:32px;line-height:1;border-radius:4px;padding:0;flex:none;}
+.cy-engage-body {padding:15px 17px;overflow:auto;overscroll-behavior:contain;}
+.cy-engage-body p {margin:0 0 12px;line-height:1.6;font-size:14px;color:#405166;}
+.cy-engage-options {display:grid;gap:8px;margin-bottom:14px;}
+.cy-engage-options button,.cy-engage-options a {display:flex;align-items:center;justify-content:space-between;border:1px solid #dbe2e9;background:#f5f7f9;text-align:left;color:#132238;font:600 14px/1.4 Inter,Arial,sans-serif;padding:10px 12px;border-radius:6px;text-decoration:none;min-height:42px;}
+.cy-engage-options a:hover,.cy-engage-options button:hover {border-color:#f47b20;background:#fff3e9;}
+.cy-engage-answer {margin:0 0 12px;padding:12px;background:#eaf0f6;border-radius:6px;overflow-wrap:anywhere;font-size:14px;line-height:1.6;}
+.cy-engage-question {display:flex;gap:6px;}
+.cy-engage-question input {font-size:16px;flex:1;}
+.cy-engage-question button,.cy-updates-submit,.cy-updates-done {border:0;background:#f47b20;color:#132238;border-radius:5px;padding:10px 14px;font-weight:700!important;}
+.cy-engage-privacy {margin:8px 0 0!important;font-size:11px!important;color:#64748b!important;}
+.cy-engage :focus-visible,.cy-updates-dialog :focus-visible,.cy-contact-page :focus-visible {outline:2px solid #f47b20;outline-offset:3px;}
+.cy-updates-dialog {position:fixed;inset:0;margin:auto;padding:0;width:min(460px,calc(100% - 32px));max-height:calc(100dvh - 32px);border:1px solid #d5dce2;border-radius:12px;background:white;color:#132238;box-shadow:0 22px 80px #13223842;font:14px/1.6 Inter,Arial,sans-serif;overflow:auto;z-index:900;}
+.cy-updates-dialog::backdrop {background:#13223899;}
+.cy-updates-head {padding:26px 28px 22px;background:linear-gradient(120deg,#132238,#254052);border-bottom:3px solid #f47b20;color:white;position:relative;}
+.cy-updates-head h2 {font-size:25px;line-height:1.2;color:white;margin:0 35px 0 0;}
+.cy-updates-close {position:absolute;top:12px;right:12px;color:white;}
+.cy-updates-body {padding:24px 28px 28px;}
+.cy-updates-body p {margin:0 0 17px;color:#405166;font-size:14px;}
+.cy-updates-body label {display:block;font-weight:600;margin:0 0 6px;}
+.cy-updates-submit,.cy-updates-done {width:100%;min-height:46px;font-size:15px;margin-top:13px;}
+.cy-updates-body p.cy-updates-consent {font-size:12px;margin:13px 0 0;}
+.cy-updates-body a {color:#173e65;text-decoration:underline;}
+.cy-updates-dialog .cy-form-status {margin:12px 0 0;}
+.cy-engage button:disabled,.cy-updates-dialog button:disabled,.cy-contact-page button:disabled {opacity:.6;cursor:wait;}
+.cy-updates-footer-link {display:inline-block!important;margin-top:6px;padding:0;border:0;background:none;color:inherit;text-decoration:underline;font:inherit;text-align:left;cursor:pointer;}
+@media(max-width:850px) {.cy-contact-layout {grid-template-columns:1fr;gap:18px;}.cy-contact-card{padding:24px;}.cy-contact-location {padding-bottom:26px;}}
+@media(max-width:600px) {.cy-contact-wrap{padding-left:16px;padding-right:16px;}.cy-contact-hero{padding:34px 16px 30px;}.cy-contact-layout{padding-top:22px;}.cy-contact-card{padding:20px;}.cy-rfq-fields{grid-template-columns:1fr;}.cy-location-card{grid-template-columns:1fr;}.cy-location-actions{flex-direction:row;flex-wrap:wrap;}.cy-engage{right:12px;bottom:12px;}.cy-engage-launch{padding:12px 15px;}.cy-engage-panel{width:min(350px,calc(100vw - 24px));}.cy-contact-details>div{grid-template-columns:82px minmax(0,1fr);}.cy-updates-head,.cy-updates-body{padding-left:20px;padding-right:20px;}}

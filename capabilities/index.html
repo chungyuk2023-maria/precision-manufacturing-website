@@ -18,6 +18,7 @@
 <script src="../js/product-navigation.js" defer></script>
 <link rel="stylesheet" href="../css/sitewide-section-standard.css">
   <meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="../css/customer-engagement.css?v=1">
 </head>
 
 <body>
@@ -36,8 +37,7 @@
               href="../technology.html">Technology</a><a href="../quality.html">Quality Assurance</a></div>
         </details>
         <div class="nav-dropdown cy-product-nav"><div class="cy-product-trigger"><a href="../products/index.html">Product</a><button type="button" class="cy-product-toggle" aria-expanded="false" aria-controls="cy-product-submenu" aria-label="Open Product sections"><span aria-hidden="true"></span></button></div><div class="nav-submenu cy-product-submenu" id="cy-product-submenu" hidden><a href="../products/index.html#materials">Materials &amp; Grades</a><a href="../products/index.html#cy-showcase-title">Component Showcase</a><a href="../products/index.html#other-precision-applications">Industries &amp; Applications</a></div></div>
-        <a href="../index.html#contact">Contact Us</a><a href="#footer-rfq" class="btn-quote">Request a
-          Quote</a>
+        <a href="../contact.html">Contact Us</a><a href="../contact.html#contact-rfq" class="btn-quote">Request a Quote</a>
       </nav>
     </div>
   </header>
@@ -602,7 +602,7 @@
           <li><a href="../about.html">About Us</a></li>
           <li><a href="../products/index.html">Product</a></li>
           <li><a href="../products/index.html#other-precision-applications">Industry</a></li>
-          <li><a href="../index.html#contact">Contact Us</a></li>
+          <li><a href="../contact.html">Contact Us</a></li>
         </ul>
 
 </div>
@@ -638,6 +638,7 @@
     </div>
   </footer>
   <script>document.querySelectorAll('.industry-menu').forEach(menu => { menu.addEventListener('click', e => { if (e.target.closest('a')) menu.open = false }); document.addEventListener('click', e => { if (!menu.contains(e.target)) menu.open = false }); menu.addEventListener('keydown', e => { if (e.key === 'Escape') { menu.open = false; menu.querySelector('summary').focus() } }) });</script>
+<script src="../js/customer-engagement.js?v=1" defer></script>
 </body>
 
 </html>
