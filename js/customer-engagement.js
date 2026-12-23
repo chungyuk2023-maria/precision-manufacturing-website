@@ -14,7 +14,7 @@
   widget.innerHTML = '<section id="cy-sales-panel" class="cy-engage-panel" aria-label="Sales assistant" hidden>' +
     '<div class="cy-engage-head"><div><strong>CHUNG YUK Sales Assistant</strong><small>International Sales Support · Automated guide</small></div><button class="cy-engage-close" type="button" aria-label="Close assistant">&times;</button></div>' +
     '<div class="cy-engage-body"><p>Welcome to CHUNG YUK PRECISION VIETNAM. How can we help with your manufacturing requirements?</p>' +
-    '<div class="cy-engage-options"><a data-page="contact.html#contact-rfq">Request a quote <span aria-hidden="true">→</span></a><a data-page="capabilities/index.html">Manufacturing capabilities <span aria-hidden="true">→</span></a><button type="button" data-ask>Ask a technical question <span aria-hidden="true">→</span></button><a data-page="contact.html">Contact Maria <span aria-hidden="true">→</span></a></div>' +
+    '<div class="cy-engage-options"><a data-page="contact.html#contact-rfq">Request a quote <span aria-hidden="true">→</span></a><a data-page="contact.html">Contact Maria <span aria-hidden="true">→</span></a></div>' +
     '<div class="cy-engage-answer" role="status" aria-live="polite" hidden></div>' +
     '<form class="cy-engage-question"><input type="text" aria-label="Ask a manufacturing question" placeholder="Ask about capabilities..." maxlength="200" required autocomplete="off"><button type="submit">Ask</button></form><p class="cy-engage-privacy">Automated answers from published company information. Questions are not sent to our team. Please do not enter confidential details.</p></div></section>' +
     '<button class="cy-engage-launch" type="button" aria-controls="cy-sales-panel" aria-expanded="false">' + icon + ' Sales Assistant</button>';
@@ -34,7 +34,6 @@
   launch.addEventListener("click", () => setPanel(panel.hidden));
   close.addEventListener("click", () => setPanel(false));
   widget.addEventListener("keydown", e => { if (e.key === "Escape" && !panel.hidden) { e.stopPropagation(); setPanel(false); } });
-  widget.querySelector("[data-ask]").addEventListener("click", () => input.focus());
   const responses = [
     [/\b(price|pricing|cost|quote|quotation|lead time|delivery|moq|minimum order)\b/i, "Pricing, minimum order quantities and lead times depend on your drawing, material and quantity. Please request a quotation from Maria."],
     [/\b(certificat\w*|iso|quality|inspection|fai|traceability)\b/i, "Our ISO 9001:2015 quality management system supports production inspection, First Article Inspection reports and material traceability. Details are available on our Quality Assurance page."],
