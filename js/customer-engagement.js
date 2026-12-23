@@ -136,11 +136,13 @@
     footer.append(item);
   }
   if (!document.querySelector(".cy-contact-page") && !recentlySeen()) {
+    const isHome = window.location.pathname === root.pathname || window.location.pathname === new URL("index.html", root).pathname;
     const start = Date.now();
     const timer = window.setInterval(() => {
       if (seen || recentlySeen()) { clearInterval(timer); return; }
+      const elapsed = Date.now() - start;
       const available = document.documentElement.scrollHeight - window.innerHeight;
-      if (Date.now() - start >= 35000 && available > 0 && window.scrollY / available >= .55) openUpdates(false);
-    }, 2000);
+      if (isHome ? elapsed >= 5000 : elapsed >= 35000 && available > 0 && window.scrollY / available >= .55) openUpdates(false);
+    }, 1000);
   }
 })();
