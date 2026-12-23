@@ -991,14 +991,6 @@ main.capabilities-catalog > section#capabilities-related {
     main.capabilities-catalog #quality-assurance .capabilities-split {
         grid-template-columns: minmax(0, .94fr) minmax(0, 1.06fr);
     }
-    main.capabilities-catalog #quality-assurance .capabilities-split img {
-        width: 100%;
-        height: auto;
-        aspect-ratio: 1.55;
-        max-height: 420px;
-        object-fit: cover;
-        object-position: center 53%;
-    }
 }
 @media (min-width: 1200px) and (hover: hover) and (pointer: fine) {
     main.capabilities-catalog #auxiliary-equipment .equipment-card {
@@ -1032,8 +1024,27 @@ main.capabilities-catalog > section#capabilities-related {
     main.capabilities-catalog > section#capabilities-related {
         padding-block: 22px 26px;
     }
-    main.capabilities-catalog #quality-assurance .capabilities-split img {
-        aspect-ratio: 4 / 3;
-        object-fit: contain;
-    }
+}
+
+/* QC inspection photo: match the approved left-aligned reference framing.
+   Keep the original source file and use a responsive display crop only. */
+main.capabilities-catalog #quality-assurance .capabilities-split > div:first-child {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1.48;
+    max-height: 420px;
+    overflow: hidden;
+    border-radius: 8px;
+}
+main.capabilities-catalog #quality-assurance .capabilities-split > div:first-child img {
+    position: absolute;
+    display: block;
+    width: 116%;
+    max-width: none;
+    height: auto;
+    max-height: none;
+    left: 0;
+    top: 46%;
+    transform: translateY(-46%);
+    border-radius: 0;
 }
