@@ -85,6 +85,7 @@
   if (rfq) bindForm(rfq, document.querySelector("#cy-rfq-status"), "Thank you. Your inquiry has been submitted to our sales team.");
   const mapButton = document.querySelector("#cy-load-map");
   if (mapButton) mapButton.addEventListener("click", () => {
+    if (!window.cyPrivacy?.allowsMap()) { window.cyPrivacy?.openPreferences("Enable external map content to load the interactive map preview. You can still open Google Maps using the separate link."); return; }
     const frame = document.createElement("iframe");
     frame.title = "Google Maps — BW Supply Chain City Industrial Park";
     frame.loading = "lazy";
@@ -93,6 +94,9 @@
     document.querySelector("#cy-map-slot").replaceChildren(frame);
     mapButton.hidden = true;
   });
+  if (mapButton) window.addEventListener("cy:privacy-change", event => {
+    if (!event.detail.externalMap) { document.querySelector("#cy-map-slot").replaceChildren(); mapButton.hidden = false; }
+  });
 
   if (!access || !access.value || typeof HTMLDialogElement === "undefined" || !HTMLDialogElement.prototype.showModal) return;
   const dialog = document.createElement("dialog");
@@ -100,7 +104,7 @@
   dialog.setAttribute("aria-labelledby", "cy-updates-title");
   dialog.innerHTML = '<div class="cy-updates-head"><h2 id="cy-updates-title">Get the Latest Updates</h2><button class="cy-updates-close" type="button" aria-label="Close subscription">&times;</button></div>' +
     '<div class="cy-updates-body"><p>Receive occasional updates on our manufacturing capabilities and company news.</p>' +
-    '<form action="' + destination + '" method="POST"><input type="hidden" name="access_key"><input type="hidden" name="subject" value="New website updates subscription - Chung Yuk Precision Vietnam"><input type="hidden" name="form_type" value="Updates subscription"><input type="hidden" name="consent" value="Visitor requested occasional company and manufacturing updates"><input type="checkbox" name="botcheck" hidden style="display:none" tabindex="-1" autocomplete="off"><label for="cy-updates-email">Your email address</label><input id="cy-updates-email" name="email" type="email" placeholder="you@company.com" autocomplete="email" required><button class="cy-updates-submit" type="submit">Subscribe</button><p class="cy-updates-consent">By subscribing, you agree to receive occasional updates. Your address is submitted via Web3Forms to our sales team. You may unsubscribe at any time by emailing <a href="' + mail + '">sale01@chungyuk.com</a>.</p></form><p class="cy-form-status" role="status" aria-live="polite"></p><button class="cy-updates-done" type="button" hidden>Close</button></div>';
+    '<form action="' + destination + '" method="POST"><input type="hidden" name="access_key"><input type="hidden" name="subject" value="New website updates subscription - Chung Yuk Precision Vietnam"><input type="hidden" name="form_type" value="Updates subscription"><input type="hidden" name="consent" value="Visitor requested occasional company and manufacturing updates"><input type="checkbox" name="botcheck" hidden style="display:none" tabindex="-1" autocomplete="off"><label for="cy-updates-email">Your email address</label><input id="cy-updates-email" name="email" type="email" placeholder="you@company.com" autocomplete="email" required><button class="cy-updates-submit" type="submit">Subscribe</button><p class="cy-updates-consent">By subscribing, you agree to receive occasional updates. Your address is submitted via Web3Forms to our sales team. You may unsubscribe at any time by emailing <a href="' + mail + '">sale01@chungyuk.com</a>. See our <a href="' + page("privacy-policy.html") + '">Privacy Policy</a>.</p></form><p class="cy-form-status" role="status" aria-live="polite"></p><button class="cy-updates-done" type="button" hidden>Close</button></div>';
   dialog.querySelector('[name="access_key"]').value = access.value;
   document.body.append(dialog);
   const form = dialog.querySelector("form");
@@ -114,7 +118,7 @@
   function recentlySeen() { try { return localStorage.getItem(subscribedKey) === "yes" || Date.now() - Number(localStorage.getItem(key) || "0") < 7 * 86400000; } catch (_) { return seen; } }
   function openUpdates(manual) {
     if (dialog.open || document.querySelector("dialog[open]")) return;
-    if (!manual && (!panel.hidden || document.activeElement?.closest("form, input, textarea, select, [contenteditable=true]") || document.visibilityState !== "visible")) return;
+    if (!manual && (!panel.hidden || (window.cyPrivacy && !window.cyPrivacy.canPrompt()) || document.activeElement?.closest("form, input, textarea, select, [contenteditable=true]") || document.visibilityState !== "visible")) return;
     if (!panel.hidden) setPanel(false);
     trigger = document.activeElement;
     markSeen();
