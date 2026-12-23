@@ -16,7 +16,7 @@
     '<div class="cy-engage-body"><p>Welcome to CHUNG YUK PRECISION VIETNAM. How can we help with your manufacturing requirements?</p>' +
     '<div class="cy-engage-options"><a data-page="contact.html#contact-rfq">Request a quote <span aria-hidden="true">→</span></a><a data-page="contact.html">Contact Maria <span aria-hidden="true">→</span></a></div>' +
     '<div class="cy-engage-answer" role="status" aria-live="polite" hidden></div>' +
-    '<form class="cy-engage-question"><input type="text" aria-label="Ask a manufacturing question" placeholder="Ask about capabilities..." maxlength="200" required autocomplete="off"><button type="submit">Ask</button></form><p class="cy-engage-privacy">Automated answers from published company information. Questions are not sent to our team. Please do not enter confidential details.</p></div></section>' +
+    '<form class="cy-engage-question"><input type="text" aria-label="Ask a manufacturing question" placeholder="Ask about products, materials or quotes..." maxlength="200" required autocomplete="off"><button type="submit">Ask</button></form><p class="cy-engage-privacy">Automated answers from published company information. Questions are not sent to our team. Please do not enter confidential details.</p></div></section>' +
     '<button class="cy-engage-launch" type="button" aria-controls="cy-sales-panel" aria-expanded="false">' + icon + ' Sales Assistant</button>';
   document.body.append(widget);
   widget.querySelectorAll("[data-page]").forEach(a => { a.href = page(a.dataset.page); });
@@ -34,21 +34,95 @@
   launch.addEventListener("click", () => setPanel(panel.hidden));
   close.addEventListener("click", () => setPanel(false));
   widget.addEventListener("keydown", e => { if (e.key === "Escape" && !panel.hidden) { e.stopPropagation(); setPanel(false); } });
+  // Curated answers use the published website, not an external AI service.
+  // More specific questions take priority over general capability questions.
   const responses = [
-    [/\b(price|pricing|cost|quote|quotation|lead time|delivery|moq|minimum order)\b/i, "Pricing, minimum order quantities and lead times depend on your drawing, material and quantity. Please request a quotation from Maria."],
-    [/\b(certificat\w*|iso|quality|inspection|fai|traceability)\b/i, "Our ISO 9001:2015 quality management system supports production inspection, First Article Inspection reports and material traceability. Details are available on our Quality Assurance page."],
-    [/\b(toleran\w*|accuracy|precision limit|roughness|surface finish)\b/i, "Published capabilities include diameter tolerance down to ±0.005 mm and surface roughness Ra 0.4–1.6 µm, subject to material, geometry and drawing review."],
-    [/\b(material\w*|steel|stainless|brass|s45c|scm415|suj2|c3604)\b/i, "We work with carbon steel, alloy steel, stainless steel and brass grades including S45C, SCM415, SUJ2, SUS303/304 and C3604, subject to requirements."],
-    [/\b(diameter|length|capacity|machine\w*|swiss|cnc|turning|shaft\w*|pin\w*)\b/i, "Our Swiss-type CNC turning capability covers bar diameters Ø2–26 mm and machining lengths up to 400 mm, subject to drawing review. See our Capabilities page."],
-    [/\b(contact|email|phone|whatsapp|zalo|maria|hours|location|address)\b/i, "Maria, Foreign Trade Sales: sale01@chungyuk.com, +84 899 752 880 (phone, WhatsApp or Zalo). Sales hours: Mon–Sat, 08:00–17:30 ICT (UTC+7)."],
-    [/\b(grind\w*|knurl\w*|hon\w*|plating|heat treatment|hardening)\b/i, "We offer in-house secondary operations including centerless grinding, knurling and honing. Additional treatments are available upon request, subject to drawing review."]
+    [/\b(?:iatf|iso\s*14001|iso\s*13485|as\s*9100|iso\s*45001|other certifications?)\b/i,
+      "The certification currently published for CHUNG YUK PRECISION VIETNAM is ISO 9001:2015. For other certification or compliance requirements, please confirm directly with our sales team.",
+      "quality.html", "View quality certification"],
+    [/\b(?:drawings?|blueprints?|cad|step files?|dwg|pdf|attachments?|attach|upload|send (?:a |my |our )?files?|3d models?|technical files?|dfm)\b/i,
+      "Please email your engineering drawings and specifications directly to sale01@chungyuk.com. Include your material, dimensions, tolerances, surface finish, estimated quantity and required delivery date. Do not share confidential drawings in this chat.",
+      "contact.html#contact-rfq", "Open quotation form"],
+    [/\b(?:where (?:are|is) (?:you|your|the factory)|where are you based|location|address|how to find|visit (?:your|the) factory|google maps|directions|located|based in)\b/i,
+      "Our manufacturing facility is Factory No. 5 (Production Area Type 1), Lot TR-C-07, Tien Phong 7 Street, BW Supply Chain City Industrial Park, Ho Chi Minh City, Vietnam. Contact Maria to arrange a visit.",
+      "contact.html", "View contact and factory location"],
+    [/\b(?:contact|e-?mail|phone|telephone|whats\s*app|zalo|maria|sales hours|working hours|opening hours|talk to (?:a |your )?(?:person|human|sales|representative)|speak to)\b/i,
+      "Ms. Hsu Myat Hlaing (Maria), Foreign Trade Sales: sale01@chungyuk.com. Phone, WhatsApp and Zalo: +84 899 752 880. Sales hours: Monday–Saturday, 08:00–17:30 ICT (UTC+7).",
+      "contact.html", "Contact Maria"],
+    [/\b(?:price|prices|pricing|cost|how much|quote|quotation|rfq|minimum order|moq|lead\s*times?|delivery (?:time|date|schedule)|how soon|payment|sample order|sample machining|prototype|order quantity|how (?:do|can) (?:i|we) order|how to order)\b/i,
+      "We prepare custom quotations after reviewing your drawing, material, quantity and delivery requirements. Price, minimum order quantity, sample feasibility and lead time are confirmed per project. Please send your requirements to Maria.",
+      "contact.html#contact-rfq", "Request a quotation"],
+    [/\b(?:export\w*|ship\w*|freight|logistics|overseas|international delivery|united states|usa|u\.s\.a\.?|europe(?:an union)?|eu|southeast asia|global markets?|countries)\b/i,
+      "We manufacture in Vietnam and support export customers in the United States, European Union and Southeast Asia. Other markets may be considered upon request. Shipment timing and terms depend on the order.",
+      "contact.html#contact-rfq", "Discuss export requirements"],
+    [/\b(?:certificat\w*|iso\b|quality|inspection|fai\b|first article|traceability|measurements?|qc\b|quality control|testing|material certificate|inspection report)\b/i,
+      "We operate an ISO 9001:2015-certified quality management system. Our three-stage inspection includes incoming material verification, in-process inspection and final inspection. FAI reports and batch traceability support customer-specific requirements.",
+      "quality.html", "View Quality Assurance"],
+    [/\b(?:toleran\w*|accuracy|precision tolerance|precision limit|micron\w*|surface roughness|roughness|surface finish|ra\s*\d|runout|concentricity|how precise|how accurate)\b/i,
+      "Published best capabilities include diameter tolerance down to ±0.003 mm, surface roughness Ra 0.1 µm and concentricity/runout of 5 µm. These depend on material, geometry, process and drawing review; they are not guaranteed for every part. Best surface finish may require secondary operations.",
+      "capabilities/index.html", "View precision specifications"],
+    [/\b(?:bar diameter|diameter range|diameter|machining length|max(?:imum)? length|length|size range|part size|dimensions?|what size|how long|mm\b)\b/i,
+      "Published general capabilities: Swiss-type turning Ø1–26 mm, conventional CNC turning Ø3–55 mm, and maximum machining length up to 400 mm. The achievable dimensions depend on machine configuration, geometry, material and drawing review.",
+      "capabilities/index.html", "View machining capabilities"],
+    [/\b(?:brass|c3604|copper|titanium|plastic|316l?|exotic materials?)\b/i,
+      "Please provide the exact material grade, condition and drawing. Our published material list includes carbon, alloy and bearing steels, stainless steel and aluminum options. Our team will confirm feasibility and availability for your requested grade.",
+      "materials/index.html", "View material information"],
+    [/\b(?:material\w*|steel|stainless|alumin(?:um|ium)|s45c|sum24l|scm415|suj2|sus303|sus304|sus420j2|sus430|metal grades?)\b/i,
+      "Published material options include S45C, SUM24L, SCM415, SUJ2, stainless steel SUS303/304/420J2/430 and aluminum. Suitability, availability, material condition and achievable tolerance are confirmed against your specification.",
+      "materials/index.html", "Explore materials and grades"],
+    [/\b(?:grind\w*|knurl\w*|hon(?:ing|ed|e)|plating|heat treatment|harden\w*|anodi[sz]\w*|black oxide|zinc|nickel|coating|laser marking|secondary operation\w*|surface treatment|finishing)\b/i,
+      "In-house secondary operations include precision grinding, knurling and honing. Laser marking supports identification and traceability. Case hardening, through hardening, zinc plating, nickel plating, black oxide and anodizing are available upon request, subject to technical review.",
+      "technology.html", "Explore manufacturing technology"],
+    [/\b(?:how many machines|number of machines|machines do you have|machinery|equipment|production capacity|factory size|facility size|floor area|machine count|how many (?:cnc|lathes)|manufacturing capacity|production volume|monthly capacity|annual capacity|factory)\b/i,
+      "Our published facility information includes 1,500 m², 30 Swiss-type CNC lathes and 12 secondary-operation machines (42 manufacturing machines total). Available production capacity and order schedules must be confirmed for each project.",
+      "factory.html", "Explore our manufacturing facility"],
+    [/\b(?:ev\b|electric vehicles?|electric motors?|motor shafts?|rotor shafts?|drive shafts?)\b/i,
+      "We manufacture custom precision rotor and drive shafts for electric motor and EV applications, using Swiss-type CNC turning and secondary machining. Geometry, material, tolerances and surface finish are reviewed against the customer drawing.",
+      "industries/electric-motors-ev.html", "Explore electric motor and EV applications"],
+    [/\b(?:industr(?:y|ies)|applications?|automotive|robotics|automation|sensor\w*|instrumentation|pumps?|valves?|power tools?|appliances?|electronics|connectors?|hydraulics?|pneumatics?|bicycles?|cycling|aerospace|medical)\b/i,
+      "Our published application areas include electric motors and EVs, automotive and mobility, industrial automation, power tools, sensors, electronics and fluid-control components. For other applications, contact our team for a drawing-based feasibility review.",
+      "products/index.html#other-precision-applications", "Explore products and applications"],
+    [/\b(?:product\w*|parts?|components?|shafts?|pins?|bushings?|sleeves?|spacers?|collars?|housings?|axles?|thread\w*|custom|make|manufacture|manufacturing services|produce|supply|what do you do|what do you offer|what do you sell|what are your services|what is your business|what products do you offer)\b/i,
+      "We specialize in made-to-order precision machined metal components, including shafts, pins, sleeves, bushings, spacers, collars and complex turned profiles. Share your engineering requirements so we can confirm manufacturing feasibility.",
+      "products/index.html", "Explore precision components"],
+    [/\b(?:capabilit\w*|cnc|swiss(?:-type)?|turning|machin\w*|milling|drilling|process\w*|technology|services|what can you do|how can you help|what can i ask)\b/i,
+      "We specialize in Swiss-type CNC turning, conventional CNC turning and custom precision machining, supported by multi-operation machining, automation, secondary processes and quality inspection. Ask about materials, tolerances, machine capacity or request a quotation.",
+      "capabilities/index.html", "Explore manufacturing capabilities"],
+    [/\b(?:who are you|what is (?:your|the) company|about (?:you|your company|the company)|company (?:profile|information|overview|name)|tell me about (?:you|your company|chung yuk)|chung\s*yuk|manufacturer|supplier|trading company)\b/i,
+      "CHUNG YUK PRECISION VIETNAM is a precision component manufacturer in Vietnam specializing in Swiss-type CNC turning, custom-made metal components and manufacturing support for international customers. This assistant provides information from our published website.",
+      "about.html", "Learn about our company"],
+    [/^(?:hi|hello|hey|good morning|good afternoon|good evening|greetings|how are you|help|thanks|thank you|thank you very much|nice to meet you)(?:\s+(?:there|everyone|team))?[\s!.?]*$/i,
+      "Hello! Thanks for visiting CHUNG YUK PRECISION VIETNAM. You can ask me about our products, machining capabilities, tolerances, materials, ISO certification, export markets or requesting a quotation.",
+      "contact.html#contact-rfq", "Request a quote"]
   ];
+  const fallback = [
+    "I’m sorry, I couldn’t identify the topic from your question. Try asking “What do you manufacture?”, “Which materials can you machine?”, “What tolerances can you achieve?” or “How do I get a quote?”. For project-specific questions, Maria can help you directly.",
+    "contact.html", "Contact Maria"
+  ];
+  function getSalesAnswer(value) {
+    const normalized = String(value).normalize("NFKC").replace(/[’‘]/g, "'").replace(/\s+/g, " ").trim();
+    const match = responses.find(item => item[0].test(normalized));
+    return match ? match.slice(1) : fallback;
+  }
   question.addEventListener("submit", e => {
     e.preventDefault();
-    const match = responses.find(item => item[0].test(input.value));
-    answer.textContent = match ? match[1] : "For specific engineering requirements, please contact Maria or request a quotation. Our guide cannot reliably answer every technical question.";
+    const raw = input.value.trim();
+    if (!raw) {
+      input.focus();
+      return;
+    }
+    const [message, target, label] = getSalesAnswer(raw);
+    const asked = document.createElement("p");
+    asked.textContent = "You: " + raw;
+    const reply = document.createElement("p");
+    reply.textContent = message;
+    const link = document.createElement("a");
+    link.href = page(target);
+    link.textContent = label + " →";
+    answer.replaceChildren(asked, reply, link);
     answer.hidden = false;
     input.value = "";
+    answer.scrollIntoView({block: "nearest"});
   });
 
   /* Use the already-configured public Web3Forms key; never create another key
