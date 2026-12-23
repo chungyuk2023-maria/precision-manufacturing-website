@@ -7,10 +7,14 @@
 .cy-contact-eyebrow {font-size:13px;font-weight:700;letter-spacing:.12em;color:#ffab6b;margin:0 0 10px;text-transform:uppercase;}
 .cy-contact-hero h1 {font-size:clamp(32px,4vw,46px);line-height:1.15;color:#fff;margin:0 0 10px;font-weight:800;}
 .cy-contact-hero p:last-child {margin:0;color:#dae4ed;font-size:16px;line-height:1.65;}
-.cy-contact-layout {display:grid;grid-template-columns:minmax(0, .85fr) minmax(0, 1.25fr);gap:24px;align-items:start;padding-top:38px;padding-bottom:28px;}
+.cy-contact-layout {display:grid;grid-template-columns:minmax(0, .85fr) minmax(0, 1.25fr);gap:24px;align-items:stretch;padding-top:38px;padding-bottom:28px;}
 .cy-contact-card {background:#fff;border:1px solid #dbe1e6;border-radius:8px;padding:30px;box-shadow:0 4px 18px #13223808;}
 .cy-contact-card h2 {font-size:25px;line-height:1.25;color:#132238;margin:0 0 18px;letter-spacing:-.025em;}
 .cy-sales-card {border-top:3px solid #f47b20;}
+.cy-contact-layout > .cy-contact-card {display:flex;flex-direction:column;min-width:0;}
+.cy-sales-card .cy-contact-actions {margin-top:auto;}
+.cy-contact-rfq #cy-contact-form {display:flex;flex-direction:column;flex:1;min-width:0;}
+.cy-contact-rfq #cy-contact-form > .cy-contact-button {margin-top:auto;}
 .cy-sales-person {display:flex;gap:15px;align-items:center;margin:0 0 20px;}
 .cy-sales-avatar {display:grid;place-items:center;background:#132238;color:white;border-radius:50%;width:54px;height:54px;font-size:22px;font-weight:600;flex:0 0 54px;}
 .cy-sales-person strong {font-size:17px;line-height:1.4;display:block;}
@@ -30,14 +34,16 @@
 .cy-contact-button.cy-primary {background:#f47b20;color:#132238;border-color:#f47b20;}
 .cy-contact-button.cy-primary:hover {background:#e66b12;}
 .cy-contact-page #contact-rfq {scroll-margin-top:104px;}
-.cy-contact-rfq>p {color:#526174;font-size:14px;line-height:1.65;margin:-7px 0 20px;}
-.cy-rfq-fields {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:19px 16px;}
-.cy-rfq-fields label {display:flex;flex-direction:column;gap:7px;font-size:14px;color:#132238;font-weight:600;}
+.cy-contact-rfq>p {color:#526174;font-size:14px;line-height:1.65;margin:-7px 0 16px;}
+.cy-rfq-fields {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px;}
+.cy-rfq-fields label {display:flex;flex-direction:column;gap:5px;font-size:14px;color:#132238;font-weight:600;}
 .cy-rfq-fields .cy-wide {grid-column:1/-1;}
 .cy-rfq-fields input,.cy-rfq-fields textarea,.cy-updates-dialog input[type=email],.cy-engage input {width:100%;min-width:0;border:1px solid #b9c5d0;border-radius:4px;background:white;color:#132238;font:inherit;font-weight:400;font-size:16px;padding:12px 13px;line-height:1.4;}
-.cy-rfq-fields textarea {min-height:132px;resize:vertical;}
+.cy-rfq-fields input,.cy-rfq-fields textarea {padding:8px 12px;}
+.cy-rfq-fields input {min-height:42px;}
+.cy-rfq-fields textarea {min-height:108px;resize:vertical;}
 .cy-rfq-fields input:focus,.cy-rfq-fields textarea:focus,.cy-updates-dialog input:focus,.cy-engage input:focus {outline:2px solid #f47b20;outline-offset:1px;}
-.cy-drawings {padding:14px 16px;margin:18px 0;background:#f1f4f7;font-size:14px;line-height:1.6;}
+.cy-drawings {padding:12px 16px;margin:14px 0;background:#f1f4f7;font-size:14px;line-height:1.6;}
 .cy-data-note {color:#526174;font-size:13px;line-height:1.6;margin:0 0 15px;}
 .cy-contact-rfq .cy-contact-button {width:100%;font-size:15px;}
 .cy-form-status {margin:12px 0 0;color:#132238;font-size:14px;line-height:1.5;}
