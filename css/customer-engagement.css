@@ -92,3 +92,27 @@
 .cy-updates-footer-link {display:inline-block!important;margin-top:6px;padding:0;border:0;background:none;color:inherit;text-decoration:underline;font:inherit;text-align:left;cursor:pointer;}
 @media(max-width:850px) {.cy-contact-layout {grid-template-columns:1fr;gap:18px;}.cy-contact-card{padding:24px;}.cy-contact-location {padding-bottom:26px;}}
 @media(max-width:600px) {.cy-contact-wrap{padding-left:16px;padding-right:16px;}.cy-contact-hero{padding:34px 16px 30px;}.cy-contact-layout{padding-top:22px;}.cy-contact-card{padding:20px;}.cy-rfq-fields{grid-template-columns:1fr;}.cy-location-card{grid-template-columns:1fr;}.cy-location-actions{flex-direction:row;flex-wrap:wrap;}.cy-engage{right:12px;bottom:76px;}.cy-engage-launch{padding:12px 15px;}.cy-engage-panel{width:min(350px,calc(100vw - 24px));}.cy-contact-details>div{grid-template-columns:82px minmax(0,1fr);}.cy-updates-head,.cy-updates-body{padding-left:20px;padding-right:20px;}}
+
+/* Approved phone-only compact assistant launcher — 2026-12-24.
+   Keep the button's DOM text/accessibility name and panel behavior intact. */
+@media (max-width: 767px) {
+    .cy-engage {
+        right: 12px;
+        bottom: 76px;
+    }
+    .cy-engage .cy-engage-launch {
+        width: 50px;
+        height: 50px;
+        min-width: 50px;
+        min-height: 50px;
+        padding: 0;
+        gap: 0;
+        border-radius: 50%;
+        justify-content: center;
+        font-size: 0 !important;
+    }
+    .cy-engage .cy-engage-launch svg {
+        width: 24px;
+        height: 24px;
+    }
+}

@@ -415,3 +415,36 @@ main :is(
 }
 
 /* STANDARDIZED CTA END */
+
+/* Approved phone-only footer touch targets — 2026-12-24.
+   Retain the existing mobile grid, colors, links and RFQ behavior. */
+@media (max-width: 767px) {
+    .corporate-footer .footer-socials a,
+    .corporate-footer .footer-refined .footer-socials a {
+        width: 44px;
+        height: 44px;
+        font-size: 15px;
+    }
+    .corporate-footer .footer-rfq-form input:not([type=hidden]):not([type=checkbox]),
+    .corporate-footer .footer-refined .footer-rfq-form input:not([type=hidden]):not([type=checkbox]) {
+        height: 44px;
+        min-height: 44px;
+        padding: 9px 10px;
+        font-size: 16px;
+        line-height: 1.3;
+    }
+    .corporate-footer .footer-rfq-form textarea,
+    .corporate-footer .footer-refined .footer-rfq-form textarea {
+        height: 90px;
+        min-height: 90px;
+        padding: 10px;
+        font-size: 16px;
+        line-height: 1.4;
+    }
+    .corporate-footer .footer-rfq-form button,
+    .corporate-footer .footer-refined .footer-rfq-form button {
+        min-height: 44px;
+        font-size: 14px;
+        padding: 9px 12px;
+    }
+}
