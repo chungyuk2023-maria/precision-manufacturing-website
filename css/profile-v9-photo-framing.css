@@ -1,0 +1,10 @@
+/* V9 feedback: display-only framing, preserve the original image files. */
+.cy-product-hub .cy-hub-materials .cy-material-photo-set img[src*="carbon-steel-bars-2.jpg"] {object-position:100% 50%;}
+.cy-product-hub .cy-hub-materials .cy-material-photo-set img[src*="aluminum-tubes.jpg"] {object-position:50% 88%;}
+.industry-page .cy-showcase-v31 .cy-gallery.cy-profile-v9-gallery .cy-part > a.cy-photo-link > img {object-fit:cover;object-position:50% 57%;}
+.industry-page .cy-showcase-v31 .cy-gallery.cy-profile-v9-gallery .cy-part > a.cy-photo-link > img[src*="precision-shafts.jpg"] {object-view-box:inset(11% 0% 15% 0%);object-position:52% 50%;}
+.industry-page .cy-showcase-v31 .cy-gallery.cy-profile-v9-gallery .cy-part > a.cy-photo-link > img[src*="sleeves-tubes.jpg"] {object-view-box:inset(0% 0% 17% 0%);object-position:50% 48%;}
+.ev4-photo img[src*="custom-machined-blocks-shafts.jpg"] {width:100%;height:auto;aspect-ratio:8 / 5;object-fit:cover;object-view-box:inset(0% 11% 0% 0%);object-position:50% 51%;}
+#component-samples .ev4-gallery-card img {width:100%;height:auto;aspect-ratio:11 / 10;object-fit:cover;object-position:center top;object-view-box:inset(0% 3% 15% 3%);}
+#component-samples .ev4-gallery-card img[src*="ebike-motor-shaft.jpg"] {object-view-box:inset(4% 0% 4% 0%);object-position:center center;}
+#component-samples .ev4-gallery-card img[src*="hub-axle.jpg"] {object-view-box:inset(4% 7% 13% 0%);object-position:center center;}

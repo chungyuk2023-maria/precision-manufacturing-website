@@ -1,0 +1,14 @@
+/* V9 Product and Materials profile — scoped to the existing Product page. */
+.cy-product-hub .cy-hub-materials .cy-material-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.cy-product-hub .cy-material-photo-set { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); height:clamp(180px,23vw,265px); gap:2px; overflow:hidden; border-bottom:1px solid var(--cy-border); background:#e9edf0; }
+.cy-product-hub .cy-material-photo-set.is-single { grid-template-columns:1fr; }
+.cy-product-hub .cy-material-card .cy-material-photo-set img { width:100%;height:100%;aspect-ratio:auto;object-fit:cover;border:0; }
+.cy-product-hub .catalog-tags { display:flex; flex-wrap:wrap;gap:5px; }
+.cy-product-hub .cy-material-card .cy-material-copy { padding:18px; }
+.cy-product-hub .cy-material-card .cy-material-copy .cy-temper { font-size:13px; }
+.industry-page .cy-showcase-v31 .cy-gallery.cy-profile-v9-gallery .cy-part > a.cy-photo-link { background:#dde0e4; }
+.industry-page .cy-showcase-v31 .cy-gallery.cy-profile-v9-gallery .cy-part > a.cy-photo-link > img { object-fit:contain;background:#dde0e4; }
+@media(max-width:600px) { .cy-product-hub .cy-hub-materials .cy-material-grid { grid-template-columns:1fr;gap:14px; } .cy-product-hub .cy-material-photo-set { height:200px; } }
+
+.cy-product-hub .cy-hub-materials .cy-material-photo-set { display:grid; grid-template-rows:minmax(0,1fr); } .cy-product-hub .cy-hub-materials .cy-material-photo-set > img { width:100%; height:100%; min-height:0; min-width:0; object-fit:cover; }
+.cy-profile-v9-gallery > .cy-rfq-card { grid-column:1/-1; min-height:0; } @media(min-width:760px) { .cy-profile-v9-gallery > .cy-rfq-card { display:grid; grid-template-columns:1fr 1.25fr 1fr; grid-template-rows:auto auto; align-items:center; gap:8px 24px; padding:22px 26px; } .cy-profile-v9-gallery > .cy-rfq-card > h3 { grid-column:1; grid-row:1; margin:0; } .cy-profile-v9-gallery > .cy-rfq-card > p:not(.cy-rfq-note) { grid-column:1; grid-row:2; margin:0; } .cy-profile-v9-gallery > .cy-rfq-card > ul { grid-column:2; grid-row:1/3; margin:0; } .cy-profile-v9-gallery > .cy-rfq-card > .cy-rfq-note { grid-column:3; grid-row:1; margin:0; } .cy-profile-v9-gallery > .cy-rfq-card > .cy-rfq-button { grid-column:3; grid-row:2; margin:0; justify-self:start; } }

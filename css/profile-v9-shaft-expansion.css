@@ -1,0 +1,12 @@
+/* Profile V9 feedback: exact original-photo display crop, no generative replacement. */
+@media (min-width: 801px) {
+  .industry-page .cy-showcase-v31 .cy-gallery.cy-profile-v9-gallery {grid-template-columns: repeat(6,minmax(0,1fr));}
+  .industry-page .cy-showcase-v31 .cy-gallery.cy-profile-v9-gallery > .cy-part {grid-column:span 2;}
+  .industry-page .cy-showcase-v31 .cy-gallery.cy-profile-v9-gallery > .cy-part.cy-shaft-restored {grid-column:span 3;}
+}
+.cy-profile-v9-gallery .cy-shaft-restored .cy-photo-link {display:block;overflow:hidden;}
+.cy-profile-v9-gallery .cy-shaft-restored img {display:block;width:100%;aspect-ratio:4/3;object-fit:cover;}
+.cy-profile-v9-gallery .cy-shaft-restored img[src*="cross-drilled-shouldered-pins.webp"] {object-view-box:inset(0% 12% 0% 0%);object-position:center;}
+.cy-ev-four .ev4-photo .ev4-shaft-batch-photo {position:relative;display:block;width:100%;aspect-ratio:8/5;overflow:hidden;scroll-margin-top:120px;}
+.cy-ev-four .ev4-photo .ev4-shaft-batch-photo > img {display:block;position:static;width:100%;height:100%;max-width:100%;aspect-ratio:auto;object-fit:cover;object-position:center bottom;object-view-box:inset(41.5% 11.6% 1.1% 29.3%);transform:none;}
+.cy-ev-four .ev4-workflow-section .ev4-process-heading:first-child {margin-top:0;}

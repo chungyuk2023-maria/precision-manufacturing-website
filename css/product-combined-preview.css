@@ -1,0 +1,107 @@
+/* Combined Product / EV preview, scoped to the Product hub. All showcase cards use uniform geometry. */
+.industry-page .cy-showcase-v31 .cy-gallery.cy-combined-gallery {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:1fr;gap:20px;align-items:stretch;}
+.industry-page .cy-showcase-v31 .cy-gallery.cy-combined-gallery > .cy-part {grid-column:auto;min-width:0;height:100%;display:flex;flex-direction:column;margin:0;}
+.industry-page .cy-showcase-v31 .cy-gallery.cy-combined-gallery > .cy-part > .cy-photo-link {display:block;width:100%;aspect-ratio:4/3;overflow:hidden;flex:none;}
+.industry-page .cy-showcase-v31 .cy-gallery.cy-combined-gallery > .cy-part > .cy-photo-link > img {display:block;width:100%;height:100%;max-width:100%;aspect-ratio:auto;object-fit:cover;}
+.industry-page .cy-showcase-v31 .cy-gallery.cy-combined-gallery > .cy-part > figcaption {flex:1;}
+.industry-page .cy-showcase-v31 .cy-gallery.cy-combined-gallery > .cy-ev-merged img {object-view-box:inset(0% 3% 15% 3%);object-position:center top;}
+.industry-page .cy-showcase-v31 .cy-gallery.cy-combined-gallery > .cy-ev-merged img[src*="ebike-motor-shaft.jpg"] {object-view-box:inset(4% 0% 4% 0%);object-position:center;}
+.industry-page .cy-showcase-v31 .cy-gallery.cy-combined-gallery > .cy-ev-merged img[src*="hub-axle.jpg"] {object-view-box:inset(4% 7% 13% 0%);object-position:center;}
+.industry-page .cy-showcase-v31 .cy-gallery.cy-combined-gallery > .cy-even-batch img {object-view-box:inset(41.5% 11.6% 1.1% 29.3%);object-position:center bottom;}
+.cy-combined-gallery [id],.cy-merged-section,#engineering-review {scroll-margin-top:105px;}
+.cy-merged-technical {margin:34px 0 30px;}
+.cy-merged-technical .cy-merged-section {padding:24px 0 28px;border-radius:8px;}
+.cy-merged-technical .ev4-wrap {max-width:none;width:100%;padding:0 20px;}
+.cy-merged-technical .ev4-workflow-section {padding:24px 0 0;}
+.cy-merged-technical .ev4-workflow-section .ev4-wrap {padding:0;}
+.cy-merged-technical .ev4-photo img {height:100%;object-fit:cover;aspect-ratio:4/3;}
+.cy-merged-technical .ev4-photo figcaption {flex:none;}
+.cy-merged-technical .ev4-spec {min-height:230px;}
+.cy-merged-quality {margin-top:20px;display:flex;align-items:center;justify-content:space-between;gap:12px 20px;background:#f2f4f6;border:1px solid #dce3e9;border-radius:8px;padding:14px 18px;}
+.cy-merged-quality > div {display:flex;gap:8px 15px;align-items:center;flex-wrap:wrap;}
+.cy-merged-quality strong {color:#a04709;font-size:18px;}
+.cy-merged-quality span {font-size:14px;color:#506173;}
+.cy-merged-review {display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:center;gap:18px 30px;background:#f7f8f9;border:1px solid #dce3e9;border-radius:8px;margin-top:20px;padding:20px;}
+.cy-merged-review .catalog-checks {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 20px;margin:12px 0 0;padding:0;}
+.cy-merged-review .catalog-checks li {line-height:1.4;}
+.cy-merged-review-action {display:flex;flex-direction:column;align-items:flex-start;gap:12px;}
+@media(max-width:800px){.industry-page .cy-showcase-v31 .cy-gallery.cy-combined-gallery {grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;}.cy-merged-review {grid-template-columns:1fr;}}
+@media(max-width:560px){.industry-page .cy-showcase-v31 .cy-gallery.cy-combined-gallery {grid-template-columns:1fr;grid-auto-rows:auto;}.cy-merged-technical .ev4-wrap {padding:0 14px;}.cy-merged-review .catalog-checks{grid-template-columns:1fr;}.cy-merged-quality{align-items:flex-start;flex-direction:column;}.cy-merged-technical .ev4-spec{min-height:0;}}
+
+/* Exact application categories from the approved company profile, without illustrative photo repetition. */
+.cy-profile-industries .cy-profile-industry-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 16px;list-style:none;margin:0;padding:0;}
+.cy-profile-industries .cy-profile-industry-grid > li{position:relative;display:flex;align-items:center;min-height:64px;min-width:0;padding:14px 20px;border-left:4px solid #ec7624;border-bottom:2px solid #13253a;border-radius:4px 4px 0 0;background:#eef1f5;scroll-margin-top:110px;}
+.cy-profile-industries .cy-profile-industry-grid h3{font-size:18px;line-height:1.35;margin:0;color:#13253a;font-weight:700;}
+.cy-profile-industries .cy-industry-anchor{position:absolute;top:0;scroll-margin-top:110px;}
+.cy-profile-industries .cy-profile-industry-rfq{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;background:#eef1f5;border-left:4px solid #ec7624;border-bottom:2px solid #13253a;margin-top:12px;padding:15px 20px;color:#13253a;}
+.cy-profile-industries .cy-profile-industry-rfq .cy-link{margin:0;}
+@media(max-width:560px){.cy-profile-industries .cy-profile-industry-grid{grid-template-columns:1fr;gap:10px;}.cy-profile-industries .cy-profile-industry-grid h3{font-size:16px;}.cy-profile-industries .cy-profile-industry-grid>li{min-height:54px;padding:12px 15px;}}
+
+/* Override the previous two-wide restoration rule for the four old showcase cards. */
+.industry-page .cy-showcase-v31 .cy-gallery.cy-combined-gallery > .cy-part.cy-shaft-restored {grid-column:auto;}
+.cy-merged-technical .ev4-photo img {height:auto;min-height:0;flex:1;aspect-ratio:4/3;object-fit:cover;}
+.cy-profile-industries .cy-profile-export-note {margin:16px 0 0;font-size:15px;line-height:1.5;color:#506173;}
+
+/* Preserve component ends in the uniform 4:3 frame; rotate only the two upright assemblies, not their geometry. */
+.industry-page .cy-showcase-v31 .cy-gallery.cy-combined-gallery > .cy-ev-merged > .cy-photo-link {position:relative;}
+.industry-page .cy-showcase-v31 .cy-gallery.cy-combined-gallery > .cy-ev-merged > .cy-photo-link > img {object-view-box:inset(0% 0% 15% 0%);object-position:center;}
+.industry-page .cy-showcase-v31 .cy-gallery.cy-combined-gallery > .cy-ev-merged > .cy-photo-link > img[src*="ebike-motor-shaft.jpg"],
+.industry-page .cy-showcase-v31 .cy-gallery.cy-combined-gallery > .cy-ev-merged > .cy-photo-link > img[src*="hub-axle.jpg"] {position:absolute;left:50%;top:50%;width:75%;height:133.3333%;max-width:none;transform:translate(-50%,-50%) rotate(90deg);object-view-box:none;object-position:center;}
+.cy-merged-technical .cy-merged-review-action .ev4-button{color:#fff;background:#e46e1b;}
+.cy-merged-technical .cy-merged-review-action .ev4-button:hover{background:#c65a13;color:#fff;}
+
+/* Avoid smooth-scroll overshoot on initial fragment navigation through the long lazy-loaded gallery. */
+html:has(.cy-combined-gallery){scroll-behavior:auto!important;scroll-padding-top:84px;}
+.cy-combined-gallery .cy-part[id],#manufacturing-specifications,#from-drawing-to-component,#other-precision-applications,#sample-engineering-drawing {scroll-margin-top:120px;}
+
+/* One engineering review panel, with the original in-page drawing viewer. */
+.cy-drawing-sample.cy-engineering-panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:start;gap:22px 28px;padding:26px;background:#f7f8f9;border:1px solid #dce3e9;border-radius:9px;box-sizing:border-box;scroll-margin-top:104px;}
+.cy-engineering-heading{grid-column:1/-1;margin:0;padding:0 0 16px;border-bottom:1px solid #dce3e9;}
+.cy-engineering-heading h2{margin:0 0 6px;color:#13253a;font-size:clamp(23px,2.5vw,30px);line-height:1.2;}
+.cy-engineering-heading p{margin:0;color:#506173;line-height:1.55;}
+.cy-engineering-panel h3{margin:0 0 14px;color:#13253a;font-size:20px;line-height:1.3;}
+.cy-engineering-drawing{min-width:0;scroll-margin-top:104px;}
+.cy-engineering-drawing .cy-drawing-preview{display:block;width:100%;max-width:100%;padding:12px;background:#eef1f5;border:1px solid #d3dce4;border-radius:7px;text-align:center;cursor:pointer;box-sizing:border-box;}
+.cy-engineering-drawing .cy-drawing-preview img{display:block;width:100%;height:auto;object-fit:contain;border:1px solid #dce3e9;}
+.cy-engineering-drawing .cy-drawing-preview span{display:block;padding:10px 4px 2px;color:#374b60;font-size:14px;}
+.cy-engineering-note{font-size:13px;color:#506173;margin:9px 0 0;line-height:1.4;}
+.cy-engineering-requirements{min-width:0;padding-left:24px;border-left:1px solid #dce3e9;}
+.cy-engineering-checklist{display:grid;grid-template-columns:1fr;list-style:none;padding:0;margin:0 0 20px;gap:10px;}
+.cy-engineering-checklist li{position:relative;padding-left:24px;color:#13253a;line-height:1.35;font-size:15px;}
+.cy-engineering-checklist li::before{position:absolute;left:0;top:0;content:"✓";color:#ac540f;font-weight:bold;}
+.cy-engineering-actions{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;}.cy-engineering-quote{display:inline-block;background:#e46e1b;color:#fff!important;text-decoration:none;font-weight:700;padding:13px 19px;border-radius:5px;}.cy-engineering-quote:hover{background:#c65a13;}
+@media(min-width:1100px){.cy-engineering-checklist{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 16px;}}
+@media(max-width:720px){.cy-drawing-sample.cy-engineering-panel{grid-template-columns:1fr;gap:20px;padding:18px;}.cy-engineering-requirements{padding:18px 0 0;border-left:none;border-top:1px solid #dce3e9;}.cy-engineering-heading{padding-bottom:15px;}}
+
+/* Approved Option C: four groups with light orange industry icon backgrounds. */
+.cy-option-c .cy-market-groups{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;padding:0;margin:24px 0 26px;list-style:none;align-items:stretch}
+.cy-option-c .cy-market-group{display:flex;flex-direction:column;min-width:0;border:1px solid #d7dfe6;border-radius:7px;background:#f6f8fa;overflow:hidden;margin:0;padding:0;list-style:none}
+.cy-option-c .cy-market-group-head{display:flex;flex-direction:column;justify-content:flex-start;gap:10px;min-height:105px;box-sizing:border-box;background:#112135;color:#fff;border-bottom:3px solid #e1671c;padding:15px 16px 16px}
+.cy-option-c .cy-market-group-head svg{width:30px;height:30px;color:#ff9c55;flex:0 0 auto}
+.cy-option-c .cy-market-group-head h3{font-size:16px;line-height:1.3;font-weight:700;margin:0;color:#fff}
+.cy-option-c .cy-market-group-rows{list-style:none;padding:0 14px;margin:0;display:flex;flex-direction:column;flex:1}
+.cy-option-c .cy-market-group-rows>li{position:relative;display:flex;align-items:center;justify-content:space-between;gap:9px;min-height:66px;flex:1;padding:8px 0;margin:0;list-style:none;box-sizing:border-box;border:0;background:none;border-radius:0}
+.cy-option-c .cy-market-group-rows>li+li{border-top:1px solid #d7dfe6}
+.cy-option-c .cy-market-name{font-size:14px;line-height:1.35;font-weight:400;color:#22364b;min-width:0;overflow-wrap:normal}
+.cy-option-c .cy-market-row-icon{width:42px;height:42px;border-radius:6px;background:#fff2e6;color:#e1671c;display:grid;place-items:center;flex:0 0 42px}
+.cy-option-c .cy-market-row-icon svg{width:28px;height:28px;display:block}
+.cy-option-c .cy-profile-export-note{margin:0;padding:0;color:#506173;font-size:14px;flex:1 1 430px}
+.cy-option-c .cy-profile-industry-rfq{margin:0;padding:0;border:0;background:transparent;display:flex;align-items:center;gap:9px;flex-wrap:wrap;min-height:0}
+.cy-option-c .cy-market-bottom{border-top:1px solid #d7dfe6;padding-top:16px;display:flex;align-items:center;justify-content:space-between;gap:10px 20px;flex-wrap:wrap}
+@media(max-width:1000px){.cy-option-c .cy-market-groups{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.cy-option-c .cy-market-groups{grid-template-columns:1fr;gap:12px}.cy-option-c .cy-market-group-head{min-height:0;flex-direction:row;align-items:center;padding:13px 15px}.cy-option-c .cy-market-group-head svg{width:28px;height:28px}.cy-option-c .cy-market-group-rows>li{min-height:62px}.cy-option-c .cy-market-bottom{align-items:flex-start;flex-direction:column}.cy-option-c .cy-profile-export-note{flex:0 1 auto}}
+
+/* Approved Option B: five distinct category icons and down chevrons. */
+main.cy-product-hub .cy-hub-jump.cy-jump-buttons{background:#fff;border-bottom:1px solid #dce2e7}
+main.cy-product-hub .cy-hub-jump.cy-jump-buttons>.container{display:flex;flex-wrap:wrap;align-items:stretch;justify-content:center;gap:10px;padding-block:14px}
+main.cy-product-hub .cy-hub-jump.cy-jump-buttons>.container>a{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:7px 10px;border:1px solid #cfd8df;border-radius:7px;background:#fff;color:#112135;font-size:13.5px;line-height:1.35;font-weight:700;text-decoration:none;box-sizing:border-box;transition:background .18s,border-color .18s,color .18s;cursor:pointer;min-width:0}
+main.cy-product-hub .cy-hub-jump.cy-jump-buttons a .cy-jump-label{min-width:0;flex:1;overflow-wrap:normal}
+main.cy-product-hub .cy-hub-jump.cy-jump-buttons a .cy-jump-category-icon{display:flex;align-items:center;justify-content:center;flex:0 0 30px;width:30px;height:30px;border-radius:5px;background:#fff2e6;color:#e1671c}
+main.cy-product-hub .cy-hub-jump.cy-jump-buttons a .cy-jump-category-icon svg{width:21px;height:21px;display:block;flex:none}
+main.cy-product-hub .cy-hub-jump.cy-jump-buttons a .cy-jump-chevron{position:relative;display:block;flex:0 0 12px;width:12px;height:12px;color:#e1671c}
+main.cy-product-hub .cy-hub-jump.cy-jump-buttons a .cy-jump-chevron::before{content:"";display:block;position:absolute;left:2px;top:1px;width:7px;height:7px;border-right:1.8px solid currentColor;border-bottom:1.8px solid currentColor;transform:rotate(45deg);box-sizing:border-box}
+main.cy-product-hub .cy-hub-jump.cy-jump-buttons>.container>a:hover{background:#fff5ec;border-color:#e1671c;color:#a94308;text-decoration:none}
+main.cy-product-hub .cy-hub-jump.cy-jump-buttons>.container>a:hover .cy-jump-category-icon{background:#ffdabe}
+main.cy-product-hub .cy-hub-jump.cy-jump-buttons>.container>a:focus-visible{outline:2px solid #e1671c;outline-offset:3px}
+@media(max-width:700px){main.cy-product-hub .cy-hub-jump.cy-jump-buttons>.container{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding-block:12px}main.cy-product-hub .cy-hub-jump.cy-jump-buttons>.container>a{font-size:13px;gap:6px;padding:7px 8px;min-width:0;min-height:56px}main.cy-product-hub .cy-hub-jump.cy-jump-buttons a .cy-jump-category-icon{flex-basis:27px;width:27px;height:27px}main.cy-product-hub .cy-hub-jump.cy-jump-buttons a .cy-jump-category-icon svg{width:19px;height:19px}main.cy-product-hub .cy-hub-jump.cy-jump-buttons>.container>a:last-child{grid-column:1/-1}}
+@media(max-width:360px){main.cy-product-hub .cy-hub-jump.cy-jump-buttons>.container{grid-template-columns:1fr}main.cy-product-hub .cy-hub-jump.cy-jump-buttons>.container>a{min-height:46px}}

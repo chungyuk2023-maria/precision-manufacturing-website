@@ -1,0 +1,52 @@
+{
+  "hosting": {
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "redirects": [
+      {
+        "source": "/industries/electric-motors-ev.html",
+        "destination": "/products/index.html#component-samples",
+        "type": 301
+      },
+      {
+        "source": "/industries/electric-motors-ev",
+        "destination": "/products/index.html#component-samples",
+        "type": 301
+      },
+      {
+        "source": "/materials/index.html",
+        "destination": "/products/index.html#materials",
+        "type": 301
+      },
+      {
+        "source": "/materials/",
+        "destination": "/products/index.html#materials",
+        "type": 301
+      },
+      {
+        "source": "/materials",
+        "destination": "/products/index.html#materials",
+        "type": 301
+      },
+      {
+        "source": "/industries/index.html",
+        "destination": "/products/index.html#other-precision-applications",
+        "type": 301
+      },
+      {
+        "source": "/industries/",
+        "destination": "/products/index.html#other-precision-applications",
+        "type": 301
+      },
+      {
+        "source": "/industries",
+        "destination": "/products/index.html#other-precision-applications",
+        "type": 301
+      }
+    ]
+  }
+}

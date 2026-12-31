@@ -102,3 +102,17 @@
   .cy-ev-four .ev4-quality > div + div { border-top: 1px solid var(--ev-line); }
   .cy-ev-four .ev4-links { flex-direction: column; gap: 12px; }
 }
+
+/* EV application gallery, scoped to the existing EV detail page. */
+.cy-ev-four .ev4-gallery-section { border-top: 1px solid var(--ev-line); }
+.cy-ev-four .ev4-gallery { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px; align-items: stretch; }
+.cy-ev-four .ev4-gallery-card { flex: 0 0 calc((100% - 54px) / 4); display: flex; flex-direction: column; min-width: 0; margin: 0; border: 1px solid var(--ev-line); border-radius: 8px; overflow: hidden; background: #fff; }
+.cy-ev-four .ev4-gallery-card img { display: block; width: 100%; max-width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; border: 0; border-radius: 0; background: #dce0e4; }
+.cy-ev-four .ev4-gallery-card figcaption { flex: 1; display: flex; align-items: center; justify-content: center; padding: 12px 10px; font-size: 15px; line-height: 1.35; font-weight: 600; text-align: center; color: var(--ev-ink); }
+@media (max-width: 900px) {
+  .cy-ev-four .ev4-gallery { gap: 14px; }
+  .cy-ev-four .ev4-gallery-card { flex-basis: calc((100% - 14px) / 2); }
+}
+@media (max-width: 400px) {
+  .cy-ev-four .ev4-gallery-card { flex-basis: 100%; }
+}
